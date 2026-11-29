@@ -1,6 +1,6 @@
 {
- "made_at": "2026-11-28 03:00",
- "article_count": 2033,
+ "made_at": "2026-11-29 01:45",
+ "article_count": 1803,
  "topics": [
   {
    "title": "반도체 호황·물가 부담에…한은, 기준금리 3.25%로 인상",
@@ -95,7 +95,7 @@
      "time": "2026-11-26 09:50"
     }
    ],
-   "id": "20261128-01"
+   "id": "20261129-01"
   },
   {
    "title": "[속보] 한은, 올해 성장률 전망 3.3→3.9% 상향…내년은 2.9→4.1%로 올려",
@@ -157,60 +157,9 @@
      "title": "[1보] 한은, 올해 성장률 전망 3.3→3.9%…내년은 2.9→4.1%",
      "link": "https://www.yna.co.kr/view/AKR20261126055500002",
      "time": "2026-11-26 09:51"
-    },
-    {
-     "source": "한국경제",
-     "title": "반도체가 바꾼 성장률 계산법…한은, 내년 전망치 대폭 상향하나 [심성미의 중앙은행 워치]",
-     "link": "https://www.hankyung.com/article/202611258895i",
-     "time": "2026-11-25 11:13"
     }
    ],
-   "id": "20261128-02"
-  },
-  {
-   "title": "한전, 개인정보 유출 고객에 최대 1000만원 보상보험 무상 제공",
-   "media_count": 5,
-   "media": [
-    "경향신문",
-    "뉴시스",
-    "동아일보",
-    "매일경제",
-    "연합뉴스"
-   ],
-   "latest": "2026-11-25 20:46",
-   "items": [
-    {
-     "source": "매일경제",
-     "title": "한전, 개인정보 유출 고객에 최대 1000만원 피해보상 보험 제공",
-     "link": "https://www.mk.co.kr/news/economy/12217959",
-     "time": "2026-11-25 20:46"
-    },
-    {
-     "source": "경향신문",
-     "title": "“하나저축은행도 뚫렸다” 고객 552명 개인정보 유출",
-     "link": "https://www.khan.co.kr/article/202611241928001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-25 12:52"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "한전, 정보유출 고객에 최대 1천만원 금융사기 보상보험 제공",
-     "link": "https://www.yna.co.kr/view/AKR20261125085300003",
-     "time": "2026-11-25 11:24"
-    },
-    {
-     "source": "동아일보",
-     "title": "한전, 개인정보 유출 고객에 최대 1000만원 보상보험 무상 제공",
-     "link": "https://www.donga.com/news/Economy/article/all/20261125/135086180/1",
-     "time": "2026-11-25 10:20"
-    },
-    {
-     "source": "뉴시스",
-     "title": "한전, 개인정보 유출 고객에 보안서비스 무상 제공…금융사기땐 최대 1천만원 보상",
-     "link": "https://www.newsis.com/view/NISX20261125_0003882264",
-     "time": "2026-11-25 10:00"
-    }
-   ],
-   "id": "20261128-03"
+   "id": "20261129-02"
   },
   {
    "title": "‘비거주 1주택’ 안덕수 국세청장 후보자 “이유 불문 죄송”",
@@ -222,13 +171,13 @@
     "연합뉴스",
     "한겨레"
    ],
-   "latest": "2026-11-28 12:00",
+   "latest": "2026-11-29 10:45",
    "items": [
     {
      "source": "경향신문",
      "title": "‘비거주 1주택’ 안덕수 국세청장 후보자 “이유 불문 죄송”",
      "link": "https://www.khan.co.kr/article/202611262112025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-28 12:00"
+     "time": "2026-11-29 10:45"
     },
     {
      "source": "한겨레",
@@ -261,7 +210,7 @@
      "time": "2026-11-26 12:00"
     }
    ],
-   "id": "20261128-04"
+   "id": "20261129-03"
   },
   {
    "title": "한은, 기준금리 3.25%로 인상…내년 성장률 전망 4.1%로 상향",
@@ -305,89 +254,7 @@
      "time": "2026-11-26 10:00"
     }
    ],
-   "id": "20261128-05"
-  },
-  {
-   "title": "공정위 “식자재 납품하려 기부”…CJ프레시웨이 심의 착수",
-   "media_count": 4,
-   "media": [
-    "경향신문",
-    "뉴시스",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "latest": "2026-11-26 12:17",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "공정위 “식자재 납품하려 기부”…CJ프레시웨이 심의 착수",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1289004.html",
-     "time": "2026-11-26 12:17"
-    },
-    {
-     "source": "한겨레",
-     "title": "공정위, 애플 ‘아이폰16 AI 기능 기만광고’ 심의 착수",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1289208.html",
-     "time": "2026-11-26 12:17"
-    },
-    {
-     "source": "경향신문",
-     "title": "공정위, ‘식자재 납품 따내려 기부’ 의혹 CJ프레시웨이 심의 착수",
-     "link": "https://www.khan.co.kr/article/202611251200001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-25 12:52"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "식자재 납품하려고 복지시설에 기부금…CJ프레시웨이, 제재 착수",
-     "link": "https://www.yna.co.kr/view/AKR20261125060000002",
-     "time": "2026-11-25 12:00"
-    },
-    {
-     "source": "뉴시스",
-     "title": "공정위, CJ프레시웨이 '기부금 영업' 제재 착수…과징금 최대 200억",
-     "link": "https://www.newsis.com/view/NISX20261125_0003882398",
-     "time": "2026-11-25 12:00"
-    }
-   ],
-   "id": "20261128-06"
-  },
-  {
-   "title": "9월 출생아 2만5113명 8년 만에 최대···1~9월까지 역대 최대 증가율",
-   "media_count": 4,
-   "media": [
-    "경향신문",
-    "뉴시스",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "latest": "2026-11-26 12:18",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "9월 출생아 2만5113명 8년 만에 최대···1~9월까지 역대 최대 증가율",
-     "link": "https://www.khan.co.kr/article/202611251518001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-26 12:18"
-    },
-    {
-     "source": "한겨레",
-     "title": "1~9월 출생아 14.3% 늘어 ‘역대 최고’…7년 만에 최대",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1289002.html",
-     "time": "2026-11-26 12:17"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "올해 1∼9월 태어난 아기 21만9천명…증가율 역대 최고",
-     "link": "https://www.yna.co.kr/view/AKR20261125087700002",
-     "time": "2026-11-25 12:00"
-    },
-    {
-     "source": "뉴시스",
-     "title": "9월 출생아 8년 만에 최대…3분기 혼인은 약 3년 만에 마이너스",
-     "link": "https://www.newsis.com/view/NISX20261125_0003882091",
-     "time": "2026-11-25 12:00"
-    }
-   ],
-   "id": "20261128-07"
+   "id": "20261129-04"
   },
   {
    "title": "재경부, 12월 국고채 2.2조원 발행…개인투자용은 미발행",
@@ -437,124 +304,133 @@
      "time": "2026-11-26 10:00"
     }
    ],
-   "id": "20261128-08"
+   "id": "20261129-05"
   },
   {
-   "title": "13~18세 청소년도 ‘모두의카드’로 대중교통비 환급",
-   "media_count": 3,
+   "title": "정부 “연속 야간근무 3일 이하로”… ‘초심야’ 별도 관리",
+   "media_count": 4,
    "media": [
-    "경향신문",
+    "뉴시스",
+    "동아일보",
     "연합뉴스",
-    "한겨레"
+    "한국경제"
    ],
-   "latest": "2026-11-25 12:52",
+   "latest": "2026-11-28 08:26",
    "items": [
     {
-     "source": "한겨레",
-     "title": "12월부터 청소년도 모두의카드 가입 가능…대중교통비 환급받는다",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1288986.html",
-     "time": "2026-11-25 12:52"
+     "source": "뉴시스",
+     "title": "정부, 야간근무 '연속 3일 이하' 권고…새벽배송은 별도 논의",
+     "link": "https://www.newsis.com/view/NISX20261128_0003886978",
+     "time": "2026-11-28 08:26"
     },
     {
-     "source": "경향신문",
-     "title": "13~18세 청소년도 ‘모두의카드’로 대중교통비 환급",
-     "link": "https://www.khan.co.kr/article/202611251111001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-25 12:52"
+     "source": "동아일보",
+     "title": "정부 “연속 야간근무 3일 이하로”… ‘초심야’ 별도 관리",
+     "link": "https://www.donga.com/news/Society/article/all/20261127/135106268/2",
+     "time": "2026-11-28 01:40"
     },
     {
      "source": "연합뉴스",
-     "title": "13∼18세 청소년도 다음 달부터 모두의카드로 대중교통비 환급",
-     "link": "https://www.yna.co.kr/view/AKR20261125058500003",
-     "time": "2026-11-25 11:00"
+     "title": "정부, '연속 야간근로 3일 이하 제한' 추진…초심야 별도 관리",
+     "link": "https://www.yna.co.kr/view/AKR20261127166100530",
+     "time": "2026-11-27 20:47"
+    },
+    {
+     "source": "한국경제",
+     "title": "\"연속 야간근무 3일로 제한\"…새벽배송 빗장 거나",
+     "link": "https://www.hankyung.com/article/2026112753811",
+     "time": "2026-11-27 17:33"
     }
    ],
-   "id": "20261128-09"
+   "id": "20261129-06"
   },
   {
-   "title": "이억원 “AI 자동 공격, 사람 방어로 막을 수 없어…금융권 AX 가속화”",
-   "media_count": 3,
+   "title": "철도노조 투쟁 후 첫 주말, 수도권 전철 105대 20분 이상 지연",
+   "media_count": 4,
    "media": [
+    "경향신문",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "latest": "2026-11-29 10:45",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "철도노조 ‘준법투쟁’ 첫 날…전철 200대 이상 지연·열차 4대 중단",
+     "link": "https://www.khan.co.kr/article/202611262106005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-11-29 10:45"
+    },
+    {
+     "source": "동아일보",
+     "title": "철도노조 투쟁 후 첫 주말, 수도권 전철 105대 20분 이상 지연",
+     "link": "https://www.donga.com/news/Economy/article/all/20261128/135107805/1",
+     "time": "2026-11-28 19:09"
+    },
+    {
+     "source": "뉴시스",
+     "title": "철도노조 투쟁 후 첫 주말, 수도권 전철 105대 20분 이상 지연",
+     "link": "https://www.newsis.com/view/NISX20261128_0003887071",
+     "time": "2026-11-28 18:53"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "[속보] \"철도노조 준법투쟁 2일차, 전철 445대 20분 이상 지연\"",
+     "link": "https://www.yna.co.kr/view/AKR20261127157500063",
+     "time": "2026-11-27 18:35"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "철도노조 준법투쟁 첫날 울산역…부산행 일부 열차 지연",
+     "link": "https://www.yna.co.kr/view/AKR20261126065000057",
+     "time": "2026-11-26 10:26"
+    },
+    {
+     "source": "뉴시스",
+     "title": "철도노조 준법투쟁 돌입…KTX 멈추고 전철 늦어지나",
+     "link": "https://www.newsis.com/view/NISX20261125_0003882575",
+     "time": "2026-11-26 06:30"
+    }
+   ],
+   "id": "20261129-07"
+  },
+  {
+   "title": "국민연금, 석달 새 적립금 202조 줄어",
+   "media_count": 4,
+   "media": [
+    "경향신문",
     "동아일보",
     "매일경제",
     "연합뉴스"
    ],
-   "latest": "2026-11-25 20:09",
+   "latest": "2026-11-29 10:45",
    "items": [
     {
+     "source": "경향신문",
+     "title": "국민연금, 석달 새 적립금 202조 줄어",
+     "link": "https://www.khan.co.kr/article/202611271805001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-11-29 10:45"
+    },
+    {
      "source": "매일경제",
-     "title": "이억원 “금융권 AX 서두를 것”…AI 해킹 대응체계 강화",
-     "link": "https://www.mk.co.kr/news/economy/12217901",
-     "time": "2026-11-25 20:09"
+     "title": "3개월만에 202조원 사라진 국민연금 적립금…국내주식 하락률 가장 컸다",
+     "link": "https://www.mk.co.kr/news/economy/12220533",
+     "time": "2026-11-28 08:07"
     },
     {
      "source": "동아일보",
-     "title": "이억원 “AI 자동 공격, 사람 방어로 막을 수 없어…금융권 AX 가속화”",
-     "link": "https://www.donga.com/news/Economy/article/all/20261125/135086040/1",
-     "time": "2026-11-25 10:08"
+     "title": "국민연금 적립금… 석달새 202조 줄어",
+     "link": "https://www.donga.com/news/Society/article/all/20261127/135106505/2",
+     "time": "2026-11-28 01:40"
     },
     {
      "source": "연합뉴스",
-     "title": "이억원 \"금융권 AI 제대로 써야 방어…보안강화 위해 AX 가속\"",
-     "link": "https://www.yna.co.kr/view/AKR20261125054800002",
-     "time": "2026-11-25 10:00"
+     "title": "국민연금 적립금 석달만에 202조원↓…3분기 수익률 13%",
+     "link": "https://www.yna.co.kr/view/AKR20261127153400530",
+     "time": "2026-11-27 18:02"
     }
    ],
-   "id": "20261128-10"
-  },
-  {
-   "title": "美, 과잉생산 빌미 14개국 또 관세…\"한국 15% 상한 유지\"(종합2보)",
-   "media_count": 3,
-   "media": [
-    "뉴시스",
-    "동아일보",
-    "한국경제"
-   ],
-   "latest": "2026-11-26 05:30",
-   "items": [
-    {
-     "source": "뉴시스",
-     "title": "수출 1조弗 시대, 美 관세 15% 상한 유지에 안도…디지털 규제는 '복병'",
-     "link": "https://www.newsis.com/view/NISX20261125_0003882180",
-     "time": "2026-11-26 05:30"
-    },
-    {
-     "source": "뉴시스",
-     "title": "산업장관 \"美 과잉생산 관세 15% 유지 선방…디지털 규제에 만반의 준비\"",
-     "link": "https://www.newsis.com/view/NISX20261125_0003883386",
-     "time": "2026-11-26 05:01"
-    },
-    {
-     "source": "동아일보",
-     "title": "美, 한국 관세 ‘15% 상한’ 일단 유지… “25%까지 높일수도” 압박",
-     "link": "https://www.donga.com/news/Inter/article/all/20261126/135092297/2",
-     "time": "2026-11-26 04:30"
-    },
-    {
-     "source": "뉴시스",
-     "title": "美, 과잉생산 빌미 14개국 또 관세…\"한국 15% 상한 유지\"(종합2보)",
-     "link": "https://www.newsis.com/view/NISX20261126_0003883585",
-     "time": "2026-11-26 01:26"
-    },
-    {
-     "source": "뉴시스",
-     "title": "美, 14개국에 과잉생산 관세…\"한국 15% 상한 유지\"(종합)",
-     "link": "https://www.newsis.com/view/NISX20261125_0003883569",
-     "time": "2026-11-25 23:50"
-    },
-    {
-     "source": "한국경제",
-     "title": "美 새 관세 발표…한국·일본 15% 유지, 중국은 최대 40%",
-     "link": "https://www.hankyung.com/article/202611250639i",
-     "time": "2026-11-25 23:20"
-    },
-    {
-     "source": "한국경제",
-     "title": "美 '과잉생산 관세' 발표 예고…\"한국엔 15% 상한 유지\"",
-     "link": "https://www.hankyung.com/article/2026112506641",
-     "time": "2026-11-25 23:14"
-    }
-   ],
-   "id": "20261128-11"
+   "id": "20261129-08"
   },
   {
    "title": "15% 관세 상한 방어했지만…25% 인상·호남 반도체 불씨 남아",
@@ -585,67 +461,18 @@
      "time": "2026-11-26 09:08"
     }
    ],
-   "id": "20261128-12"
-  },
-  {
-   "title": "‘가상자산거래소 대주주 지분 20% 제한’에…거래소 “재산권 침해”",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "한겨레",
-    "한국경제"
-   ],
-   "latest": "2026-11-26 12:17",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "‘가상자산거래소 대주주 지분 20% 제한’에…거래소 “재산권 침해”",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1289095.html",
-     "time": "2026-11-26 12:17"
-    },
-    {
-     "source": "한겨레",
-     "title": "가상자산거래소 대주주 지분 20%로 묶인다…업비트·빗썸 지배구조 바뀌나",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1288877.html",
-     "time": "2026-11-25 12:52"
-    },
-    {
-     "source": "한겨레",
-     "title": "가상자산거래소 대주주 지분 20%로 제한…승인 받으면 34%까지",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1288838.html",
-     "time": "2026-11-25 12:52"
-    },
-    {
-     "source": "경향신문",
-     "title": "거래소 대주주 지분 20% 상한…스테이블코인 발행은 ‘은행 주도’",
-     "link": "https://www.khan.co.kr/article/202611242038015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-25 12:52"
-    },
-    {
-     "source": "한국경제",
-     "title": "\"업비트·빗썸 줄줄이 걸리는데\"…코인거래소 대주주 지분 20% 제한 추진",
-     "link": "https://www.hankyung.com/article/2026112583546",
-     "time": "2026-11-25 08:37"
-    }
-   ],
-   "id": "20261128-13"
+   "id": "20261129-09"
   },
   {
    "title": "10월 은행권 가계대출 금리 5% 돌파···주담대 금리는 14년 7개월 만에 최고",
    "media_count": 3,
    "media": [
     "경향신문",
-    "연합뉴스",
+    "매일경제",
     "한겨레"
    ],
    "latest": "2026-11-26 12:18",
    "items": [
-    {
-     "source": "경향신문",
-     "title": "은행권 가계대출 금리 연 5% 넘었다",
-     "link": "https://www.khan.co.kr/article/202611252127035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-26 12:18"
-    },
     {
      "source": "경향신문",
      "title": "10월 은행권 가계대출 금리 5% 돌파···주담대 금리는 14년 7개월 만에 최고",
@@ -659,13 +486,13 @@
      "time": "2026-11-26 12:17"
     },
     {
-     "source": "연합뉴스",
-     "title": "10월 가계대출 금리 5% 돌파…주담대 14년 7개월만에 최고",
-     "link": "https://www.yna.co.kr/view/AKR20261125080800002",
-     "time": "2026-11-25 12:00"
+     "source": "매일경제",
+     "title": "5% 대출금리 시대 열렸다… 주담대 15년만에 최고",
+     "link": "https://www.mk.co.kr/news/economy/12218389",
+     "time": "2026-11-26 02:27"
     }
    ],
-   "id": "20261128-14"
+   "id": "20261129-10"
   },
   {
    "title": "금통위원 2명은 금리 인상 반대…긴축 ‘속도’ 문구 삭제",
@@ -696,7 +523,7 @@
      "time": "2026-11-26 10:56"
     }
    ],
-   "id": "20261128-15"
+   "id": "20261129-11"
   },
   {
    "title": "한은 총재 “올해 명목GDP 3000조원 상회…반도체 영업익 700조원”",
@@ -733,7 +560,7 @@
      "time": "2026-11-26 11:35"
     }
    ],
-   "id": "20261128-16"
+   "id": "20261129-12"
   },
   {
    "title": "한은 총재 \"물가상승률, 2028년 목표 수준에 수렴…선제 대응\"",
@@ -770,7 +597,7 @@
      "time": "2026-11-26 11:26"
     }
    ],
-   "id": "20261128-17"
+   "id": "20261129-13"
   },
   {
    "title": "공정위, 애플 'AI 기능 기만 광고' 제재 착수…과징금 최대 536억",
@@ -801,7 +628,7 @@
      "time": "2026-11-26 12:00"
     }
    ],
-   "id": "20261128-18"
+   "id": "20261129-14"
   },
   {
    "title": "‘서울 최대 재개발’ 한남3구역 첫 삽 뜬다",
@@ -832,7 +659,7 @@
      "time": "2026-11-26 10:30"
     }
    ],
-   "id": "20261128-19"
+   "id": "20261129-15"
   },
   {
    "title": "산업장관 \"노동특례, 첨단 연구개발 인력 한정…오해 없어야\"",
@@ -863,69 +690,167 @@
      "time": "2026-11-27 11:29"
     }
    ],
-   "id": "20261128-20"
+   "id": "20261129-16"
   },
   {
-   "title": "한 총리 \"올해 주택공급 목표 달성 총력…내년 준비도 서둘러야\"(종합)",
+   "title": "동국제강 오너 4세 장선익 사장 승진…경영부문장 맡는다",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "동아일보",
+    "한국경제"
+   ],
+   "latest": "2026-11-28 01:40",
+   "items": [
+    {
+     "source": "동아일보",
+     "title": "동국제강 4세 장선익 사장 승진",
+     "link": "https://www.donga.com/news/People/article/all/20261127/135106216/2",
+     "time": "2026-11-28 01:40"
+    },
+    {
+     "source": "동아일보",
+     "title": "동국제강 오너 4세 장선익 사장 승진…경영부문장 맡는다",
+     "link": "https://www.donga.com/news/Economy/article/all/20261127/135105171/1",
+     "time": "2026-11-27 18:48"
+    },
+    {
+     "source": "한국경제",
+     "title": "동국제강 '오너 4세' 장선익 사장 승진",
+     "link": "https://www.hankyung.com/article/2026112753411",
+     "time": "2026-11-27 17:26"
+    },
+    {
+     "source": "경향신문",
+     "title": "HS효성, 안성훈·성낙양 사장 승진…2027년 임원인사 12명",
+     "link": "https://www.khan.co.kr/article/202611261631001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-11-27 12:23"
+    },
+    {
+     "source": "한국경제",
+     "title": "HS효성, 안성훈·성낙양 사장 승진",
+     "link": "https://www.hankyung.com/article/2026112630881",
+     "time": "2026-11-26 18:40"
+    },
+    {
+     "source": "한국경제",
+     "title": "삼천리그룹, 길형도·서광영 사장 승진",
+     "link": "https://www.hankyung.com/article/2026112630871",
+     "time": "2026-11-26 18:39"
+    },
+    {
+     "source": "경향신문",
+     "title": "‘오너 4세’ 허서홍 GS리테일 사장 승진",
+     "link": "https://www.khan.co.kr/article/202611252029025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-11-26 12:18"
+    },
+    {
+     "source": "경향신문",
+     "title": "‘오너 4세’ 허서홍 GS리테일 사장 승진…주요 계열사 대표이사 유임",
+     "link": "https://www.khan.co.kr/article/202611251425001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-11-26 12:18"
+    }
+   ],
+   "id": "20261129-17"
+  },
+  {
+   "title": "GS, '메가프로젝트' 동해 AI 데이터센터 착공…15조원 투자",
+   "media_count": 3,
+   "media": [
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "latest": "2026-11-28 13:34",
+   "items": [
+    {
+     "source": "한국경제",
+     "title": "GS, '메가프로젝트' 동해 AI 데이터센터 착공…15조원 투자",
+     "link": "https://www.hankyung.com/article/202611285956i",
+     "time": "2026-11-28 13:34"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "GS, 동해 AI 데이터센터 첫삽…허태수 \"AI산업 미래 명소될 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261127140100003",
+     "time": "2026-11-28 12:05"
+    },
+    {
+     "source": "동아일보",
+     "title": "GS, 동해에 15조 투입해 1.2GW AI데이터센터 착공",
+     "link": "https://www.donga.com/news/Economy/article/all/20261127/135103835/1",
+     "time": "2026-11-28 12:05"
+    }
+   ],
+   "id": "20261129-18"
+  },
+  {
+   "title": "분당 재건축 선도지구 8곳 \"재초환 조속 폐지\" 공동성명",
    "media_count": 3,
    "media": [
     "SBS",
     "뉴시스",
     "연합뉴스"
    ],
-   "latest": "2026-11-27 19:01",
+   "latest": "2026-11-28 18:43",
    "items": [
     {
-     "source": "뉴시스",
-     "title": "한 총리 \"올해 주택공급 목표 달성 총력…내년 준비도 서둘러야\"(종합)",
-     "link": "https://www.newsis.com/view/NISX20261127_0003886832",
-     "time": "2026-11-27 19:01"
+     "source": "SBS",
+     "title": "분당 재건축 선도지구 8곳 \"재초환 조속 폐지\" 공동성명",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868036&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-11-28 18:43"
     },
     {
      "source": "연합뉴스",
-     "title": "韓총리 \"올해 주택공급 목표 달성 총력…내년 준비도 서둘러야\"",
-     "link": "https://www.yna.co.kr/view/AKR20261127133800001",
-     "time": "2026-11-27 16:44"
+     "title": "분당 재건축 선도지구 8곳 \"재초환 조속 폐지\" 공동성명",
+     "link": "https://www.yna.co.kr/view/AKR20261128042900003",
+     "time": "2026-11-28 17:34"
+    },
+    {
+     "source": "뉴시스",
+     "title": "\"부담금 감당 못해 쫓겨날 판\"…분당 재건축 주민 200명 재초환 폐지 촉구(종합)",
+     "link": "https://www.newsis.com/view/NISX20261128_0003887166",
+     "time": "2026-11-28 15:28"
+    },
+    {
+     "source": "뉴시스",
+     "title": "\"재초환 폐지하라\"…분당 선도지구 8곳, 국회·정부에 폐지 촉구",
+     "link": "https://www.newsis.com/view/NISX20261128_0003887135",
+     "time": "2026-11-28 14:03"
+    }
+   ],
+   "id": "20261129-19"
+  },
+  {
+   "title": "홈플러스, 영업 중단·재개 반복에 석 달 새 2천200여명 퇴사",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "경향신문",
+    "연합뉴스"
+   ],
+   "latest": "2026-11-29 06:14",
+   "items": [
+    {
+     "source": "연합뉴스",
+     "title": "홈플러스, 영업 중단·재개 반복에 석 달 새 2천200여명 퇴사",
+     "link": "https://www.yna.co.kr/view/AKR20261128035100030",
+     "time": "2026-11-29 06:14"
+    },
+    {
+     "source": "경향신문",
+     "title": "2000억 수혈에도 결국 또···홈플러스, 전 매장 영업 중단 ‘사실상 셧다운’",
+     "link": "https://www.khan.co.kr/article/202611251744001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-11-26 12:18"
     },
     {
      "source": "SBS",
-     "title": "국민성장펀드, 올해 승인 목표 '30조 원' 달성 전망",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008862295&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-11-25 10:20"
+     "title": "홈플러스 영업 중단…노동자·입점 업체 어쩌나",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008863906&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-11-26 06:51"
     }
    ],
-   "id": "20261128-21"
-  },
-  {
-   "title": "정부, 야간근무 '연속 3일 이하' 권고…새벽배송은 별도 논의",
-   "media_count": 3,
-   "media": [
-    "뉴시스",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "latest": "2026-11-28 08:26",
-   "items": [
-    {
-     "source": "뉴시스",
-     "title": "정부, 야간근무 '연속 3일 이하' 권고…새벽배송은 별도 논의",
-     "link": "https://www.newsis.com/view/NISX20261128_0003886978",
-     "time": "2026-11-28 08:26"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "정부, '연속 야간근로 3일 이하 제한' 추진…초심야 별도 관리",
-     "link": "https://www.yna.co.kr/view/AKR20261127166100530",
-     "time": "2026-11-27 20:47"
-    },
-    {
-     "source": "한국경제",
-     "title": "\"연속 야간근무 3일로 제한\"…새벽배송 빗장 거나",
-     "link": "https://www.hankyung.com/article/2026112753811",
-     "time": "2026-11-27 17:33"
-    }
-   ],
-   "id": "20261128-22"
+   "id": "20261129-20"
   },
   {
    "title": "삼성전자, 오늘 30조 배당…이재용 회장 4488억",
@@ -935,19 +860,19 @@
     "동아일보",
     "한겨레"
    ],
-   "latest": "2026-11-28 12:00",
+   "latest": "2026-11-29 10:45",
    "items": [
     {
      "source": "한겨레",
      "title": "삼성전자, 오늘 30조 배당…이재용 회장 4488억",
      "link": "https://www.hani.co.kr/arti/economy/marketing/1289412.html",
-     "time": "2026-11-28 12:00"
+     "time": "2026-11-29 10:45"
     },
     {
      "source": "경향신문",
      "title": "삼성전자 30조 ‘역대급’ 배당···이재용 회장, 한 분기에만 4488억 수령",
      "link": "https://www.khan.co.kr/article/202611271420001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-28 12:00"
+     "time": "2026-11-29 10:45"
     },
     {
      "source": "동아일보",
@@ -956,7 +881,7 @@
      "time": "2026-11-27 10:40"
     }
    ],
-   "id": "20261128-23"
+   "id": "20261129-21"
   },
   {
    "title": "코스닥 상승세 강해져 5%대 급등…매수 사이드카 발동",
@@ -966,13 +891,13 @@
     "연합뉴스",
     "한겨레"
    ],
-   "latest": "2026-11-28 12:00",
+   "latest": "2026-11-29 10:45",
    "items": [
     {
      "source": "한겨레",
      "title": "코스닥 급등 ‘매수 사이드카’…반도체 ‘주춤’, 로봇·바이오 ‘껑충’",
      "link": "https://www.hani.co.kr/arti/economy/finance/1289392.html",
-     "time": "2026-11-28 12:00"
+     "time": "2026-11-29 10:45"
     },
     {
      "source": "SBS",
@@ -999,7 +924,7 @@
      "time": "2026-11-27 10:22"
     }
    ],
-   "id": "20261128-24"
+   "id": "20261129-22"
   },
   {
    "title": "국민 3명 중 1명은 교통약자···고령화로 1년 새 33만명 증가",
@@ -1009,19 +934,19 @@
     "뉴시스",
     "한겨레"
    ],
-   "latest": "2026-11-28 12:00",
+   "latest": "2026-11-29 10:45",
    "items": [
     {
      "source": "한겨레",
      "title": "국민 3명 중 1명은 교통약자…시내버스 2대 중 1대는 저상버스",
      "link": "https://www.hani.co.kr/arti/economy/economy_general/1289369.html",
-     "time": "2026-11-28 12:00"
+     "time": "2026-11-29 10:45"
     },
     {
      "source": "경향신문",
      "title": "국민 3명 중 1명은 교통약자···고령화로 1년 새 33만명 증가",
      "link": "https://www.khan.co.kr/article/202611271021021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-28 12:00"
+     "time": "2026-11-29 10:45"
     },
     {
      "source": "뉴시스",
@@ -1030,7 +955,7 @@
      "time": "2026-11-27 06:00"
     }
    ],
-   "id": "20261128-25"
+   "id": "20261129-23"
   },
   {
    "title": "국내은행 1∼3분기 이자이익 또 역대 최대치…“대출확대·금리인상 영향”",
@@ -1040,19 +965,19 @@
     "한겨레",
     "한국경제"
    ],
-   "latest": "2026-11-28 12:00",
+   "latest": "2026-11-29 10:45",
    "items": [
     {
      "source": "한겨레",
      "title": "국내은행 1∼3분기 이자이익 또 역대 최대치…“대출확대·금리인상 영향”",
      "link": "https://www.hani.co.kr/arti/economy/finance/1289368.html",
-     "time": "2026-11-28 12:00"
+     "time": "2026-11-29 10:45"
     },
     {
      "source": "경향신문",
      "title": "3분기 해외에서 쓴 돈 ‘역대 최대’",
      "link": "https://www.khan.co.kr/article/202611271200001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-28 12:00"
+     "time": "2026-11-29 10:45"
     },
     {
      "source": "한국경제",
@@ -1061,7 +986,38 @@
      "time": "2026-11-27 17:32"
     }
    ],
-   "id": "20261128-26"
+   "id": "20261129-24"
+  },
+  {
+   "title": "[속보]철도노조 ‘안전운행 투쟁’ 첫날, 광역전철 235대 20분 이상 지연…일반열차 4대 운행 중지",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "한겨레"
+   ],
+   "latest": "2026-11-29 10:45",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "코레일 “광역전철 235대 20분 이상 지연…일반열차 4대 운행정지”",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1289313.html",
+     "time": "2026-11-29 10:45"
+    },
+    {
+     "source": "뉴시스",
+     "title": "[속보]철도노조 투쟁 첫 주말, 광역전철 105대 20분 이상 지연",
+     "link": "https://www.newsis.com/view/NISX20261127_0003886682",
+     "time": "2026-11-28 18:39"
+    },
+    {
+     "source": "경향신문",
+     "title": "[속보]철도노조 ‘안전운행 투쟁’ 첫날, 광역전철 235대 20분 이상 지연…일반열차 4대 운행 중지",
+     "link": "https://www.khan.co.kr/article/202611261838001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-11-27 12:23"
+    }
+   ],
+   "id": "20261129-25"
   },
   {
    "title": "자본시장개혁기구 수장에 메리츠 김용범…민간에 전권 부여(종합)",
@@ -1071,13 +1027,13 @@
     "연합뉴스",
     "한겨레"
    ],
-   "latest": "2026-11-28 12:00",
+   "latest": "2026-11-29 10:45",
    "items": [
     {
      "source": "한겨레",
      "title": "자본시장 개혁 ‘민간 수장’에 메리츠지주 김용범…“1주의 가치는 동일”",
      "link": "https://www.hani.co.kr/arti/economy/finance/1289307.html",
-     "time": "2026-11-28 12:00"
+     "time": "2026-11-29 10:45"
     },
     {
      "source": "매일경제",
@@ -1098,7 +1054,7 @@
      "time": "2026-11-26 17:15"
     }
    ],
-   "id": "20261128-27"
+   "id": "20261129-26"
   },
   {
    "title": "아파트·오피스텔 55채 ‘무자본 갭투기’…전세사기 의심 88건 적발",
@@ -1108,19 +1064,19 @@
     "뉴시스",
     "한겨레"
    ],
-   "latest": "2026-11-28 12:00",
+   "latest": "2026-11-29 10:45",
    "items": [
     {
      "source": "한겨레",
      "title": "아파트·오피스텔 55채 ‘무자본 갭투기’…전세사기 의심 88건 적발",
      "link": "https://www.hani.co.kr/arti/economy/economy_general/1289270.html",
-     "time": "2026-11-28 12:00"
+     "time": "2026-11-29 10:45"
     },
     {
      "source": "경향신문",
      "title": "무려 55채…세입자 보증금으로 ‘무자본 갭투기’",
      "link": "https://www.khan.co.kr/article/202611262047005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-28 12:00"
+     "time": "2026-11-29 10:45"
     },
     {
      "source": "경향신문",
@@ -1135,44 +1091,44 @@
      "time": "2026-11-26 16:00"
     }
    ],
-   "id": "20261128-28"
+   "id": "20261129-27"
   },
   {
-   "title": "철도노조 ‘준법투쟁’ 첫 날…전철 200대 이상 지연·열차 4대 중단",
+   "title": "CJ올리브영, 업무시스템 해킹으로 790명 개인정보 유출",
    "media_count": 3,
    "media": [
+    "SBS",
     "경향신문",
-    "뉴시스",
     "연합뉴스"
    ],
-   "latest": "2026-11-28 12:00",
+   "latest": "2026-11-29 10:45",
    "items": [
     {
      "source": "경향신문",
-     "title": "철도노조 ‘준법투쟁’ 첫 날…전철 200대 이상 지연·열차 4대 중단",
-     "link": "https://www.khan.co.kr/article/202611262106005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-28 12:00"
+     "title": "CJ올리브영, 업무시스템 해킹으로 790명 개인정보 유출",
+     "link": "https://www.khan.co.kr/article/202611262124001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-11-29 10:45"
     },
     {
      "source": "연합뉴스",
-     "title": "[속보] \"철도노조 준법투쟁 2일차, 전철 445대 20분 이상 지연\"",
-     "link": "https://www.yna.co.kr/view/AKR20261127157500063",
-     "time": "2026-11-27 18:35"
+     "title": "순창군립도서관 해킹으로 개인정보 유출…관리시스템 일시 중단",
+     "link": "https://www.yna.co.kr/view/AKR20261129008400055",
+     "time": "2026-11-29 07:26"
     },
     {
      "source": "연합뉴스",
-     "title": "철도노조 준법투쟁 첫날 울산역…부산행 일부 열차 지연",
-     "link": "https://www.yna.co.kr/view/AKR20261126065000057",
-     "time": "2026-11-26 10:26"
+     "title": "인터넷우체국 해킹으로 개인정보 유출…하루치만 11만3천여명",
+     "link": "https://www.yna.co.kr/view/AKR20261128000900017",
+     "time": "2026-11-28 00:23"
     },
     {
-     "source": "뉴시스",
-     "title": "철도노조 준법투쟁 돌입…KTX 멈추고 전철 늦어지나",
-     "link": "https://www.newsis.com/view/NISX20261125_0003882575",
-     "time": "2026-11-26 06:30"
+     "source": "SBS",
+     "title": "CJ올리브영, 업무시스템 해킹으로 임직원·고객 개인정보 유출",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008865937&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-11-27 05:44"
     }
    ],
-   "id": "20261128-29"
+   "id": "20261129-28"
   },
   {
    "title": "내년 1분기 연10% 금리 은행·저축은행의 중저신용 대출 나온다",
@@ -1182,13 +1138,13 @@
     "매일경제",
     "연합뉴스"
    ],
-   "latest": "2026-11-28 12:00",
+   "latest": "2026-11-29 10:45",
    "items": [
     {
      "source": "경향신문",
      "title": "저축은행, 중·저신용자에 연 10% 금리 대출",
      "link": "https://www.khan.co.kr/article/202611262045035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-28 12:00"
+     "time": "2026-11-29 10:45"
     },
     {
      "source": "경향신문",
@@ -1209,7 +1165,38 @@
      "time": "2026-11-26 10:00"
     }
    ],
-   "id": "20261128-30"
+   "id": "20261129-29"
+  },
+  {
+   "title": "3거래일 만에 4900선 회복한 코스피, 코스닥도 8% 급등···외국인 매수세·증안펀드 확대 기대감",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "동아일보",
+    "한겨레"
+   ],
+   "latest": "2026-11-29 10:45",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "코스피 4%·코스닥 8% 급등…증안펀드 기대감 반영됐나",
+     "link": "https://www.hani.co.kr/arti/economy/finance/1289465.html",
+     "time": "2026-11-29 10:45"
+    },
+    {
+     "source": "경향신문",
+     "title": "3거래일 만에 4900선 회복한 코스피, 코스닥도 8% 급등···외국인 매수세·증안펀드 확대 기대감",
+     "link": "https://www.khan.co.kr/article/202611271600001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-11-29 10:45"
+    },
+    {
+     "source": "동아일보",
+     "title": "‘증안펀드’ 기대, 코스피 4900선 회복…코스닥 8%↑ ‘사이드카’",
+     "link": "https://www.donga.com/news/Economy/article/all/20261127/135105252/1",
+     "time": "2026-11-27 18:02"
+    }
+   ],
+   "id": "20261129-30"
   },
   {
    "title": "철도노조 ‘준법투쟁’ 이틀째···광역전철 445대 지연·일반열차 2대 운행 중지",
@@ -1219,13 +1206,19 @@
     "뉴시스",
     "연합뉴스"
    ],
-   "latest": "2026-11-28 12:00",
+   "latest": "2026-11-29 10:45",
    "items": [
     {
      "source": "경향신문",
      "title": "철도노조 ‘준법투쟁’ 이틀째···광역전철 445대 지연·일반열차 2대 운행 중지",
      "link": "https://www.khan.co.kr/article/202611271914001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-28 12:00"
+     "time": "2026-11-29 10:45"
+    },
+    {
+     "source": "뉴시스",
+     "title": "[속보]철도노조 투쟁 첫 주말, KTX 1대·일반열차 3대 지연 운행",
+     "link": "https://www.newsis.com/view/NISX20261128_0003887261",
+     "time": "2026-11-28 18:41"
     },
     {
      "source": "연합뉴스",
@@ -1264,38 +1257,7 @@
      "time": "2026-11-26 16:21"
     }
    ],
-   "id": "20261128-31"
-  },
-  {
-   "title": "3개월만에 202조원 사라진 국민연금 적립금…국내주식 하락률 가장 컸다",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "매일경제",
-    "연합뉴스"
-   ],
-   "latest": "2026-11-28 12:00",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "국민연금, 석달 새 적립금 202조 줄어",
-     "link": "https://www.khan.co.kr/article/202611271805001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-28 12:00"
-    },
-    {
-     "source": "매일경제",
-     "title": "3개월만에 202조원 사라진 국민연금 적립금…국내주식 하락률 가장 컸다",
-     "link": "https://www.mk.co.kr/news/economy/12220533",
-     "time": "2026-11-28 08:07"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "국민연금 적립금 석달만에 202조원↓…3분기 수익률 13%",
-     "link": "https://www.yna.co.kr/view/AKR20261127153400530",
-     "time": "2026-11-27 18:02"
-    }
-   ],
-   "id": "20261128-32"
+   "id": "20261129-31"
   },
   {
    "title": "박홍근 “미래대응기금, 연기금투자풀에 여유자금 위탁 검토”",
@@ -1305,13 +1267,13 @@
     "뉴시스",
     "매일경제"
    ],
-   "latest": "2026-11-28 12:00",
+   "latest": "2026-11-29 10:45",
    "items": [
     {
      "source": "경향신문",
      "title": "박홍근 “미래대응기금, 운용체계 갖출 때까지 연기금투자풀에 위탁 검토”",
      "link": "https://www.khan.co.kr/article/202611271712001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-28 12:00"
+     "time": "2026-11-29 10:45"
     },
     {
      "source": "매일경제",
@@ -1326,7 +1288,7 @@
      "time": "2026-11-27 16:30"
     }
    ],
-   "id": "20261128-33"
+   "id": "20261129-32"
   },
   {
    "title": "산업연구원 “반도체 호황기 초과세수, 비반도체 주력산업에 투자해야”",
@@ -1336,13 +1298,13 @@
     "매일경제",
     "연합뉴스"
    ],
-   "latest": "2026-11-28 12:00",
+   "latest": "2026-11-29 10:45",
    "items": [
     {
      "source": "경향신문",
      "title": "산업연구원 “반도체 호황기 초과세수, 비반도체 주력산업에 투자해야”",
      "link": "https://www.khan.co.kr/article/202611271616001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-28 12:00"
+     "time": "2026-11-29 10:45"
     },
     {
      "source": "매일경제",
@@ -1357,7 +1319,7 @@
      "time": "2026-11-27 14:24"
     }
    ],
-   "id": "20261128-34"
+   "id": "20261129-33"
   },
   {
    "title": "\"OTT 공유 계정 단속에 이용 중단 속출…소비자 상담 급증\"",
@@ -1367,13 +1329,13 @@
     "경향신문",
     "연합뉴스"
    ],
-   "latest": "2026-11-28 12:00",
+   "latest": "2026-11-29 10:45",
    "items": [
     {
      "source": "경향신문",
      "title": "“OTT 공유 계정 단속에 이용 중단 속출…소비자 피해 급증”",
      "link": "https://www.khan.co.kr/article/202611271438001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-28 12:00"
+     "time": "2026-11-29 10:45"
     },
     {
      "source": "SBS",
@@ -1388,7 +1350,38 @@
      "time": "2026-11-27 12:00"
     }
    ],
-   "id": "20261128-35"
+   "id": "20261129-34"
+  },
+  {
+   "title": "인천 앞바다서 300t 예인선·어선 충돌···해경, 구조대 급파",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "연합뉴스"
+   ],
+   "latest": "2026-11-29 10:45",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "인천 앞바다서 300t 예인선·어선 충돌···해경, 구조대 급파",
+     "link": "https://www.khan.co.kr/article/202611291006001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-11-29 10:45"
+    },
+    {
+     "source": "뉴시스",
+     "title": "인천 앞바다서 어선·부선 충돌…한국인 1명 승선, 구조 총력",
+     "link": "https://www.newsis.com/view/NISX20261129_0003887500",
+     "time": "2026-11-29 10:38"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "인천 대초지도 인근서 예인선·어선 충돌…해경, 긴급대응",
+     "link": "https://www.yna.co.kr/view/AKR20261129019300065",
+     "time": "2026-11-29 09:50"
+    }
+   ],
+   "id": "20261129-35"
   }
  ]
 }
