@@ -1,6 +1,6 @@
 {
- "made_at": "2026-12-01 09:40",
- "article_count": 1479,
+ "made_at": "2026-12-02 16:32",
+ "article_count": 1657,
  "topics": [
   {
    "title": "11월 수출 1216억弗 역대 최대…반도체 수출 비중 51.7%(종합2보)",
@@ -66,12 +66,6 @@
     },
     {
      "source": "뉴시스",
-     "title": "연간 수출 1조弗 이어 월간도 신기록…11월 수출 1216억弗(2보)",
-     "link": "https://www.newsis.com/view/NISX20261201_0003890061",
-     "time": "2026-12-01 09:51"
-    },
-    {
-     "source": "뉴시스",
      "title": "반도체 호황에 11월 수출 1216억弗…월 기준 '역대 최대'(1보)",
      "link": "https://www.newsis.com/view/NISX20261201_0003889975",
      "time": "2026-12-01 09:14"
@@ -89,7 +83,7 @@
      "time": "2026-12-01 09:00"
     }
    ],
-   "id": "20261201-01"
+   "id": "20261202-01"
   },
   {
    "title": "[속보] 10월 생산 2.1%·소비 4.2%·투자 0.9%↓…두달 만에 '트리플 감소'",
@@ -159,139 +153,7 @@
      "time": "2026-11-30 08:00"
     }
    ],
-   "id": "20261201-02"
-  },
-  {
-   "title": "GS, 동해 1.2 GW ‘AI 데이터센터’ 착공",
-   "media_count": 5,
-   "media": [
-    "SBS",
-    "경향신문",
-    "동아일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "latest": "2026-11-30 11:20",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "GS, 동해 1.2 GW ‘AI 데이터센터’ 착공",
-     "link": "https://www.khan.co.kr/article/202611292031005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-30 11:20"
-    },
-    {
-     "source": "경향신문",
-     "title": "GS그룹, 동해 AI 데이터센터 착공…허태수 “AI 산업 명소로”",
-     "link": "https://www.khan.co.kr/article/202611291456001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-30 11:20"
-    },
-    {
-     "source": "SBS",
-     "title": "[바로이뉴스] 아시아 최대 규모 '동해 AI 데이터센터'…이 대통령 \"선도자가 돼 무한한 기회 누릴 것\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867836&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-11-28 15:07"
-    },
-    {
-     "source": "한국경제",
-     "title": "GS, '메가프로젝트' 동해 AI 데이터센터 착공…15조원 투자",
-     "link": "https://www.hankyung.com/article/202611285956i",
-     "time": "2026-11-28 13:34"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "GS, 동해 AI 데이터센터 첫삽…허태수 \"AI산업 미래 명소될 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261127140100003",
-     "time": "2026-11-28 12:05"
-    },
-    {
-     "source": "동아일보",
-     "title": "GS, 동해에 15조 투입해 1.2GW AI데이터센터 착공",
-     "link": "https://www.donga.com/news/Economy/article/all/20261127/135103835/1",
-     "time": "2026-11-28 12:05"
-    }
-   ],
-   "id": "20261201-03"
-  },
-  {
-   "title": "철도노조 투쟁 후 첫 주말, 수도권 전철 105대 20분 이상 지연",
-   "media_count": 5,
-   "media": [
-    "경향신문",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "latest": "2026-12-01 18:21",
-   "items": [
-    {
-     "source": "연합뉴스",
-     "title": "철도노조 준법투쟁 지속…광역전철 272대 20분 이상 지연",
-     "link": "https://www.yna.co.kr/view/AKR20261201176000063",
-     "time": "2026-12-01 18:21"
-    },
-    {
-     "source": "뉴시스",
-     "title": "철도노조 투쟁 엿새째, 수도권 전철 272대 20분 이상 지연",
-     "link": "https://www.newsis.com/view/NISX20261201_0003891117",
-     "time": "2026-12-01 18:02"
-    },
-    {
-     "source": "뉴시스",
-     "title": "[속보]철도노조 투쟁 엿새째, 광역전철 272대 20분 이상 지연",
-     "link": "https://www.newsis.com/view/NISX20261130_0003888570",
-     "time": "2026-12-01 17:44"
-    },
-    {
-     "source": "뉴시스",
-     "title": "철도노조 준법투쟁 나흘째…수도권 전철 157대 20분 이상 지연",
-     "link": "https://www.newsis.com/view/NISX20261129_0003887807",
-     "time": "2026-11-29 18:21"
-    },
-    {
-     "source": "뉴시스",
-     "title": "[속보]철도노조 준법투행 4일차, 광역전철 157대 20분 이상 지연",
-     "link": "https://www.newsis.com/view/NISX20261129_0003887805",
-     "time": "2026-11-29 18:18"
-    },
-    {
-     "source": "한겨레",
-     "title": "코레일 “광역전철 235대 20분 이상 지연…일반열차 4대 운행정지”",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1289313.html",
-     "time": "2026-11-29 10:45"
-    },
-    {
-     "source": "경향신문",
-     "title": "철도노조 ‘준법투쟁’ 첫 날…전철 200대 이상 지연·열차 4대 중단",
-     "link": "https://www.khan.co.kr/article/202611262106005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-29 10:45"
-    },
-    {
-     "source": "경향신문",
-     "title": "철도노조 ‘준법투쟁’ 이틀째···광역전철 445대 지연·일반열차 2대 운행 중지",
-     "link": "https://www.khan.co.kr/article/202611271914001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-29 10:45"
-    },
-    {
-     "source": "동아일보",
-     "title": "철도노조 투쟁 후 첫 주말, 수도권 전철 105대 20분 이상 지연",
-     "link": "https://www.donga.com/news/Economy/article/all/20261128/135107805/1",
-     "time": "2026-11-28 19:09"
-    },
-    {
-     "source": "뉴시스",
-     "title": "철도노조 투쟁 후 첫 주말, 수도권 전철 105대 20분 이상 지연",
-     "link": "https://www.newsis.com/view/NISX20261128_0003887071",
-     "time": "2026-11-28 18:53"
-    },
-    {
-     "source": "뉴시스",
-     "title": "[속보]철도노조 투쟁 첫 주말, 광역전철 105대 20분 이상 지연",
-     "link": "https://www.newsis.com/view/NISX20261127_0003886682",
-     "time": "2026-11-28 18:39"
-    }
-   ],
-   "id": "20261201-04"
+   "id": "20261202-02"
   },
   {
    "title": "한일, 통화스와프 3년 연장 계약 체결…100억 달러 규모",
@@ -336,102 +198,115 @@
      "time": "2026-12-01 14:00"
     }
    ],
-   "id": "20261201-05"
+   "id": "20261202-03"
   },
   {
-   "title": "'석유 최고가격제' 첫 보전액 1조 … 정유사 반발",
+   "title": "韓잠재성장률 2.3%→2.4%…반도체 덕에 26년만에 반등",
    "media_count": 5,
    "media": [
-    "SBS",
     "경향신문",
-    "동아일보",
+    "뉴시스",
     "매일경제",
+    "한겨레",
     "한국경제"
    ],
-   "latest": "2026-12-02 02:43",
+   "latest": "2026-12-03 02:36",
    "items": [
     {
      "source": "매일경제",
-     "title": "'석유 최고가격제' 첫 보전액 1조 … 정유사 반발",
-     "link": "https://www.mk.co.kr/news/economy/12223092",
-     "time": "2026-12-02 02:43"
+     "title": "韓잠재성장률 2.3%→2.4%…반도체 덕에 26년만에 반등",
+     "link": "https://www.mk.co.kr/news/economy/12224243",
+     "time": "2026-12-03 02:36"
     },
     {
-     "source": "매일경제",
-     "title": "‘석유 최고가격제’ 정유사에 1조 보전…그래도 반발하는 이유는",
-     "link": "https://www.mk.co.kr/news/economy/12223062",
-     "time": "2026-12-02 02:40"
+     "source": "한겨레",
+     "title": "잠재성장률 2.4%로 반등…반도체 생산성이 기초체력 끌어올려",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1290137.html",
+     "time": "2026-12-03 01:32"
     },
     {
      "source": "경향신문",
-     "title": "석유 최고가격제 2분기 손실보전액 1조674억…업계 “재산권 침해” 반발",
-     "link": "https://www.khan.co.kr/article/202612011626001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-01 18:39"
+     "title": "한은 “잠재성장률 26년 만에 2.4%로 첫 반등” 지속엔 물음표",
+     "link": "https://www.khan.co.kr/article/202612022136005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-03 01:32"
+    },
+    {
+     "source": "경향신문",
+     "title": "추락하던 잠재성장률, 2.4%로 반등···AI 반도체가 돌려세웠지만 한국 경제 체력 회복됐나",
+     "link": "https://www.khan.co.kr/article/202612021739001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-03 01:32"
+    },
+    {
+     "source": "뉴시스",
+     "title": "이형일, 잠재성장률 2.4% 반등에 \"양극화 대응·구조개혁 속도\"",
+     "link": "https://www.newsis.com/view/NISX20261202_0003893287",
+     "time": "2026-12-02 21:03"
     },
     {
      "source": "한국경제",
-     "title": "정부 \"석유최고가 1조 손실보전\"…정유사 \"터무니없다\"",
-     "link": "https://www.hankyung.com/article/2026120126781",
-     "time": "2026-12-01 17:41"
-    },
-    {
-     "source": "동아일보",
-     "title": "석유 최고가격제 첫 손실보전금 1조…정유사 추산 30% 수준",
-     "link": "https://www.donga.com/news/Economy/article/all/20261201/135123075/1",
-     "time": "2026-12-01 17:15"
-    },
-    {
-     "source": "SBS",
-     "title": "석유 최고가격제 2분기 손실보전액 1조 674억…업계 \"3조 6천억\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872256&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-01 15:20"
+     "title": "韓 잠재성장률, 2000년대 들어 첫 반등",
+     "link": "https://www.hankyung.com/article/2026120254431",
+     "time": "2026-12-02 17:59"
     }
    ],
-   "id": "20261201-06"
+   "id": "20261202-04"
   },
   {
-   "title": "코스피, 증안펀드 기대감 등에 3%대 급등…'5천피' 탈환",
-   "media_count": 4,
+   "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과",
+   "media_count": 5,
    "media": [
-    "SBS",
-    "경향신문",
+    "뉴시스",
+    "동아일보",
+    "매일경제",
     "연합뉴스",
     "한겨레"
    ],
-   "latest": "2026-11-30 11:20",
+   "latest": "2026-12-03 02:41",
    "items": [
     {
+     "source": "매일경제",
+     "title": "실거주 1주택자 종부세 공제 12억→14억",
+     "link": "https://www.mk.co.kr/news/economy/12224277",
+     "time": "2026-12-03 02:41"
+    },
+    {
      "source": "한겨레",
-     "title": "코스피 4%·코스닥 8% 급등…증안펀드 기대감 반영됐나",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1289465.html",
-     "time": "2026-11-30 11:20"
-    },
-    {
-     "source": "SBS",
-     "title": "코스피, 증안펀드 기대감 등에 3%대 급등…'5천피' 탈환",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869442&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-11-30 10:01"
+     "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1290275.html",
+     "time": "2026-12-03 01:32"
     },
     {
      "source": "연합뉴스",
-     "title": "코스피, 증안펀드 기대감 등에 3%대 급등…'5천피' 탈환(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261130037700008",
-     "time": "2026-11-30 09:28"
+     "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261202184651001",
+     "time": "2026-12-02 23:17"
     },
     {
      "source": "연합뉴스",
-     "title": "[마켓뷰] 증안펀드 가동 기대감…코스피, 상승세 이어갈까",
-     "link": "https://www.yna.co.kr/view/AKR20261130017300008",
-     "time": "2026-11-30 08:09"
+     "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과",
+     "link": "https://www.yna.co.kr/view/AKR20261202184600001",
+     "time": "2026-12-02 22:17"
     },
     {
-     "source": "경향신문",
-     "title": "3거래일 만에 4900선 회복한 코스피, 코스닥도 8% 급등···외국인 매수세·증안펀드 확대 기대감",
-     "link": "https://www.khan.co.kr/article/202611271600001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-29 10:45"
+     "source": "동아일보",
+     "title": "1주택 종부세 공제, 실거주 14억-비거주 12억…개정안 본회의 통과",
+     "link": "https://www.donga.com/news/Politics/article/all/20261202/135133958/1",
+     "time": "2026-12-02 22:09"
+    },
+    {
+     "source": "뉴시스",
+     "title": "종부세 문턱 14억으로…분당·송파에 12억~14억 아파트 집중",
+     "link": "https://www.newsis.com/view/NISX20261202_0003892231",
+     "time": "2026-12-02 11:15"
+    },
+    {
+     "source": "매일경제",
+     "title": "'비거주 종부세 공제 12억' 정부 원안 유지",
+     "link": "https://www.mk.co.kr/news/economy/12222030",
+     "time": "2026-12-01 05:07"
     }
    ],
-   "id": "20261201-07"
+   "id": "20261202-05"
   },
   {
    "title": "[속보] 한국거래소 상장공시시스템에 악성코드…138명 정보 유출",
@@ -481,19 +356,25 @@
      "time": "2026-11-30 09:42"
     }
    ],
-   "id": "20261201-08"
+   "id": "20261202-06"
   },
   {
-   "title": "삼성, 연말 이웃사랑 성금 기부 “약자와 동행”",
+   "title": "HD현대, 연말 이웃사랑 성금 30억 기탁",
    "media_count": 4,
    "media": [
     "SBS",
     "경향신문",
-    "동아일보",
-    "한겨레"
+    "한겨레",
+    "한국경제"
    ],
-   "latest": "2026-12-01 18:39",
+   "latest": "2026-12-02 18:08",
    "items": [
+    {
+     "source": "한국경제",
+     "title": "HD현대, 연말 이웃사랑 성금 30억 기탁",
+     "link": "https://www.hankyung.com/article/2026120255481",
+     "time": "2026-12-02 18:08"
+    },
     {
      "source": "한겨레",
      "title": "삼성, 이웃사랑 성금 500억원 기탁…23개 관계사·임직원 참여",
@@ -507,131 +388,314 @@
      "time": "2026-12-01 18:39"
     },
     {
-     "source": "동아일보",
-     "title": "삼성, 28년째 연말 이웃사랑 실천…올해도 500억원 기부",
-     "link": "https://www.donga.com/news/Economy/article/all/20261201/135121903/1",
-     "time": "2026-12-01 14:59"
-    },
-    {
      "source": "SBS",
      "title": "삼성, 올해도 이웃돕기 성금 기탁…28년째 연말 나눔",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872018&plink=RSSLINK&cooper=RSSREADER",
      "time": "2026-12-01 14:03"
     }
    ],
-   "id": "20261201-09"
+   "id": "20261202-07"
   },
   {
-   "title": "LG전자, CES서 이족보행 휴머노이드 공개…삼성 로봇도 출격",
+   "title": "차기 하나은행장에 강성묵 하나금융 부회장…“신사업 추진 안목 갖춰”",
+   "media_count": 4,
+   "media": [
+    "동아일보",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2026-12-03 01:32",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "차기 하나은행장에 강성묵 지주 부회장…“미래 신사업 추진 안목”",
+     "link": "https://www.hani.co.kr/arti/economy/finance/1290273.html",
+     "time": "2026-12-03 01:32"
+    },
+    {
+     "source": "동아일보",
+     "title": "차기 하나은행장에 강성묵 하나금융 부회장…“신사업 추진 안목 갖춰”",
+     "link": "https://www.donga.com/news/Economy/article/all/20261202/135133554/1",
+     "time": "2026-12-02 20:23"
+    },
+    {
+     "source": "한국경제",
+     "title": "차기 하나은행장에 강성묵",
+     "link": "https://www.hankyung.com/article/2026120256831",
+     "time": "2026-12-02 19:41"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "차기 하나은행장에 강성묵 하나금융 부회장",
+     "link": "https://www.yna.co.kr/view/AKR20261202181151002",
+     "time": "2026-12-02 19:16"
+    },
+    {
+     "source": "한국경제",
+     "title": "[속보] 차기 하나은행장 후보에 강성묵 하나금융 부회장",
+     "link": "https://www.hankyung.com/article/2026120256667",
+     "time": "2026-12-02 19:16"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "[속보] 차기 하나은행장에 강성묵 하나금융 부회장",
+     "link": "https://www.yna.co.kr/view/AKR20261202181100002",
+     "time": "2026-12-02 19:13"
+    }
+   ],
+   "id": "20261202-08"
+  },
+  {
+   "title": "납품대금 일찍 주는 대가로 이자 공제…농협유통에 과징금 42억원",
+   "media_count": 4,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-03 01:32",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "납품대금 일찍 주는 대가로 이자 공제…농협유통에 과징금 42억원",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1290138.html",
+     "time": "2026-12-03 01:32"
+    },
+    {
+     "source": "경향신문",
+     "title": "납품대금 일찍 달라면 ‘이자’ 떼고, 매장까지 배송해도 수수료···농협유통에 과징금 42억원",
+     "link": "https://www.khan.co.kr/article/202612022157001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-03 01:32"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "납품대금 선지급에 이자 공제…하나로마트 운영사 과징금 42억",
+     "link": "https://www.yna.co.kr/view/AKR20261202072100002",
+     "time": "2026-12-02 12:00"
+    },
+    {
+     "source": "뉴시스",
+     "title": "납품대금 선지급 이자 뗀 농협유통에 과징금 42억…공정위 첫 '감액' 판단",
+     "link": "https://www.newsis.com/view/NISX20261202_0003892233",
+     "time": "2026-12-02 12:00"
+    }
+   ],
+   "id": "20261202-09"
+  },
+  {
+   "title": "건설정책연구원 \"내년 수도권 매매가 2∼3%, 전셋값은 3∼4% 상승\"",
+   "media_count": 4,
+   "media": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-03 01:32",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "건설정책연구원 “내년 수도권 집값 2~3% 오른다”",
+     "link": "https://www.hani.co.kr/arti/economy/property/1290121.html",
+     "time": "2026-12-03 01:32"
+    },
+    {
+     "source": "뉴시스",
+     "title": "\"내년 수도권 집값 2~3% 상승…전셋값은 3~4% 오를 것\"",
+     "link": "https://www.newsis.com/view/NISX20261201_0003891170",
+     "time": "2026-12-01 16:49"
+    },
+    {
+     "source": "SBS",
+     "title": "건설정책연구원 \"내년 수도권 매매가 2∼3%, 전셋값은 3∼4% 상승\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872278&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-01 15:25"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "건설정책硏 \"내년 수도권 매매가 2∼3%, 전셋값은 3∼4% 상승\"",
+     "link": "https://www.yna.co.kr/view/AKR20261201091600003",
+     "time": "2026-12-01 15:00"
+    }
+   ],
+   "id": "20261202-10"
+  },
+  {
+   "title": "하나은행 차기 행장에 강성묵 부회장·하나카드 대표에 오정택 부사장 내정",
    "media_count": 4,
    "media": [
     "경향신문",
     "동아일보",
-    "한겨레",
+    "연합뉴스",
     "한국경제"
    ],
-   "latest": "2026-12-01 18:39",
+   "latest": "2026-12-03 01:32",
    "items": [
     {
-     "source": "한겨레",
-     "title": "LG전자, CES서 이족보행 휴머노이드 공개…삼성 로봇도 출격",
-     "link": "https://www.hani.co.kr/arti/economy/marketing/1289926.html",
-     "time": "2026-12-01 18:39"
+     "source": "경향신문",
+     "title": "하나은행 차기 행장에 강성묵 부회장·하나카드 대표에 오정택 부사장 내정",
+     "link": "https://www.khan.co.kr/article/202612022016025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-03 01:32"
     },
     {
      "source": "경향신문",
-     "title": "LG전자, CES서 ‘두 다리로 선’ 로봇 클로이드 첫 공개",
-     "link": "https://www.khan.co.kr/article/202612011016001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-01 18:39"
+     "title": "차기 하나은행장에 강성묵 하나금융 부회장 내정···카드 대표에는 오정택 부사장 추천",
+     "link": "https://www.khan.co.kr/article/202612021950001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-03 01:32"
     },
     {
      "source": "동아일보",
-     "title": "LG전자, 두 발로 선 휴머노이드 ‘클로이드’ 첫 공개…CES 2027 출격",
-     "link": "https://www.donga.com/news/Economy/article/all/20261201/135123484/1",
-     "time": "2026-12-01 16:49"
+     "title": "하나은행 차기 행장에 강성묵 하나금융 부회장 추천",
+     "link": "https://www.donga.com/news/Economy/article/all/20261202/135133448/1",
+     "time": "2026-12-02 20:19"
     },
     {
-     "source": "경향신문",
-     "title": "삼성전자 첫 휴머노이드, CES서 본다",
-     "link": "https://www.khan.co.kr/article/202611292025005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-30 11:20"
+     "source": "연합뉴스",
+     "title": "차기 하나은행장에 강성묵…카드 대표에 오정택(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261202181152002",
+     "time": "2026-12-02 19:49"
     },
     {
      "source": "한국경제",
-     "title": "삼성, CES서 손끝까지 인간 닮은 로봇 공개",
-     "link": "https://www.hankyung.com/article/2026112972591",
-     "time": "2026-11-29 18:10"
+     "title": "[속보] 하나카드 대표에 오정택 하나금융지주 ESG본부장",
+     "link": "https://www.hankyung.com/article/2026120256847",
+     "time": "2026-12-02 19:34"
     }
    ],
-   "id": "20261201-10"
+   "id": "20261202-11"
   },
   {
-   "title": "분당 재건축 선도지구 8곳 \"재초환 조속 폐지\" 공동성명",
-   "media_count": 3,
+   "title": "카드·캐피탈사도 ‘사잇돌대출’ 출시…중신용자 최대 3000만원",
+   "media_count": 4,
+   "media": [
+    "경향신문",
+    "매일경제",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "latest": "2026-12-03 02:36",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "'중신용자 전용' 사잇돌대출 … 카드·캐피털사에서도 출시",
+     "link": "https://www.mk.co.kr/news/economy/12224245",
+     "time": "2026-12-03 02:36"
+    },
+    {
+     "source": "경향신문",
+     "title": "‘사잇돌대출’ 카드·캐피털사로 범위 넓힌다",
+     "link": "https://www.khan.co.kr/article/202612022041005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-03 01:32"
+    },
+    {
+     "source": "경향신문",
+     "title": "카드·캐피탈사도 ‘사잇돌대출’ 출시…중신용자 최대 3000만원",
+     "link": "https://www.khan.co.kr/article/202612021426001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-03 01:32"
+    },
+    {
+     "source": "매일경제",
+     "title": "카드·캐피탈사도 ‘사잇돌대출’ 판매…중신용자 年3500억 추가 공급",
+     "link": "https://www.mk.co.kr/news/economy/12223874",
+     "time": "2026-12-02 23:04"
+    },
+    {
+     "source": "한국경제",
+     "title": "현대캐피탈, 업계 최초 사잇돌대출 출시",
+     "link": "https://www.hankyung.com/article/2026120254171",
+     "time": "2026-12-02 17:35"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "중신용자 대상 사잇돌대출 여전업권 첫 출시…\"금리단층 완화\"",
+     "link": "https://www.yna.co.kr/view/AKR20261202094600002",
+     "time": "2026-12-02 12:00"
+    }
+   ],
+   "id": "20261202-12"
+  },
+  {
+   "title": "[속보] 11월 소비자물가 2.7% 상승…3개월 연속 2% 중후반",
+   "media_count": 4,
    "media": [
     "SBS",
     "뉴시스",
-    "연합뉴스"
+    "매일경제",
+    "한겨레"
    ],
-   "latest": "2026-11-28 18:43",
+   "latest": "2026-12-03 02:36",
    "items": [
+    {
+     "source": "매일경제",
+     "title": "11월 소비자물가 2.7%↑…석달 연속 상승폭 둔화",
+     "link": "https://www.mk.co.kr/news/economy/12224242",
+     "time": "2026-12-03 02:36"
+    },
+    {
+     "source": "한겨레",
+     "title": "11월 소비자물가 상승률 2.7%…석달째 소폭 낮아져",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1290095.html",
+     "time": "2026-12-03 01:32"
+    },
+    {
+     "source": "매일경제",
+     "title": "[속보] 11월 소비자물가 2.7% 상승…3개월 연속 2% 중후반",
+     "link": "https://www.mk.co.kr/news/economy/12223559",
+     "time": "2026-12-02 17:03"
+    },
+    {
+     "source": "뉴시스",
+     "title": "11월 물가 2.7%로 둔화…외식·가공식품·내구재 상승 폭 확대(종합2보)",
+     "link": "https://www.newsis.com/view/NISX20261202_0003892044",
+     "time": "2026-12-02 10:53"
+    },
     {
      "source": "SBS",
-     "title": "분당 재건축 선도지구 8곳 \"재초환 조속 폐지\" 공동성명",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868036&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-11-28 18:43"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "분당 재건축 선도지구 8곳 \"재초환 조속 폐지\" 공동성명",
-     "link": "https://www.yna.co.kr/view/AKR20261128042900003",
-     "time": "2026-11-28 17:34"
-    },
-    {
-     "source": "뉴시스",
-     "title": "\"부담금 감당 못해 쫓겨날 판\"…분당 재건축 주민 200명 재초환 폐지 촉구(종합)",
-     "link": "https://www.newsis.com/view/NISX20261128_0003887166",
-     "time": "2026-11-28 15:28"
-    },
-    {
-     "source": "뉴시스",
-     "title": "\"재초환 폐지하라\"…분당 선도지구 8곳, 국회·정부에 폐지 촉구",
-     "link": "https://www.newsis.com/view/NISX20261128_0003887135",
-     "time": "2026-11-28 14:03"
+     "title": "11월 소비자물가 2.7% 올랐다…3개월 연속 2% 중후반",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873265&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-02 08:35"
     }
    ],
-   "id": "20261201-11"
+   "id": "20261202-13"
   },
   {
-   "title": "인천 앞바다서 300t 예인선·어선 충돌···해경, 구조대 급파",
+   "title": "코스피, 증안펀드 기대감 등에 3%대 급등…'5천피' 탈환",
    "media_count": 3,
    "media": [
-    "경향신문",
-    "뉴시스",
-    "연합뉴스"
+    "SBS",
+    "연합뉴스",
+    "한겨레"
    ],
-   "latest": "2026-11-29 10:45",
+   "latest": "2026-11-30 11:20",
    "items": [
     {
-     "source": "경향신문",
-     "title": "인천 앞바다서 300t 예인선·어선 충돌···해경, 구조대 급파",
-     "link": "https://www.khan.co.kr/article/202611291006001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-11-29 10:45"
+     "source": "한겨레",
+     "title": "코스피 4%·코스닥 8% 급등…증안펀드 기대감 반영됐나",
+     "link": "https://www.hani.co.kr/arti/economy/finance/1289465.html",
+     "time": "2026-11-30 11:20"
     },
     {
-     "source": "뉴시스",
-     "title": "인천 앞바다서 어선·부선 충돌…한국인 1명 승선, 구조 총력",
-     "link": "https://www.newsis.com/view/NISX20261129_0003887500",
-     "time": "2026-11-29 10:38"
+     "source": "SBS",
+     "title": "코스피, 증안펀드 기대감 등에 3%대 급등…'5천피' 탈환",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869442&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-11-30 10:01"
     },
     {
      "source": "연합뉴스",
-     "title": "인천 대초지도 인근서 예인선·어선 충돌…해경, 긴급대응",
-     "link": "https://www.yna.co.kr/view/AKR20261129019300065",
-     "time": "2026-11-29 09:50"
+     "title": "코스피, 증안펀드 기대감 등에 3%대 급등…'5천피' 탈환(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261130037700008",
+     "time": "2026-11-30 09:28"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "[마켓뷰] 증안펀드 가동 기대감…코스피, 상승세 이어갈까",
+     "link": "https://www.yna.co.kr/view/AKR20261130017300008",
+     "time": "2026-11-30 08:09"
     }
    ],
-   "id": "20261201-12"
+   "id": "20261202-14"
   },
   {
    "title": "“하얀 마음을 가지게 해주세요”···광화문글판 겨울편 새 단장",
@@ -662,7 +726,7 @@
      "time": "2026-11-30 09:55"
     }
    ],
-   "id": "20261201-13"
+   "id": "20261202-15"
   },
   {
    "title": "'반도체·자동차 주춤'…10월 생산 1년 만에 최대 폭 감소",
@@ -705,44 +769,7 @@
      "time": "2026-11-30 06:00"
     }
    ],
-   "id": "20261201-14"
-  },
-  {
-   "title": "\"내년 수도권 집값 2~3% 상승…전셋값은 3~4% 오를 것\"",
-   "media_count": 3,
-   "media": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-01 16:49",
-   "items": [
-    {
-     "source": "뉴시스",
-     "title": "\"내년 수도권 집값 2~3% 상승…전셋값은 3~4% 오를 것\"",
-     "link": "https://www.newsis.com/view/NISX20261201_0003891170",
-     "time": "2026-12-01 16:49"
-    },
-    {
-     "source": "SBS",
-     "title": "건설정책연구원 \"내년 수도권 매매가 2∼3%, 전셋값은 3∼4% 상승\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872278&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-01 15:25"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "건설정책硏 \"내년 수도권 매매가 2∼3%, 전셋값은 3∼4% 상승\"",
-     "link": "https://www.yna.co.kr/view/AKR20261201091600003",
-     "time": "2026-12-01 15:00"
-    },
-    {
-     "source": "뉴시스",
-     "title": "내년 강남 집값 한 번 더 빠진다?…\"대신 '이 곳'은 오를 것\"",
-     "link": "https://www.newsis.com/view/NISX20261127_0003885562",
-     "time": "2026-11-29 00:00"
-    }
-   ],
-   "id": "20261201-15"
+   "id": "20261202-16"
   },
   {
    "title": "공정위, ‘시몬스’ 대리점 불공정 제재…“대리점과 일방적 계약해지 부당”",
@@ -773,7 +800,7 @@
      "time": "2026-12-01 12:00"
     }
    ],
-   "id": "20261201-16"
+   "id": "20261202-17"
   },
   {
    "title": "5만5천원에 5G 무제한, 덜 쓰면 포인트로…KT, 신규 요금제 ‘냅냅’ 출시",
@@ -804,7 +831,7 @@
      "time": "2026-12-01 13:56"
     }
    ],
-   "id": "20261201-17"
+   "id": "20261202-18"
   },
   {
    "title": "‘10개월 만에 2배 성장’ 커버드콜 ETF…금감원 “상당한 원금손실 가능성 유념해야”",
@@ -835,7 +862,7 @@
      "time": "2026-12-01 12:00"
     }
    ],
-   "id": "20261201-18"
+   "id": "20261202-19"
   },
   {
    "title": "차기 국민은행장에 서기원 부행장…“세대교체 방점”",
@@ -866,7 +893,44 @@
      "time": "2026-12-01 17:41"
     }
    ],
-   "id": "20261201-19"
+   "id": "20261202-20"
+  },
+  {
+   "title": "LG전자, CES서 ‘두 다리로 선’ 로봇 클로이드 첫 공개",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "동아일보",
+    "한국경제"
+   ],
+   "latest": "2026-12-01 18:39",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "LG전자, CES서 ‘두 다리로 선’ 로봇 클로이드 첫 공개",
+     "link": "https://www.khan.co.kr/article/202612011016001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-01 18:39"
+    },
+    {
+     "source": "한국경제",
+     "title": "두발로 걷는 'LG 클로이드', CES서 신형 휴머노이드 공개",
+     "link": "https://www.hankyung.com/article/2026120126351",
+     "time": "2026-12-01 18:00"
+    },
+    {
+     "source": "동아일보",
+     "title": "LG전자, 두 발로 선 휴머노이드 ‘클로이드’ 첫 공개…CES 2027 출격",
+     "link": "https://www.donga.com/news/Economy/article/all/20261201/135123484/1",
+     "time": "2026-12-01 16:49"
+    },
+    {
+     "source": "한국경제",
+     "title": "삼성, CES서 손끝까지 인간 닮은 로봇 공개",
+     "link": "https://www.hankyung.com/article/2026112972591",
+     "time": "2026-11-29 18:10"
+    }
+   ],
+   "id": "20261202-21"
   },
   {
    "title": "11월 수출 1216억달러…월별 기준 사상 최대",
@@ -897,7 +961,7 @@
      "time": "2026-12-01 09:48"
     }
    ],
-   "id": "20261201-20"
+   "id": "20261202-22"
   },
   {
    "title": "[속보]금융위 “증안펀드 확대하기로”···기존 10.7조원 오늘부터 납입",
@@ -934,7 +998,7 @@
      "time": "2026-11-29 20:43"
     }
    ],
-   "id": "20261201-21"
+   "id": "20261202-23"
   },
   {
    "title": "블룸버그 “한은, 물가 우선 ‘대담한 베팅’…AI 신뢰 무너지면 주된 피해국”",
@@ -965,7 +1029,7 @@
      "time": "2026-12-01 14:26"
     }
    ],
-   "id": "20261201-22"
+   "id": "20261202-24"
   },
   {
    "title": "한화생명도 해킹당했다…고객·설계사 288명 개인정보 유출",
@@ -996,7 +1060,7 @@
      "time": "2026-12-01 16:50"
     }
    ],
-   "id": "20261201-23"
+   "id": "20261202-25"
   },
   {
    "title": "수협은행장 선임 또 불발…결국 내년으로 미뤄져",
@@ -1027,7 +1091,359 @@
      "time": "2026-12-01 15:56"
     }
    ],
-   "id": "20261201-24"
+   "id": "20261202-26"
+  },
+  {
+   "title": "‘석유 최고가격제’ 정유사에 1조 보전…그래도 반발하는 이유는",
+   "media_count": 3,
+   "media": [
+    "동아일보",
+    "매일경제",
+    "한국경제"
+   ],
+   "latest": "2026-12-02 02:40",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "‘석유 최고가격제’ 정유사에 1조 보전…그래도 반발하는 이유는",
+     "link": "https://www.mk.co.kr/news/economy/12223062",
+     "time": "2026-12-02 02:40"
+    },
+    {
+     "source": "한국경제",
+     "title": "정부 \"석유최고가 1조 손실보전\"…정유사 \"터무니없다\"",
+     "link": "https://www.hankyung.com/article/2026120126781",
+     "time": "2026-12-01 17:41"
+    },
+    {
+     "source": "동아일보",
+     "title": "석유 최고가격제 첫 손실보전금 1조…정유사 추산 30% 수준",
+     "link": "https://www.donga.com/news/Economy/article/all/20261201/135123075/1",
+     "time": "2026-12-01 17:15"
+    }
+   ],
+   "id": "20261202-27"
+  },
+  {
+   "title": "정년연장 합의 불발에…與 ‘2037년 65세’ 오늘 발의",
+   "media_count": 3,
+   "media": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-02 20:16",
+   "items": [
+    {
+     "source": "동아일보",
+     "title": "정년연장 합의 불발에…與 ‘2037년 65세’ 오늘 발의",
+     "link": "https://www.donga.com/news/Society/article/all/20261202/135129939/1",
+     "time": "2026-12-02 20:16"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "2037년 정년 65세 로드맵 제시…노사 합의 불발에 與입법 추진",
+     "link": "https://www.yna.co.kr/view/AKR20261202144400530",
+     "time": "2026-12-02 16:06"
+    },
+    {
+     "source": "뉴시스",
+     "title": "정년연장 합의 불발…노동계 \"중재안 미흡하지만 연내 입법해야\"(종합)",
+     "link": "https://www.newsis.com/view/NISX20261202_0003892616",
+     "time": "2026-12-02 15:12"
+    },
+    {
+     "source": "뉴시스",
+     "title": "정년연장 합의 불발…한국노총 \"중재안 미흡하지만 연내 입법해야\"",
+     "link": "https://www.newsis.com/view/NISX20261202_0003892490",
+     "time": "2026-12-02 14:02"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "與특위 노사합의없이 종료…'2037년 65세 정년' 법안 내일 발의",
+     "link": "https://www.yna.co.kr/view/AKR20261202100300001",
+     "time": "2026-12-02 12:35"
+    }
+   ],
+   "id": "20261202-28"
+  },
+  {
+   "title": "배터리 별도 리스·생산세액공제…국산 전기차 경쟁력 회복약 될까",
+   "media_count": 3,
+   "media": [
+    "동아일보",
+    "매일경제",
+    "한겨레"
+   ],
+   "latest": "2026-12-03 01:32",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "배터리 별도 리스·생산세액공제…국산 전기차 경쟁력 회복약 될까",
+     "link": "https://www.hani.co.kr/arti/economy/car/1290232.html",
+     "time": "2026-12-03 01:32"
+    },
+    {
+     "source": "동아일보",
+     "title": "‘배터리 구독’에 생산세액공제…국산 전기차 싸진다",
+     "link": "https://www.donga.com/news/Economy/article/all/20261202/135131353/1",
+     "time": "2026-12-02 17:11"
+    },
+    {
+     "source": "매일경제",
+     "title": "전기차 생산세액공제…국회 재경위서 의결",
+     "link": "https://www.mk.co.kr/news/economy/12222019",
+     "time": "2026-12-01 05:02"
+    }
+   ],
+   "id": "20261202-29"
+  },
+  {
+   "title": "“부산행 KTX 두자리 부탁해”…‘모두의 AI’로 기차도 예매한다",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "동아일보",
+    "한겨레"
+   ],
+   "latest": "2026-12-03 01:32",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "“부산행 KTX 두자리 부탁해”…‘모두의 AI’로 기차도 예매한다",
+     "link": "https://www.hani.co.kr/arti/economy/it/1290170.html",
+     "time": "2026-12-03 01:32"
+    },
+    {
+     "source": "경향신문",
+     "title": "KTX 예매도 ‘모두의 AI’로",
+     "link": "https://www.khan.co.kr/article/202612022045055/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-03 01:32"
+    },
+    {
+     "source": "동아일보",
+     "title": "“내일 부산행 기차표 끊어줘”… 모두의 AI로 예매",
+     "link": "https://www.donga.com/news/Economy/article/all/20261202/135133010/2",
+     "time": "2026-12-03 00:30"
+    }
+   ],
+   "id": "20261202-30"
+  },
+  {
+   "title": "안덕수 국세청장 “민생침해 탈세, 엄정 대응”",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "latest": "2026-12-03 01:32",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "안덕수 국세청장 “민생침해 탈세, 엄정 대응”",
+     "link": "https://www.khan.co.kr/article/202612022045015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-03 01:32"
+    },
+    {
+     "source": "경향신문",
+     "title": "안덕수 국세청장 취임···“민생침해 탈세·역외탈세 엄단”",
+     "link": "https://www.khan.co.kr/article/202612021630001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-03 01:32"
+    },
+    {
+     "source": "한국경제",
+     "title": "안덕수 \"민생침해 탈세 엄정 대응\"",
+     "link": "https://www.hankyung.com/article/2026120254751",
+     "time": "2026-12-02 18:17"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "안덕수 국세청장 \"자본시장·부동산·민생침해 탈세 엄정 대응\"",
+     "link": "https://www.yna.co.kr/view/AKR20261202078900002",
+     "time": "2026-12-02 16:30"
+    }
+   ],
+   "id": "20261202-31"
+  },
+  {
+   "title": "미공개 M&A 정보로 200억대 이득 혐의…상장사·PEF 임원 적발",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "경향신문",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-03 01:32",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "미공개 M&amp;A 정보로 200억원대 ‘꿀꺽’…상장사 임원 등에 부당이익 2배 과징금",
+     "link": "https://www.khan.co.kr/article/202612022034025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-03 01:32"
+    },
+    {
+     "source": "경향신문",
+     "title": "‘패가망신’ 경고에도 ‘미공개 M&amp;A 정보’로 200억원대 부당이득 적발",
+     "link": "https://www.khan.co.kr/article/202612021659011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-03 01:32"
+    },
+    {
+     "source": "SBS",
+     "title": "미공개 M&A 정보로 200억대 이득 혐의…상장사·PEF 임원 적발",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873923&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-02 12:16"
+    },
+    {
+     "source": "SBS",
+     "title": "미공개 M&A 정보로 200억대 이득 혐의…상장사·PEF 임원 적발",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873828&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-02 11:20"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "미공개 M&A 정보로 200억대 이득 혐의…상장사·PEF 임원 적발",
+     "link": "https://www.yna.co.kr/view/AKR20261202082800002",
+     "time": "2026-12-02 11:00"
+    }
+   ],
+   "id": "20261202-32"
+  },
+  {
+   "title": "포스코 노사, 단체교섭 조인식…기본임금 2.6% 인상",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-03 01:32",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "포스코 노사, 단체교섭 조인식…기본임금 2.6% 인상",
+     "link": "https://www.khan.co.kr/article/202612021734001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-03 01:32"
+    },
+    {
+     "source": "동아일보",
+     "title": "포스코 ‘기본급 2.6% 인상’ 협상 타결",
+     "link": "https://www.donga.com/news/Economy/article/all/20261202/135132958/2",
+     "time": "2026-12-03 00:30"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "포스코 노사, 단체교섭 조인식…\"상생·화합으로 철강위기 극복\"",
+     "link": "https://www.yna.co.kr/view/AKR20261202171100003",
+     "time": "2026-12-02 17:43"
+    }
+   ],
+   "id": "20261202-33"
+  },
+  {
+   "title": "현대엘리베이터, 이상훈 경영지원본부장 신임 대표이사 선임",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "매일경제",
+    "한국경제"
+   ],
+   "latest": "2026-12-03 01:32",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "현대엘리베이터, 이상훈 경영지원본부장 신임 대표이사 선임",
+     "link": "https://www.khan.co.kr/article/202612021419021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-03 01:32"
+    },
+    {
+     "source": "매일경제",
+     "title": "AIA생명, 리오 응 신임 대표이사 최종 선임…이사회 의장에 재키 찬",
+     "link": "https://www.mk.co.kr/news/economy/12223721",
+     "time": "2026-12-02 19:22"
+    },
+    {
+     "source": "한국경제",
+     "title": "현대엘리베이터 대표에 이상훈",
+     "link": "https://www.hankyung.com/article/2026120254941",
+     "time": "2026-12-02 18:34"
+    }
+   ],
+   "id": "20261202-34"
+  },
+  {
+   "title": "원/엔 환율 19년 만에 최저",
+   "media_count": 3,
+   "media": [
+    "뉴시스",
+    "매일경제",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-03 02:05",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "원/엔 환율 19년 만에 최저",
+     "link": "https://www.mk.co.kr/news/economy/12224154",
+     "time": "2026-12-03 02:05"
+    },
+    {
+     "source": "매일경제",
+     "title": "엔화 약세 어디까지…원·엔 환율 19년 만에 최저",
+     "link": "https://www.mk.co.kr/news/economy/12224107",
+     "time": "2026-12-03 01:39"
+    },
+    {
+     "source": "뉴시스",
+     "title": "브라질 11월 제조업 PMI 43.4·2.7P↓…생산·고용 위축 6년반 만에 최저\"",
+     "link": "https://www.newsis.com/view/NISX20261202_0003893110",
+     "time": "2026-12-02 17:28"
+    },
+    {
+     "source": "뉴시스",
+     "title": "11월 中 레이팅독 제조업 PMI 51.6·0.4P↓…\"3개월 만에 최저\"",
+     "link": "https://www.newsis.com/view/NISX20261201_0003890561",
+     "time": "2026-12-01 12:59"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "쌀값 5.5배·환율 7.1배 폭등…북한 시장 3년 만에 무슨 일이",
+     "link": "https://www.yna.co.kr/view/AKR20261201051500002",
+     "time": "2026-12-01 12:00"
+    }
+   ],
+   "id": "20261202-35"
+  },
+  {
+   "title": "825조 슈퍼예산 합의…미래기금 절충",
+   "media_count": 3,
+   "media": [
+    "뉴시스",
+    "동아일보",
+    "매일경제"
+   ],
+   "latest": "2026-12-03 02:44",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "825조 슈퍼예산 합의…미래기금 절충",
+     "link": "https://www.mk.co.kr/news/economy/12224302",
+     "time": "2026-12-03 02:44"
+    },
+    {
+     "source": "동아일보",
+     "title": "내년 예산 825조로 증액…미래기금 201조",
+     "link": "https://www.donga.com/news/Politics/article/all/20261202/135130628/1",
+     "time": "2026-12-02 23:51"
+    },
+    {
+     "source": "뉴시스",
+     "title": "825조 슈퍼예산 확정…정부안보다 4.1조 늘리고 국채 5조 더 줄여",
+     "link": "https://www.newsis.com/view/NISX20261202_0003893316",
+     "time": "2026-12-02 23:41"
+    }
+   ],
+   "id": "20261202-36"
   }
  ]
 }
