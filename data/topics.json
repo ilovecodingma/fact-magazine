@@ -1,9 +1,9 @@
 {
- "made_at": "2026-12-03 20:48",
- "article_count": 1737,
+ "made_at": "2026-12-04 10:28",
+ "article_count": 2220,
  "topics": [
   {
-   "title": "11월 수출 1216억弗 역대 최대…반도체 수출 비중 51.7%(종합2보)",
+   "title": "11월 수출 1216억달러 ‘사상 최대’…반도체 비중 절반 넘어",
    "media_count": 7,
    "media": [
     "경향신문",
@@ -63,27 +63,9 @@
      "title": "11월 수출 1216억弗 '역대 최대'…반도체 630억弗로 절반 넘어(종합)",
      "link": "https://www.newsis.com/view/NISX20261201_0003890241",
      "time": "2026-12-01 11:13"
-    },
-    {
-     "source": "뉴시스",
-     "title": "반도체 호황에 11월 수출 1216억弗…월 기준 '역대 최대'(1보)",
-     "link": "https://www.newsis.com/view/NISX20261201_0003889975",
-     "time": "2026-12-01 09:14"
-    },
-    {
-     "source": "뉴시스",
-     "title": "[속보]반도체 11월 수출 629.8억弗…3개월 연속 500억 달러 넘겨",
-     "link": "https://www.newsis.com/view/NISX20261201_0003889828",
-     "time": "2026-12-01 09:00"
-    },
-    {
-     "source": "뉴시스",
-     "title": "[속보]11월 수출 1216억弗 전년比 100.2%↑…3개월 연속 1100억弗 상회",
-     "link": "https://www.newsis.com/view/NISX20261201_0003889758",
-     "time": "2026-12-01 09:00"
     }
    ],
-   "id": "20261203-01"
+   "id": "20261204-01"
   },
   {
    "title": "차기 신한은행장에 김정남 신한펀드파트너스 대표 내정",
@@ -97,25 +79,31 @@
     "한겨레",
     "한국경제"
    ],
-   "latest": "2026-12-04 05:48",
+   "latest": "2026-12-04 19:28",
    "items": [
     {
      "source": "한겨레",
      "title": "차기 신한은행장에 김정남 신한펀드파트너스 대표 내정",
      "link": "https://www.hani.co.kr/arti/economy/finance/1290422.html",
-     "time": "2026-12-04 05:48"
+     "time": "2026-12-04 19:28"
     },
     {
      "source": "경향신문",
      "title": "차기 신한은행장에 김정남 후보 내정",
      "link": "https://www.khan.co.kr/article/202612032026015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-04 05:48"
+     "time": "2026-12-04 19:28"
     },
     {
      "source": "경향신문",
      "title": "차기 신한은행장에 김정남 신한펀드파트너스 사장 내정",
      "link": "https://www.khan.co.kr/article/202612031734001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-04 05:48"
+     "time": "2026-12-04 19:28"
+    },
+    {
+     "source": "경향신문",
+     "title": "김정남 차기 신한은행장 후보 “가계대출 아닌 기업금융 강화해야···포용금융 비용이라 생각 안 해”",
+     "link": "https://www.khan.co.kr/article/202612041105001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-04 19:28"
     },
     {
      "source": "매일경제",
@@ -178,7 +166,7 @@
      "time": "2026-12-03 01:32"
     }
    ],
-   "id": "20261203-02"
+   "id": "20261204-02"
   },
   {
    "title": "차기 하나은행장에 강성묵 하나금융 부회장 내정···카드 대표에는 오정택 부사장 추천",
@@ -254,7 +242,223 @@
      "time": "2026-12-02 19:13"
     }
    ],
-   "id": "20261203-03"
+   "id": "20261204-03"
+  },
+  {
+   "title": "서울 아파트값 2년 8개월 만에 하락…강남 이어 마포도",
+   "media_count": 6,
+   "media": [
+    "SBS",
+    "경향신문",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-04 19:28",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "서울 아파트값 140주 만에 하락 반전",
+     "link": "https://www.khan.co.kr/article/202612032153005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-04 19:28"
+    },
+    {
+     "source": "경향신문",
+     "title": "“서울 아파트값 0.01% 상승·하락, 이걸 매주 발표해야 하나”…통계 개편 목소리 커진다",
+     "link": "https://www.khan.co.kr/article/202612040600071/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-04 19:28"
+    },
+    {
+     "source": "SBS",
+     "title": "서울 집값 2년 8개월 만에 하락…본격 조정?",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876799&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-04 08:31"
+    },
+    {
+     "source": "SBS",
+     "title": "서울 집값 2년 8개월 만에 하락…본격 조정?",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877052&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-04 06:36"
+    },
+    {
+     "source": "한겨레",
+     "title": "서울 아파트값 1년9개월 만에 상승세 멈춰…본격 하락장은 미지수",
+     "link": "https://www.hani.co.kr/arti/economy/property/1290358.html",
+     "time": "2026-12-04 05:48"
+    },
+    {
+     "source": "경향신문",
+     "title": "서울 아파트값 2년8개월 만에 하락",
+     "link": "https://www.khan.co.kr/article/202612031400001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-04 05:48"
+    },
+    {
+     "source": "동아일보",
+     "title": "서울 아파트값, 95주만에 꺾였다",
+     "link": "https://www.donga.com/news/Economy/article/all/20261204/135140884/2",
+     "time": "2026-12-04 04:30"
+    },
+    {
+     "source": "SBS",
+     "title": "서울 집값 2년 8개월 만에 하락…본격 조정?",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876971&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-04 00:20"
+    },
+    {
+     "source": "SBS",
+     "title": "서울 아파트값 2년 8개월 만에 하락…강남 이어 마포도",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876373&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-03 17:07"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "국토장관, 서울 아파트값 하락에 \"한주 하락보다 한채의 착공\"",
+     "link": "https://www.yna.co.kr/view/AKR20261203142500003",
+     "time": "2026-12-03 15:17"
+    },
+    {
+     "source": "SBS",
+     "title": "서울 아파트 매매가격 0.01% 떨어져…2년 8개월 만에 하락 전환",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876263&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-03 15:07"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "서울 아파트값 하락 추세로 이어지나…금리·대출 등 변수",
+     "link": "https://www.yna.co.kr/view/AKR20261203130800003",
+     "time": "2026-12-03 14:46"
+    },
+    {
+     "source": "뉴시스",
+     "title": "서울 아파트값 95주 만에 하락 전환…대세하락 오나",
+     "link": "https://www.newsis.com/view/NISX20261203_0003894000",
+     "time": "2026-12-03 14:02"
+    },
+    {
+     "source": "뉴시스",
+     "title": "[속보]서울 아파트값 하락 전환…94주 연속 상승 마감",
+     "link": "https://www.newsis.com/view/NISX20261203_0003894383",
+     "time": "2026-12-03 14:00"
+    }
+   ],
+   "id": "20261204-04"
+  },
+  {
+   "title": "[속보] 산업은행 “퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사”",
+   "media_count": 6,
+   "media": [
+    "SBS",
+    "동아일보",
+    "매일경제",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2026-12-05 02:45",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "[속보] 산업은행 “퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사”",
+     "link": "https://www.mk.co.kr/news/economy/12226430",
+     "time": "2026-12-05 02:45"
+    },
+    {
+     "source": "한겨레",
+     "title": "산업은행도 해킹…퇴직연금 가입정보 유출 가능성",
+     "link": "https://www.hani.co.kr/arti/economy/finance/1290615.html",
+     "time": "2026-12-04 19:28"
+    },
+    {
+     "source": "동아일보",
+     "title": "산은, 퇴직연금-뱅킹 시스템 해킹 의심… NH투자증권도 추가 유출 확인",
+     "link": "https://www.donga.com/news/Economy/article/all/20261204/135145978/1",
+     "time": "2026-12-04 19:20"
+    },
+    {
+     "source": "SBS",
+     "title": "산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878386&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-04 18:45"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
+     "link": "https://www.yna.co.kr/view/AKR20261204156900002",
+     "time": "2026-12-04 17:47"
+    },
+    {
+     "source": "한국경제",
+     "title": "[속보] 산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
+     "link": "https://www.hankyung.com/article/2026120406487",
+     "time": "2026-12-04 17:44"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "[속보] 산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
+     "link": "https://www.yna.co.kr/view/AKR20261204155900002",
+     "time": "2026-12-04 17:42"
+    }
+   ],
+   "id": "20261204-05"
+  },
+  {
+   "title": "[속보] OECD, 한국 성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
+   "media_count": 6,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "동아일보",
+    "매일경제",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-05 04:05",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "[속보] OECD, 한국 성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
+     "link": "https://www.mk.co.kr/news/economy/12226491",
+     "time": "2026-12-05 04:05"
+    },
+    {
+     "source": "매일경제",
+     "title": "\"내년 韓 경제성장률 3.1%\"… OECD,전망치 0.5%P 상향",
+     "link": "https://www.mk.co.kr/news/economy/12226479",
+     "time": "2026-12-05 04:00"
+    },
+    {
+     "source": "한겨레",
+     "title": "OECD, 한국 성장률 전망 올해 3.8%·내년 3.1%로 상향",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1290622.html",
+     "time": "2026-12-04 19:28"
+    },
+    {
+     "source": "경향신문",
+     "title": "OECD, 올해 한국 성장률 3.8%·내년 3.1%로 ‘2년 연속 3%’ 전망",
+     "link": "https://www.khan.co.kr/article/202612041900001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-04 19:28"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "OECD, 한국 성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
+     "link": "https://www.yna.co.kr/view/AKR20261204130700002",
+     "time": "2026-12-04 19:00"
+    },
+    {
+     "source": "뉴시스",
+     "title": "OECD, 내년 韓 성장 전망 2.6→3.1% 상향…올해는 3.8%",
+     "link": "https://www.newsis.com/view/NISX20261204_0003896031",
+     "time": "2026-12-04 19:00"
+    },
+    {
+     "source": "동아일보",
+     "title": "OECD, 내년 韓 경제 성장률, 3.1%로 전망…2년 연속 3%대 예측",
+     "link": "https://www.donga.com/news/Economy/article/all/20261204/135143879/1",
+     "time": "2026-12-04 19:00"
+    }
+   ],
+   "id": "20261204-06"
   },
   {
    "title": "한일, 통화스와프 3년 연장 계약 체결…100억 달러 규모",
@@ -299,58 +503,7 @@
      "time": "2026-12-01 14:00"
     }
    ],
-   "id": "20261203-04"
-  },
-  {
-   "title": "韓잠재성장률 2.3%→2.4%…반도체 덕에 26년만에 반등",
-   "media_count": 5,
-   "media": [
-    "경향신문",
-    "뉴시스",
-    "매일경제",
-    "한겨레",
-    "한국경제"
-   ],
-   "latest": "2026-12-03 02:36",
-   "items": [
-    {
-     "source": "매일경제",
-     "title": "韓잠재성장률 2.3%→2.4%…반도체 덕에 26년만에 반등",
-     "link": "https://www.mk.co.kr/news/economy/12224243",
-     "time": "2026-12-03 02:36"
-    },
-    {
-     "source": "한겨레",
-     "title": "잠재성장률 2.4%로 반등…반도체 생산성이 기초체력 끌어올려",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1290137.html",
-     "time": "2026-12-03 01:32"
-    },
-    {
-     "source": "경향신문",
-     "title": "한은 “잠재성장률 26년 만에 2.4%로 첫 반등” 지속엔 물음표",
-     "link": "https://www.khan.co.kr/article/202612022136005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-03 01:32"
-    },
-    {
-     "source": "경향신문",
-     "title": "추락하던 잠재성장률, 2.4%로 반등···AI 반도체가 돌려세웠지만 한국 경제 체력 회복됐나",
-     "link": "https://www.khan.co.kr/article/202612021739001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-03 01:32"
-    },
-    {
-     "source": "뉴시스",
-     "title": "이형일, 잠재성장률 2.4% 반등에 \"양극화 대응·구조개혁 속도\"",
-     "link": "https://www.newsis.com/view/NISX20261202_0003893287",
-     "time": "2026-12-02 21:03"
-    },
-    {
-     "source": "한국경제",
-     "title": "韓 잠재성장률, 2000년대 들어 첫 반등",
-     "link": "https://www.hankyung.com/article/2026120254431",
-     "time": "2026-12-02 17:59"
-    }
-   ],
-   "id": "20261203-05"
+   "id": "20261204-07"
   },
   {
    "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과",
@@ -401,7 +554,7 @@
      "time": "2026-12-02 22:09"
     }
    ],
-   "id": "20261203-06"
+   "id": "20261204-08"
   },
   {
    "title": "HD현대, 연말 이웃사랑 성금 30억 기탁",
@@ -439,7 +592,7 @@
      "time": "2026-12-01 14:03"
     }
    ],
-   "id": "20261203-07"
+   "id": "20261204-09"
   },
   {
    "title": "납품대금 일찍 주는 대가로 이자 공제…농협유통에 과징금 42억원",
@@ -477,7 +630,51 @@
      "time": "2026-12-02 12:00"
     }
    ],
-   "id": "20261203-08"
+   "id": "20261204-10"
+  },
+  {
+   "title": "잠재성장률 2.4%로 반등…반도체 생산성이 기초체력 끌어올려",
+   "media_count": 4,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-03 01:32",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "잠재성장률 2.4%로 반등…반도체 생산성이 기초체력 끌어올려",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1290137.html",
+     "time": "2026-12-03 01:32"
+    },
+    {
+     "source": "경향신문",
+     "title": "한은 “잠재성장률 26년 만에 2.4%로 첫 반등” 지속엔 물음표",
+     "link": "https://www.khan.co.kr/article/202612022136005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-03 01:32"
+    },
+    {
+     "source": "경향신문",
+     "title": "추락하던 잠재성장률, 2.4%로 반등···AI 반도체가 돌려세웠지만 한국 경제 체력 회복됐나",
+     "link": "https://www.khan.co.kr/article/202612021739001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-03 01:32"
+    },
+    {
+     "source": "뉴시스",
+     "title": "이형일, 잠재성장률 2.4% 반등에 \"양극화 대응·구조개혁 속도\"",
+     "link": "https://www.newsis.com/view/NISX20261202_0003893287",
+     "time": "2026-12-02 21:03"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "반등하는 한국경제 기초체력…한은, 잠재성장률 2.3→2.4% 추정",
+     "link": "https://www.yna.co.kr/view/AKR20261202090100002",
+     "time": "2026-12-02 12:00"
+    }
+   ],
+   "id": "20261204-11"
   },
   {
    "title": "건설정책연구원 \"내년 수도권 매매가 2∼3%, 전셋값은 3∼4% 상승\"",
@@ -515,7 +712,7 @@
      "time": "2026-12-01 15:00"
     }
    ],
-   "id": "20261203-09"
+   "id": "20261204-12"
   },
   {
    "title": "카드·캐피탈사도 ‘사잇돌대출’ 출시…중신용자 최대 3000만원",
@@ -565,7 +762,7 @@
      "time": "2026-12-02 12:00"
     }
    ],
-   "id": "20261203-10"
+   "id": "20261204-13"
   },
   {
    "title": "[속보] 11월 소비자물가 2.7% 상승…3개월 연속 2% 중후반",
@@ -609,89 +806,45 @@
      "time": "2026-12-02 08:35"
     }
    ],
-   "id": "20261203-11"
+   "id": "20261204-14"
   },
   {
-   "title": "위례신사선 하남 연장·GTX-D·F, 5차 국가철도망 반영",
+   "title": "포스코 노사, 5개월 만에 단체교섭 마무리…\"상생·화합으로 철강위기 돌파\"",
    "media_count": 4,
    "media": [
     "경향신문",
-    "뉴시스",
     "매일경제",
-    "연합뉴스"
+    "연합뉴스",
+    "한국경제"
    ],
-   "latest": "2026-12-03 13:44",
+   "latest": "2026-12-04 09:45",
    "items": [
     {
-     "source": "뉴시스",
-     "title": "2035년까지 'GTX D·E·F' 추진…국가철도망에 반영",
-     "link": "https://www.newsis.com/view/NISX20261203_0003893810",
-     "time": "2026-12-03 13:44"
+     "source": "한국경제",
+     "title": "포스코 노사, 5개월 만에 단체교섭 마무리…\"상생·화합으로 철강위기 돌파\"",
+     "link": "https://www.hankyung.com/article/202612025356i",
+     "time": "2026-12-04 09:45"
     },
     {
      "source": "매일경제",
-     "title": "104조 들여 철도망 새판 짠다 … GTX D·E·F 모두 반영",
-     "link": "https://www.mk.co.kr/news/economy/12224299",
-     "time": "2026-12-03 02:44"
+     "title": "[포토] 포스코 노사, 5개월 만에 교섭 마무리",
+     "link": "https://www.mk.co.kr/news/economy/12224404",
+     "time": "2026-12-03 04:39"
     },
     {
      "source": "경향신문",
-     "title": "김교흥 의원 “GTX-D·E 노선, 제5차 국가철도망계획에 반영”",
-     "link": "https://www.khan.co.kr/article/202612021439011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "title": "포스코 노사, 단체교섭 조인식…기본임금 2.6% 인상",
+     "link": "https://www.khan.co.kr/article/202612021734001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
      "time": "2026-12-03 01:32"
     },
     {
      "source": "연합뉴스",
-     "title": "위례신사선 하남 연장·GTX-D·F, 5차 국가철도망 반영",
-     "link": "https://www.yna.co.kr/view/AKR20261202155800061",
-     "time": "2026-12-02 16:46"
-    },
-    {
-     "source": "뉴시스",
-     "title": "GTX-D·E·F 담긴 5차 국가철도망 계획 4일 공개…투자 규모 103.6조",
-     "link": "https://www.newsis.com/view/NISX20261202_0003891660",
-     "time": "2026-12-02 11:00"
+     "title": "포스코 노사, 단체교섭 조인식…\"상생·화합으로 철강위기 극복\"",
+     "link": "https://www.yna.co.kr/view/AKR20261202171100003",
+     "time": "2026-12-02 17:43"
     }
    ],
-   "id": "20261203-12"
-  },
-  {
-   "title": "반도체 호황에… 소부장 구직 지원자 2배로 껑충",
-   "media_count": 4,
-   "media": [
-    "경향신문",
-    "동아일보",
-    "매일경제",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-04 02:44",
-   "items": [
-    {
-     "source": "매일경제",
-     "title": "반도체 호황에 … 원화값 1310원대",
-     "link": "https://www.mk.co.kr/news/economy/12225486",
-     "time": "2026-12-04 02:44"
-    },
-    {
-     "source": "동아일보",
-     "title": "반도체 호황에… 소부장 구직 지원자 2배로 껑충",
-     "link": "https://www.donga.com/news/Economy/article/all/20261203/135140004/2",
-     "time": "2026-12-04 00:30"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "S&P \"반도체 호황…韓성장률, 올해 3.7%·내년 3.0% 전망\"",
-     "link": "https://www.yna.co.kr/view/AKR20261203148100008",
-     "time": "2026-12-03 15:54"
-    },
-    {
-     "source": "경향신문",
-     "title": "한은 “반도체 ‘집중형 호황’은 위험…소부장 기업 키워야”",
-     "link": "https://www.khan.co.kr/article/202611302121015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-01 18:39"
-    }
-   ],
-   "id": "20261203-13"
+   "id": "20261204-15"
   },
   {
    "title": "통합 대한항공 사장에 송보영 아시아나 대표 내정",
@@ -702,25 +855,25 @@
     "한겨레",
     "한국경제"
    ],
-   "latest": "2026-12-04 05:48",
+   "latest": "2026-12-04 19:28",
    "items": [
     {
      "source": "한겨레",
      "title": "통합 대한항공 사장에 송보영 아시아나 대표 내정",
      "link": "https://www.hani.co.kr/arti/economy/marketing/1290424.html",
-     "time": "2026-12-04 05:48"
+     "time": "2026-12-04 19:28"
     },
     {
      "source": "경향신문",
      "title": "이석준 CJ미래경영연구원장, 중앙일보 새 대표에 내정",
      "link": "https://www.khan.co.kr/article/202612032006015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-04 05:48"
+     "time": "2026-12-04 19:28"
     },
     {
      "source": "경향신문",
      "title": "중앙일보 대표에 이석준 CJ미래경영연구원장 내정",
      "link": "https://www.khan.co.kr/article/202612031931001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-04 05:48"
+     "time": "2026-12-04 19:28"
     },
     {
      "source": "동아일보",
@@ -741,51 +894,7 @@
      "time": "2026-12-03 17:49"
     }
    ],
-   "id": "20261203-14"
-  },
-  {
-   "title": "<span>‘한밤 호출’ 이해욱 회장 갑질 논란에…DL이앤씨 “직접 업무 지시 제한”</span>",
-   "media_count": 4,
-   "media": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "latest": "2026-12-04 05:48",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "<span>‘한밤 호출’ 이해욱 회장 갑질 논란에…DL이앤씨 “직접 업무 지시 제한”</span>",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1290311.html",
-     "time": "2026-12-04 05:48"
-    },
-    {
-     "source": "동아일보",
-     "title": "‘갑질’ 이해욱 회장 사과 없는 DL이앤씨 대책…“진정성 의심”",
-     "link": "https://www.donga.com/news/Economy/article/all/20261203/135139686/1",
-     "time": "2026-12-03 18:16"
-    },
-    {
-     "source": "SBS",
-     "title": "DL이앤씨 \"회장 업무지시 제한\"…'사내 갑질' 논란 이후 첫 쇄신책",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875842&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-03 12:22"
-    },
-    {
-     "source": "SBS",
-     "title": "회장 갑질 논란에…이사회 연 DL이앤씨 '쇄신책' 봤더니",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875350&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-03 10:42"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "DL이앤씨 긴급이사회…회장 갑질 논란 등 현안 논의",
-     "link": "https://www.yna.co.kr/view/AKR20261202188200003",
-     "time": "2026-12-02 21:29"
-    }
-   ],
-   "id": "20261203-15"
+   "id": "20261204-16"
   },
   {
    "title": "‘반도체 달러’에 외국인들 코스피 귀환…달러 환율 1321원, 26개월 만에 최저",
@@ -796,13 +905,19 @@
     "연합뉴스",
     "한국경제"
    ],
-   "latest": "2026-12-04 05:48",
+   "latest": "2026-12-04 19:28",
    "items": [
     {
      "source": "경향신문",
      "title": "‘반도체 달러’에 외국인들 코스피 귀환…달러 환율 1321원, 26개월 만에 최저",
      "link": "https://www.khan.co.kr/article/202612032015005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-04 05:48"
+     "time": "2026-12-04 19:28"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "씨티 \"원/달러 환율 1,270원까지 하락할 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261204130200002",
+     "time": "2026-12-04 16:15"
     },
     {
      "source": "한국경제",
@@ -829,7 +944,119 @@
      "time": "2026-12-02 15:51"
     }
    ],
-   "id": "20261203-16"
+   "id": "20261204-17"
+  },
+  {
+   "title": "코스닥 이어 코스피도 급락장에 매도 사이드카 발동",
+   "media_count": 4,
+   "media": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-04 19:28",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "‘오픈AI발 충격’에 코스피·코스닥 동시 매도 사이드카",
+     "link": "https://www.hani.co.kr/arti/economy/finance/1290572.html",
+     "time": "2026-12-04 19:28"
+    },
+    {
+     "source": "SBS",
+     "title": "코스닥 이어 코스피도 급락장에 매도 사이드카 발동",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878023&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-04 15:56"
+    },
+    {
+     "source": "SBS",
+     "title": "코스닥, 장중 5%대 급락…매도 사이드카 발동",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877949&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-04 15:00"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "코스닥 이어 코스피도 급락장에 매도 사이드카 발동(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261204106451008",
+     "time": "2026-12-04 14:56"
+    },
+    {
+     "source": "동아일보",
+     "title": "[속보]코스닥 이어 코스피도 매도 사이드카…4%대 급락",
+     "link": "https://www.donga.com/news/Economy/article/all/20261204/135143953/1",
+     "time": "2026-12-04 14:49"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "[속보] 코스닥 이어 코스피도 매도 사이드카…4%대 급락",
+     "link": "https://www.yna.co.kr/view/AKR20261204110800008",
+     "time": "2026-12-04 14:44"
+    },
+    {
+     "source": "동아일보",
+     "title": "오픈AI 매출 부진 소식에 코스닥 급락…매도 사이드카 발동",
+     "link": "https://www.donga.com/news/Economy/article/all/20261204/135143856/1",
+     "time": "2026-12-04 14:32"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "코스닥, 장중 5%대 급락…매도 사이드카 발동",
+     "link": "https://www.yna.co.kr/view/AKR20261204106400008",
+     "time": "2026-12-04 14:24"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "[속보] 코스닥 4.8% 급락…매도 사이드카 발동",
+     "link": "https://www.yna.co.kr/view/AKR20261204104300008",
+     "time": "2026-12-04 14:14"
+    }
+   ],
+   "id": "20261204-18"
+  },
+  {
+   "title": "동대구~창원 30분대로 짧아진다…경남 4개 노선, 국가철도망 계획에 반영",
+   "media_count": 4,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "매일경제",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-05 02:46",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "제5차 국가철도망 구축 계획 … 문제는 돈",
+     "link": "https://www.mk.co.kr/news/economy/12226444",
+     "time": "2026-12-05 02:46"
+    },
+    {
+     "source": "경향신문",
+     "title": "동대구~창원 30분대로 짧아진다…경남 4개 노선, 국가철도망 계획에 반영",
+     "link": "https://www.khan.co.kr/article/202612041140011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-04 19:28"
+    },
+    {
+     "source": "뉴시스",
+     "title": "5차 계획 부동산 시장 영향은…\"착공·개통 때 집값 호재로\"[국가철도망]",
+     "link": "https://www.newsis.com/view/NISX20261204_0003896425",
+     "time": "2026-12-04 16:55"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "남부광역철도 등 경기도 29개 사업 국가철도망 계획 반영",
+     "link": "https://www.yna.co.kr/view/AKR20261204131000060",
+     "time": "2026-12-04 16:11"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "대구·경북 순환철도·신공항 광역철도 국가철도망 계획 반영",
+     "link": "https://www.yna.co.kr/view/AKR20261204122700053",
+     "time": "2026-12-04 15:35"
+    }
+   ],
+   "id": "20261204-19"
   },
   {
    "title": "공정위, ‘시몬스’ 대리점 불공정 제재…“대리점과 일방적 계약해지 부당”",
@@ -860,7 +1087,7 @@
      "time": "2026-12-01 12:00"
     }
    ],
-   "id": "20261203-17"
+   "id": "20261204-20"
   },
   {
    "title": "5만5천원에 5G 무제한, 덜 쓰면 포인트로…KT, 신규 요금제 ‘냅냅’ 출시",
@@ -891,7 +1118,7 @@
      "time": "2026-12-01 13:56"
     }
    ],
-   "id": "20261203-18"
+   "id": "20261204-21"
   },
   {
    "title": "‘10개월 만에 2배 성장’ 커버드콜 ETF…금감원 “상당한 원금손실 가능성 유념해야”",
@@ -922,7 +1149,7 @@
      "time": "2026-12-01 12:00"
     }
    ],
-   "id": "20261203-19"
+   "id": "20261204-22"
   },
   {
    "title": "차기 국민은행장에 서기원 부행장…“세대교체 방점”",
@@ -953,7 +1180,7 @@
      "time": "2026-12-01 17:41"
     }
    ],
-   "id": "20261203-20"
+   "id": "20261204-23"
   },
   {
    "title": "LG전자, CES서 ‘두 다리로 선’ 로봇 클로이드 첫 공개",
@@ -984,7 +1211,7 @@
      "time": "2026-12-01 16:49"
     }
    ],
-   "id": "20261203-21"
+   "id": "20261204-24"
   },
   {
    "title": "블룸버그 “한은, 물가 우선 ‘대담한 베팅’…AI 신뢰 무너지면 주된 피해국”",
@@ -1015,7 +1242,7 @@
      "time": "2026-12-01 14:26"
     }
    ],
-   "id": "20261203-22"
+   "id": "20261204-25"
   },
   {
    "title": "한화생명도 해킹당했다…고객·설계사 288명 개인정보 유출",
@@ -1046,7 +1273,7 @@
      "time": "2026-12-01 16:50"
     }
    ],
-   "id": "20261203-23"
+   "id": "20261204-26"
   },
   {
    "title": "수협은행장 선임 또 불발…결국 내년으로 미뤄져",
@@ -1077,7 +1304,7 @@
      "time": "2026-12-01 15:56"
     }
    ],
-   "id": "20261203-24"
+   "id": "20261204-27"
   },
   {
    "title": "‘석유 최고가격제’ 정유사에 1조 보전…그래도 반발하는 이유는",
@@ -1108,7 +1335,7 @@
      "time": "2026-12-01 17:15"
     }
    ],
-   "id": "20261203-25"
+   "id": "20261204-28"
   },
   {
    "title": "안덕수 국세청장 “민생침해 탈세, 엄정 대응”",
@@ -1145,7 +1372,7 @@
      "time": "2026-12-02 16:30"
     }
    ],
-   "id": "20261203-26"
+   "id": "20261204-29"
   },
   {
    "title": "미공개 M&A 정보로 200억대 이득 혐의…상장사·PEF 임원 적발",
@@ -1188,38 +1415,7 @@
      "time": "2026-12-02 11:00"
     }
    ],
-   "id": "20261203-27"
-  },
-  {
-   "title": "포스코 노사, 단체교섭 조인식…기본임금 2.6% 인상",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-03 01:32",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "포스코 노사, 단체교섭 조인식…기본임금 2.6% 인상",
-     "link": "https://www.khan.co.kr/article/202612021734001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-03 01:32"
-    },
-    {
-     "source": "동아일보",
-     "title": "포스코 ‘기본급 2.6% 인상’ 협상 타결",
-     "link": "https://www.donga.com/news/Economy/article/all/20261202/135132958/2",
-     "time": "2026-12-03 00:30"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "포스코 노사, 단체교섭 조인식…\"상생·화합으로 철강위기 극복\"",
-     "link": "https://www.yna.co.kr/view/AKR20261202171100003",
-     "time": "2026-12-02 17:43"
-    }
-   ],
-   "id": "20261203-28"
+   "id": "20261204-30"
   },
   {
    "title": "현대엘리베이터, 이상훈 경영지원본부장 신임 대표이사 선임",
@@ -1250,7 +1446,7 @@
      "time": "2026-12-02 18:34"
     }
    ],
-   "id": "20261203-29"
+   "id": "20261204-31"
   },
   {
    "title": "'집값 띄우기' 의심 미등기 아파트 거래 1천518건 전수조사",
@@ -1287,7 +1483,7 @@
      "time": "2026-12-02 11:00"
     }
    ],
-   "id": "20261203-30"
+   "id": "20261204-32"
   },
   {
    "title": "채용 특혜 논란에…민경천 한우자조금관리위원장 사의",
@@ -1318,7 +1514,7 @@
      "time": "2026-12-01 18:39"
     }
    ],
-   "id": "20261203-31"
+   "id": "20261204-33"
   },
   {
    "title": "내년도 재생에너지·석유비축 예산 줄줄이 삭감",
@@ -1349,7 +1545,7 @@
      "time": "2026-12-03 14:46"
     }
    ],
-   "id": "20261203-32"
+   "id": "20261204-34"
   },
   {
    "title": "하나증권 각자대표 정영균-박재현",
@@ -1380,7 +1576,7 @@
      "time": "2026-12-03 16:58"
     }
    ],
-   "id": "20261203-33"
+   "id": "20261204-35"
   },
   {
    "title": "동원F&B 신임 대표 정문목, 김성용 대표는 부회장 승진",
@@ -1423,7 +1619,7 @@
      "time": "2026-12-03 17:00"
     }
    ],
-   "id": "20261203-34"
+   "id": "20261204-36"
   },
   {
    "title": "노동부 예산 39조4901억원... AI 부정행위 방지 예산 213억원으로 급증",
@@ -1454,106 +1650,7 @@
      "time": "2026-12-01 16:50"
     }
    ],
-   "id": "20261203-35"
-  },
-  {
-   "title": "배터리 별도 리스·생산세액공제…국산 전기차 경쟁력 회복약 될까",
-   "media_count": 3,
-   "media": [
-    "동아일보",
-    "매일경제",
-    "한겨레"
-   ],
-   "latest": "2026-12-04 05:48",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "배터리 별도 리스·생산세액공제…국산 전기차 경쟁력 회복약 될까",
-     "link": "https://www.hani.co.kr/arti/economy/car/1290232.html",
-     "time": "2026-12-04 05:48"
-    },
-    {
-     "source": "동아일보",
-     "title": "‘배터리 구독’에 생산세액공제…국산 전기차 싸진다",
-     "link": "https://www.donga.com/news/Economy/article/all/20261202/135131353/1",
-     "time": "2026-12-02 17:11"
-    },
-    {
-     "source": "매일경제",
-     "title": "전기차 생산세액공제…국회 재경위서 의결",
-     "link": "https://www.mk.co.kr/news/economy/12222019",
-     "time": "2026-12-01 05:02"
-    }
-   ],
-   "id": "20261203-36"
-  },
-  {
-   "title": "로봇이 배터리 장착…현대차, 30년 만에 국내 완성차 공장 세워",
-   "media_count": 3,
-   "media": [
-    "SBS",
-    "한겨레",
-    "한국경제"
-   ],
-   "latest": "2026-12-04 05:48",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "로봇이 배터리 장착…현대차, 30년 만에 국내 완성차 공장 세워",
-     "link": "https://www.hani.co.kr/arti/economy/marketing/1290435.html",
-     "time": "2026-12-04 05:48"
-    },
-    {
-     "source": "SBS",
-     "title": "30년 만에 '전용 공장'…억대 몸값 증명하려면",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876810&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-04 03:43"
-    },
-    {
-     "source": "한국경제",
-     "title": "현대차 30년 만에 국내 신공장…\"울산을 전기차 심장으로\"",
-     "link": "https://www.hankyung.com/article/2026120382721",
-     "time": "2026-12-03 17:45"
-    },
-    {
-     "source": "SBS",
-     "title": "30년 만에 국내 현대차 신공장…정의선 \"미래 모빌리티 전환의 이정표\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876180&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-03 14:37"
-    }
-   ],
-   "id": "20261203-37"
-  },
-  {
-   "title": "두나무 김형년 부회장 사의…“네이버와 합병 완주할 수 없어”",
-   "media_count": 3,
-   "media": [
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "latest": "2026-12-04 05:48",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "두나무 김형년 부회장 사의…“네이버와 합병 완주할 수 없어”",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1290414.html",
-     "time": "2026-12-04 05:48"
-    },
-    {
-     "source": "한국경제",
-     "title": "두나무 김형년 부회장, 네이버 결합 심사 결과 앞두고 사의",
-     "link": "https://www.hankyung.com/article/2026120379597",
-     "time": "2026-12-03 16:58"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "두나무 김형년 부회장 사의 표명…\"규제가 혁신 가로막아\"",
-     "link": "https://www.yna.co.kr/view/AKR20261203161100002",
-     "time": "2026-12-03 16:31"
-    }
-   ],
-   "id": "20261203-38"
+   "id": "20261204-37"
   },
   {
    "title": "정부, 농어촌 기본소득 내년엔 19곳 더…2년간 월 15만원씩 지원",
@@ -1584,112 +1681,44 @@
      "time": "2026-12-03 17:20"
     }
    ],
-   "id": "20261203-39"
+   "id": "20261204-38"
   },
   {
-   "title": "서울 아파트값 140주 만에 하락 반전",
+   "title": "DL이앤씨 \"회장 업무지시 제한\"…'사내 갑질' 논란 이후 첫 쇄신책",
    "media_count": 3,
    "media": [
-    "경향신문",
-    "동아일보",
+    "SBS",
+    "연합뉴스",
     "한겨레"
    ],
    "latest": "2026-12-04 05:48",
    "items": [
     {
      "source": "한겨레",
-     "title": "서울 아파트값 1년9개월 만에 상승세 멈춰…본격 하락장은 미지수",
-     "link": "https://www.hani.co.kr/arti/economy/property/1290358.html",
+     "title": "<span>‘한밤 호출’ 이해욱 회장 갑질 논란에…DL이앤씨 “직접 업무 지시 제한”</span>",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1290311.html",
      "time": "2026-12-04 05:48"
     },
     {
-     "source": "경향신문",
-     "title": "서울 아파트값 140주 만에 하락 반전",
-     "link": "https://www.khan.co.kr/article/202612032153005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-04 05:48"
+     "source": "SBS",
+     "title": "DL이앤씨 \"회장 업무지시 제한\"…'사내 갑질' 논란 이후 첫 쇄신책",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875842&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-03 12:22"
     },
     {
-     "source": "경향신문",
-     "title": "서울 아파트값 2년8개월 만에 하락",
-     "link": "https://www.khan.co.kr/article/202612031400001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-04 05:48"
+     "source": "SBS",
+     "title": "회장 갑질 논란에…이사회 연 DL이앤씨 '쇄신책' 봤더니",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875350&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-03 10:42"
     },
     {
-     "source": "동아일보",
-     "title": "서울 아파트값, 95주만에 꺾였다",
-     "link": "https://www.donga.com/news/Economy/article/all/20261204/135140884/2",
-     "time": "2026-12-04 04:30"
+     "source": "연합뉴스",
+     "title": "DL이앤씨 긴급이사회…회장 갑질 논란 등 현안 논의",
+     "link": "https://www.yna.co.kr/view/AKR20261202188200003",
+     "time": "2026-12-02 21:29"
     }
    ],
-   "id": "20261203-40"
-  },
-  {
-   "title": "한화시스템, 국내 최대 규모 태양광 발전소 구축 사업 수주",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "동아일보",
-    "한국경제"
-   ],
-   "latest": "2026-12-04 05:48",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "한화시스템, 국내 최대 ‘해남 태양광발전소’ 구축 사업 수주",
-     "link": "https://www.khan.co.kr/article/202612032013015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-04 05:48"
-    },
-    {
-     "source": "경향신문",
-     "title": "한화시스템, 국내 최대 규모 태양광 발전소 구축 사업 수주",
-     "link": "https://www.khan.co.kr/article/202612031421001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-04 05:48"
-    },
-    {
-     "source": "한국경제",
-     "title": "[포토] 한화시스템, 국내 최대 태양광 사업 계약",
-     "link": "https://www.hankyung.com/article/2026120382361",
-     "time": "2026-12-03 17:57"
-    },
-    {
-     "source": "동아일보",
-     "title": "한화시스템, 국방 초거대 AI 사업 수주…軍 지휘통제체계 지능화 나선다",
-     "link": "https://www.donga.com/news/Economy/article/all/20261201/135122486/1",
-     "time": "2026-12-01 15:44"
-    }
-   ],
-   "id": "20261203-41"
-  },
-  {
-   "title": "국가채무비율 48%로 낮췄지만…미래기금에 기댄 825조 예산",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "동아일보",
-    "매일경제"
-   ],
-   "latest": "2026-12-04 05:48",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "국가채무비율 48%로 낮췄지만…미래기금에 기댄 825조 예산",
-     "link": "https://www.khan.co.kr/article/202612031805001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-04 05:48"
-    },
-    {
-     "source": "매일경제",
-     "title": "825조 슈퍼예산 합의…미래기금 절충",
-     "link": "https://www.mk.co.kr/news/economy/12224302",
-     "time": "2026-12-03 02:44"
-    },
-    {
-     "source": "동아일보",
-     "title": "내년 예산 825조로 증액…미래기금 201조",
-     "link": "https://www.donga.com/news/Politics/article/all/20261202/135130628/1",
-     "time": "2026-12-02 23:51"
-    }
-   ],
-   "id": "20261203-42"
+   "id": "20261204-39"
   },
   {
    "title": "BNK금융 ‘부산·경남은행 통합 검토’ 공식화에···노동계 “불매운동” 반발",
@@ -1726,7 +1755,7 @@
      "time": "2026-12-02 18:24"
     }
    ],
-   "id": "20261203-43"
+   "id": "20261204-40"
   },
   {
    "title": "소상공인 절반 이상 “내년 경기 더 나빠질 것”···5곳 중 1곳은 폐업 고려",
@@ -1757,7 +1786,397 @@
      "time": "2026-12-03 21:01"
     }
    ],
-   "id": "20261203-44"
+   "id": "20261204-41"
+  },
+  {
+   "title": "S&P \"반도체 호황…한국 성장률, 올해 3.7%·내년 3% 전망\"",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "매일경제",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-04 10:29",
+   "items": [
+    {
+     "source": "SBS",
+     "title": "S&P \"반도체 호황…한국 성장률, 올해 3.7%·내년 3% 전망\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877433&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-04 10:29"
+    },
+    {
+     "source": "매일경제",
+     "title": "반도체 호황에 … 원화값 1310원대",
+     "link": "https://www.mk.co.kr/news/economy/12225486",
+     "time": "2026-12-04 02:44"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "S&P \"반도체 호황…韓성장률, 올해 3.7%·내년 3.0% 전망\"",
+     "link": "https://www.yna.co.kr/view/AKR20261203148100008",
+     "time": "2026-12-03 15:54"
+    }
+   ],
+   "id": "20261204-42"
+  },
+  {
+   "title": "모셔널, 美서 무인 로보택시 상용서비스",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "동아일보",
+    "한국경제"
+   ],
+   "latest": "2026-12-04 17:37",
+   "items": [
+    {
+     "source": "한국경제",
+     "title": "모셔널, 美서 무인 로보택시 상용서비스",
+     "link": "https://www.hankyung.com/article/2026120405781",
+     "time": "2026-12-04 17:37"
+    },
+    {
+     "source": "동아일보",
+     "title": "모셔널, 美 라스베이거스서 로보택시 상용 서비스 시작…우버로 호출",
+     "link": "https://www.donga.com/news/Economy/article/all/20261204/135143161/1",
+     "time": "2026-12-04 13:49"
+    },
+    {
+     "source": "경향신문",
+     "title": "6년 만에 ‘무인’ 로보택시 운행 시작한 현대차 모셔널…웨이모와 격차는?",
+     "link": "https://www.khan.co.kr/article/202612031417001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-04 05:48"
+    }
+   ],
+   "id": "20261204-43"
+  },
+  {
+   "title": "위드컬처, ‘한국공공브랜드 대상’ 정책 브랜드 부문 3년 연속 수상",
+   "media_count": 3,
+   "media": [
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "latest": "2026-12-04 18:32",
+   "items": [
+    {
+     "source": "연합뉴스",
+     "title": "코카콜라음료, 3년 연속 희망퇴직 실시…전 직군 대상",
+     "link": "https://www.yna.co.kr/view/AKR20261204159800030",
+     "time": "2026-12-04 18:32"
+    },
+    {
+     "source": "동아일보",
+     "title": "위드컬처, ‘한국공공브랜드 대상’ 정책 브랜드 부문 3년 연속 수상",
+     "link": "https://www.donga.com/news/Economy/article/all/20261204/135144998/1",
+     "time": "2026-12-04 17:47"
+    },
+    {
+     "source": "한국경제",
+     "title": "현대백화점그룹, 인적자원개발 대상 3년 연속 수상",
+     "link": "https://www.hankyung.com/article/2026120382561",
+     "time": "2026-12-03 18:18"
+    }
+   ],
+   "id": "20261204-44"
+  },
+  {
+   "title": "OECD도 韓 잠재성장률 반등 전망…올해 2.1%→2028년 2.3%",
+   "media_count": 3,
+   "media": [
+    "뉴시스",
+    "매일경제",
+    "한국경제"
+   ],
+   "latest": "2026-12-04 19:00",
+   "items": [
+    {
+     "source": "뉴시스",
+     "title": "OECD도 韓 잠재성장률 반등 전망…올해 2.1%→2028년 2.3%",
+     "link": "https://www.newsis.com/view/NISX20261204_0003896200",
+     "time": "2026-12-04 19:00"
+    },
+    {
+     "source": "매일경제",
+     "title": "韓잠재성장률 2.3%→2.4%…반도체 덕에 26년만에 반등",
+     "link": "https://www.mk.co.kr/news/economy/12224243",
+     "time": "2026-12-03 02:36"
+    },
+    {
+     "source": "한국경제",
+     "title": "韓 잠재성장률, 2000년대 들어 첫 반등",
+     "link": "https://www.hankyung.com/article/2026120254431",
+     "time": "2026-12-02 17:59"
+    }
+   ],
+   "id": "20261204-45"
+  },
+  {
+   "title": "로봇이 배터리 장착…현대차, 30년 만에 국내 완성차 공장 세워",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2026-12-04 19:28",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "로봇이 배터리 장착…현대차, 30년 만에 국내 완성차 공장 세워",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1290435.html",
+     "time": "2026-12-04 19:28"
+    },
+    {
+     "source": "SBS",
+     "title": "30년 만에 '전용 공장'…억대 몸값 증명하려면",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876810&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-04 08:31"
+    },
+    {
+     "source": "한국경제",
+     "title": "현대차 30년 만에 국내 신공장…\"울산을 전기차 심장으로\"",
+     "link": "https://www.hankyung.com/article/2026120382721",
+     "time": "2026-12-03 17:45"
+    },
+    {
+     "source": "SBS",
+     "title": "30년 만에 국내 현대차 신공장…정의선 \"미래 모빌리티 전환의 이정표\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876180&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-03 14:37"
+    }
+   ],
+   "id": "20261204-46"
+  },
+  {
+   "title": "두나무 김형년 부회장 사의…“네이버와 합병 완주할 수 없어”",
+   "media_count": 3,
+   "media": [
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2026-12-04 19:28",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "두나무 김형년 부회장 사의…“네이버와 합병 완주할 수 없어”",
+     "link": "https://www.hani.co.kr/arti/economy/finance/1290414.html",
+     "time": "2026-12-04 19:28"
+    },
+    {
+     "source": "한국경제",
+     "title": "두나무 김형년 부회장, 네이버 결합 심사 결과 앞두고 사의",
+     "link": "https://www.hankyung.com/article/2026120379597",
+     "time": "2026-12-03 16:58"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "두나무 김형년 부회장 사의 표명…\"규제가 혁신 가로막아\"",
+     "link": "https://www.yna.co.kr/view/AKR20261203161100002",
+     "time": "2026-12-03 16:31"
+    }
+   ],
+   "id": "20261204-47"
+  },
+  {
+   "title": "한화시스템, 국내 최대 규모 태양광 발전소 구축 사업 수주",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "동아일보",
+    "한국경제"
+   ],
+   "latest": "2026-12-04 19:28",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "한화시스템, 국내 최대 ‘해남 태양광발전소’ 구축 사업 수주",
+     "link": "https://www.khan.co.kr/article/202612032013015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-04 19:28"
+    },
+    {
+     "source": "경향신문",
+     "title": "한화시스템, 국내 최대 규모 태양광 발전소 구축 사업 수주",
+     "link": "https://www.khan.co.kr/article/202612031421001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-04 05:48"
+    },
+    {
+     "source": "한국경제",
+     "title": "[포토] 한화시스템, 국내 최대 태양광 사업 계약",
+     "link": "https://www.hankyung.com/article/2026120382361",
+     "time": "2026-12-03 17:57"
+    },
+    {
+     "source": "동아일보",
+     "title": "한화시스템, 국방 초거대 AI 사업 수주…軍 지휘통제체계 지능화 나선다",
+     "link": "https://www.donga.com/news/Economy/article/all/20261201/135122486/1",
+     "time": "2026-12-01 15:44"
+    }
+   ],
+   "id": "20261204-48"
+  },
+  {
+   "title": "국가채무비율 48%로 낮췄지만…미래기금에 기댄 825조 예산",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "동아일보",
+    "매일경제"
+   ],
+   "latest": "2026-12-04 19:28",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "국가채무비율 48%로 낮췄지만…미래기금에 기댄 825조 예산",
+     "link": "https://www.khan.co.kr/article/202612031805001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-04 19:28"
+    },
+    {
+     "source": "매일경제",
+     "title": "825조 슈퍼예산 합의…미래기금 절충",
+     "link": "https://www.mk.co.kr/news/economy/12224302",
+     "time": "2026-12-03 02:44"
+    },
+    {
+     "source": "동아일보",
+     "title": "내년 예산 825조로 증액…미래기금 201조",
+     "link": "https://www.donga.com/news/Politics/article/all/20261202/135130628/1",
+     "time": "2026-12-02 23:51"
+    }
+   ],
+   "id": "20261204-49"
+  },
+  {
+   "title": "“김포~강남 30~40분 시대”···서울 2호선 연장·GTX-D, 국가철도망에 반영",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-04 19:28",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "“김포~강남 30~40분 시대”···서울 2호선 연장·GTX-D, 국가철도망에 반영",
+     "link": "https://www.khan.co.kr/article/202612041409001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-04 19:28"
+    },
+    {
+     "source": "뉴시스",
+     "title": "서울 2호선 김포·6호선 남양주·8호선 의정부까지 연장 추진[국가철도망]",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895850",
+     "time": "2026-12-04 11:07"
+    },
+    {
+     "source": "뉴시스",
+     "title": "2035년까지 'GTX D·E·F' 추진…국가철도망에 반영",
+     "link": "https://www.newsis.com/view/NISX20261203_0003893810",
+     "time": "2026-12-03 13:44"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "위례신사선 하남 연장·GTX-D·F, 5차 국가철도망 반영",
+     "link": "https://www.yna.co.kr/view/AKR20261202155800061",
+     "time": "2026-12-02 16:46"
+    }
+   ],
+   "id": "20261204-50"
+  },
+  {
+   "title": "젠슨 황, 엔비디아 칩 중국 밀반입 공개 인정···“불륜은 올해초까지”",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "한국경제"
+   ],
+   "latest": "2026-12-04 19:28",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "젠슨 황, 엔비디아 칩 중국 밀반입 공개 인정···“불륜은 올해초까지”",
+     "link": "https://www.khan.co.kr/article/202612040816001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-04 19:28"
+    },
+    {
+     "source": "한국경제",
+     "title": "\"증거없다\"던 젠슨 황, 결국 중국 AI칩 밀반출 인정",
+     "link": "https://www.hankyung.com/article/202612025777i",
+     "time": "2026-12-02 22:05"
+    },
+    {
+     "source": "뉴시스",
+     "title": "젠슨 황, 엔비디아 반도체 中 밀반입 첫 인정…'가짜뉴스' 주장 철회",
+     "link": "https://www.newsis.com/view/NISX20261202_0003892731",
+     "time": "2026-12-02 16:02"
+    }
+   ],
+   "id": "20261204-51"
+  },
+  {
+   "title": "한은 기후변화 경고…“극한 폭염·홍수 겹치면 GDP 최대 2.5%↓”",
+   "media_count": 3,
+   "media": [
+    "매일경제",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2026-12-05 00:14",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "한은 기후변화 경고…“극한 폭염·홍수 겹치면 GDP 최대 2.5%↓”",
+     "link": "https://www.mk.co.kr/news/economy/12226201",
+     "time": "2026-12-05 00:14"
+    },
+    {
+     "source": "한겨레",
+     "title": "극한 폭염·탄소 규제 겹치면…2028년 국내총생산 2.5% 감소",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1290567.html",
+     "time": "2026-12-04 19:28"
+    },
+    {
+     "source": "한국경제",
+     "title": "\"폭염·폭우·탄소규제 겹치면 2028년 GDP 2.5%↓·물가 0.96%p↑\"",
+     "link": "https://www.hankyung.com/article/202612049912i",
+     "time": "2026-12-04 16:25"
+    }
+   ],
+   "id": "20261204-52"
+  },
+  {
+   "title": "삼전닉스·K뷰티 … 수출 1조弗 이끈 주역들 '금탑훈장'",
+   "media_count": 3,
+   "media": [
+    "매일경제",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "latest": "2026-12-05 02:16",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "삼전닉스·K뷰티 … 수출 1조弗 이끈 주역들 '금탑훈장'",
+     "link": "https://www.mk.co.kr/news/economy/12226357",
+     "time": "2026-12-05 02:16"
+    },
+    {
+     "source": "한국경제",
+     "title": "1억弗에서 1조弗까지 62년…삼전닉스 '수출 금자탑' 세웠다",
+     "link": "https://www.hankyung.com/article/2026120406071",
+     "time": "2026-12-04 17:42"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "수출 1조달러 유공자에 628점 포상…삼전닉스 부사장 금탑훈장(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261204040651003",
+     "time": "2026-12-04 14:42"
+    }
+   ],
+   "id": "20261204-53"
   }
  ]
 }
