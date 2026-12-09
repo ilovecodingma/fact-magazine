@@ -1,109 +1,7 @@
 {
- "made_at": "2026-12-08 06:56",
- "article_count": 1515,
+ "made_at": "2026-12-09 05:13",
+ "article_count": 1897,
  "topics": [
-  {
-   "title": "NHN페이코 606만명 개인정보 유출…NHN클라우드 해킹 여파",
-   "media_count": 5,
-   "media": [
-    "SBS",
-    "경향신문",
-    "동아일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "latest": "2026-12-08 15:56",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "NHN페이코 606만명 개인정보 유출…NHN클라우드 해킹 여파",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1291039.html",
-     "time": "2026-12-08 15:56"
-    },
-    {
-     "source": "동아일보",
-     "title": "NHN페이코도 해킹으로 개인정보 유출…개인·가맹점 606만명 피해",
-     "link": "https://www.donga.com/news/Economy/article/all/20261208/135162398/1",
-     "time": "2026-12-08 15:11"
-    },
-    {
-     "source": "SBS",
-     "title": "NHN페이코 해킹에 개인정보 570만 건 유출…\"결제정보는 미포함\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882860&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-08 14:52"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "NHN페이코 해킹에 개인정보 570만건 유출…\"결제정보는 미포함\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261208112051017",
-     "time": "2026-12-08 14:41"
-    },
-    {
-     "source": "경향신문",
-     "title": "NHN클라우드 광주 데이터센터 해킹…“개인정보 유출은 미확인”",
-     "link": "https://www.khan.co.kr/article/202612070901001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-07 11:10"
-    }
-   ],
-   "id": "20261208-01"
-  },
-  {
-   "title": "LG엔솔, 공장 15곳 중 13곳 재가동…이르면 내일 전체 정상화",
-   "media_count": 5,
-   "media": [
-    "SBS",
-    "경향신문",
-    "동아일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "latest": "2026-12-08 15:56",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "해킹당한 LG엔솔 공장 13곳 생산재개…내일 전체 정상화 전망",
-     "link": "https://www.hani.co.kr/arti/economy/marketing/1290982.html",
-     "time": "2026-12-08 15:56"
-    },
-    {
-     "source": "경향신문",
-     "title": "LG에너지솔루션, 공장 15곳 중 13곳 재가동···이르면 9일 전체 정상화",
-     "link": "https://www.khan.co.kr/article/202612080858001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-08 15:56"
-    },
-    {
-     "source": "SBS",
-     "title": "LG엔솔, 공장 15곳 중 13곳 재가동…이르면 내일 전체 정상화",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882123&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-08 10:14"
-    },
-    {
-     "source": "SBS",
-     "title": "LG엔솔 공장 13곳 재가동…공장 현장 조사 실시",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882289&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-08 10:10"
-    },
-    {
-     "source": "SBS",
-     "title": "LG엔솔, 공장 15곳 중 13곳 재가동…이르면 내일 전체 정상화",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882249&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-08 09:32"
-    },
-    {
-     "source": "한국경제",
-     "title": "LG엔솔, 멈췄던 공장 재가동…이르면 9일 전면 정상화",
-     "link": "https://www.hankyung.com/article/2026120857027",
-     "time": "2026-12-08 09:13"
-    },
-    {
-     "source": "동아일보",
-     "title": "LG엔솔, 해킹 공격에 멈췄던 공장 15곳 중 13곳 생산 재개",
-     "link": "https://www.donga.com/news/Economy/article/all/20261208/135159793/1",
-     "time": "2026-12-08 08:37"
-    }
-   ],
-   "id": "20261208-02"
-  },
   {
    "title": "반도체 호황에 수출 1년 새 두 배…10월 경상수지 흑자 500억달러, 역대 2위",
    "media_count": 5,
@@ -147,83 +45,148 @@
      "time": "2026-12-06 17:30"
     }
    ],
-   "id": "20261208-03"
+   "id": "20261209-01"
   },
   {
-   "title": "설탕 가격 9.7% 내려…세계식량가격지수 두 달 연속 하락",
-   "media_count": 4,
+   "title": "ADB, 올해 한국 성장률 전망치 3.8%로 상향…내년 3.2% 전망",
+   "media_count": 5,
    "media": [
     "SBS",
+    "경향신문",
     "뉴시스",
-    "동아일보",
-    "연합뉴스"
+    "연합뉴스",
+    "한겨레"
    ],
-   "latest": "2026-12-05 14:48",
+   "latest": "2026-12-09 10:55",
    "items": [
     {
      "source": "SBS",
-     "title": "설탕 가격 9.7% 내려…세계식량가격지수 두 달 연속 하락",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879030&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-05 14:48"
+     "title": "ADB, 올해 한국 성장률 전망치 3.8%로 상향…내년 3.2% 전망",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884516&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-09 10:55"
     },
     {
      "source": "연합뉴스",
-     "title": "세계식량가격지수 두 달 연속 하락…설탕 가격 9.7% 내려",
-     "link": "https://www.yna.co.kr/view/AKR20261205035000030",
-     "time": "2026-12-05 14:33"
-    },
-    {
-     "source": "동아일보",
-     "title": "세계식량가격 두 달 연속 하락…설탕 9.7%↓·쌀은 4.8%↑",
-     "link": "https://www.donga.com/news/Economy/article/all/20261205/135147879/1",
-     "time": "2026-12-05 14:28"
+     "title": "ADB, 올해 한국 성장률 전망치 3.8%로 상향…내년 3.2% 전망",
+     "link": "https://www.yna.co.kr/view/AKR20261209029200002",
+     "time": "2026-12-09 09:00"
     },
     {
      "source": "뉴시스",
-     "title": "세계식량가격 두 달 연속 하락…설탕 9.7%↓·쌀은 4.8%↑",
-     "link": "https://www.newsis.com/view/NISX20261205_0003897041",
-     "time": "2026-12-05 14:22"
+     "title": "ADB, 올해 한국 성장률 3.2%→3.8% 상향…내년도 3.2% 전망",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901250",
+     "time": "2026-12-09 09:00"
+    },
+    {
+     "source": "경향신문",
+     "title": "OECD, 한국 성장률 전망 올해 3.8%·내년 3.1%로 상향···‘2년 연속 3%대’ 전망",
+     "link": "https://www.khan.co.kr/article/202612041900001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-07 11:10"
+    },
+    {
+     "source": "한겨레",
+     "title": "OECD, 한국 성장률 전망 올해 3.8%·내년 3.1%로 상향",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1290622.html",
+     "time": "2026-12-06 10:58"
     }
    ],
-   "id": "20261208-04"
+   "id": "20261209-02"
   },
   {
-   "title": "11번가 판매자·고객 7485명 개인정보 유출…“외부 침입”",
-   "media_count": 4,
+   "title": "삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조 원에 인수",
+   "media_count": 5,
    "media": [
     "SBS",
     "경향신문",
     "동아일보",
-    "한겨레"
+    "한겨레",
+    "한국경제"
    ],
-   "latest": "2026-12-07 11:10",
+   "latest": "2026-12-09 14:13",
    "items": [
     {
      "source": "한겨레",
-     "title": "11번가 판매자·고객 7485명 개인정보 유출…“외부 침입”",
-     "link": "https://www.hani.co.kr/arti/economy/consumer/1290673.html",
-     "time": "2026-12-07 11:10"
+     "title": "삼성전자, 미 AI 데이터센터 냉각기업 모덱서스 145억달러에 인수",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1291146.html",
+     "time": "2026-12-09 14:13"
     },
     {
      "source": "경향신문",
-     "title": "11번가도 고객 정보 유출…판매자 7485명 번호·메일 털렸다",
-     "link": "https://www.khan.co.kr/article/202612051848001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-07 11:10"
-    },
-    {
-     "source": "동아일보",
-     "title": "11번가, 판매자·고객 7485명 개인정보 유출…이름·연락처 등 피해",
-     "link": "https://www.donga.com/news/Economy/article/all/20261205/135148232/1",
-     "time": "2026-12-05 20:49"
+     "title": "[속보] 삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조원에 인수",
+     "link": "https://www.khan.co.kr/article/202612090801001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-09 14:13"
     },
     {
      "source": "SBS",
-     "title": "11번가 '7천 명' 넘게 개인정보 유출…외부 시스템 침입에 이름·번호 털려",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879150&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-05 18:17"
+     "title": "삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조 원에 인수",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884019&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-09 13:42"
+    },
+    {
+     "source": "동아일보",
+     "title": "삼성전자, 美데이터센터 냉각기업 ‘모덱서스’ 19조 원에 인수",
+     "link": "https://www.donga.com/news/Economy/article/all/20261209/135167715/1",
+     "time": "2026-12-09 11:13"
+    },
+    {
+     "source": "동아일보",
+     "title": "삼성전자, 美데이터센터 냉각업체 모덱서스 19조 원에 인수",
+     "link": "https://www.donga.com/news/Economy/article/all/20261209/135166433/2",
+     "time": "2026-12-09 08:27"
+    },
+    {
+     "source": "한국경제",
+     "title": "[속보] 삼성전자, 美 냉각업체 모덱서스 19조원에 인수",
+     "link": "https://www.hankyung.com/article/2026120979927",
+     "time": "2026-12-09 07:58"
     }
    ],
-   "id": "20261208-05"
+   "id": "20261209-03"
+  },
+  {
+   "title": "[속보] ‘반도체 호황’ 3분기 명목 GDP 증가율 47년 만에 최고",
+   "media_count": 5,
+   "media": [
+    "SBS",
+    "경향신문",
+    "동아일보",
+    "매일경제",
+    "한겨레"
+   ],
+   "latest": "2026-12-09 17:05",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "[속보] ‘반도체 호황’ 3분기 명목 GDP 증가율 47년 만에 최고",
+     "link": "https://www.mk.co.kr/news/economy/12229524",
+     "time": "2026-12-09 17:05"
+    },
+    {
+     "source": "한겨레",
+     "title": "3분기 명목 GDP 작년 대비 29.7%↑...47년 만에 최고",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1291144.html",
+     "time": "2026-12-09 14:13"
+    },
+    {
+     "source": "경향신문",
+     "title": "3분기 명목 GDP 29.7% &#8593; ‘47년 만에 최고’···“1인당 국민소득 4만5천달러 넘을 듯”",
+     "link": "https://www.khan.co.kr/article/202612091024001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-09 14:13"
+    },
+    {
+     "source": "동아일보",
+     "title": "반도체 호황에 3분기 명목 GDP 29.7% 증가, 47년만에 최고",
+     "link": "https://www.donga.com/news/Economy/article/all/20261209/135168301/1",
+     "time": "2026-12-09 13:44"
+    },
+    {
+     "source": "SBS",
+     "title": "반도체 호황 속 3분기 명목 GDP 29.7%↑…47년 만에 최고치",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884467&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-09 10:43"
+    }
+   ],
+   "id": "20261209-04"
   },
   {
    "title": "박홍근, 국회 예산심사 관행 비판…“스스로 만든 법 버젓이 어겨”",
@@ -261,7 +224,7 @@
      "time": "2026-12-06 13:15"
     }
    ],
-   "id": "20261208-06"
+   "id": "20261209-05"
   },
   {
    "title": "상용직 가처분소득 7년 만에 첫 감소…세금·이자 등 ‘비소비지출’ 10%↑",
@@ -299,89 +262,7 @@
      "time": "2026-12-06 06:33"
     }
    ],
-   "id": "20261208-07"
-  },
-  {
-   "title": "한·메르코수르 무역협정 협상 5년 만에 재개…2.7억명 남미시장 겨냥",
-   "media_count": 4,
-   "media": [
-    "경향신문",
-    "뉴시스",
-    "매일경제",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-07 11:10",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "한·메르코수르 무역협정 협상 재개",
-     "link": "https://www.khan.co.kr/article/202612062026025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-07 11:10"
-    },
-    {
-     "source": "경향신문",
-     "title": "한·메르코수르 무역협상 5년 만에 재개…남미 시장 공략",
-     "link": "https://www.khan.co.kr/article/202612061615001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-07 11:10"
-    },
-    {
-     "source": "매일경제",
-     "title": "남미 경제권 메르코수르와 韓, 5년만에 무역협상 재개",
-     "link": "https://www.mk.co.kr/news/economy/12227276",
-     "time": "2026-12-07 02:33"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "한-메르코수르 무역협정 협상 5년만에 재개 결정",
-     "link": "https://www.yna.co.kr/view/AKR20261205018500003",
-     "time": "2026-12-05 08:16"
-    },
-    {
-     "source": "뉴시스",
-     "title": "한·메르코수르 무역협정 협상 5년 만에 재개…2.7억명 남미시장 겨냥",
-     "link": "https://www.newsis.com/view/NISX20261205_0003896879",
-     "time": "2026-12-05 07:52"
-    }
-   ],
-   "id": "20261208-08"
-  },
-  {
-   "title": "NHN페이코 계좌·주민번호 등 개인회원 570만명 정보 유출",
-   "media_count": 4,
-   "media": [
-    "SBS",
-    "경향신문",
-    "매일경제",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-08 15:56",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "NHN페이코 계좌·주민번호 등 개인회원 570만명 정보 유출",
-     "link": "https://www.khan.co.kr/article/202612081409001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-08 15:56"
-    },
-    {
-     "source": "SBS",
-     "title": "NHN페이코 계좌·주민번호 등 개인회원 570만 명 정보 유출",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882806&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-08 14:46"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "NHN페이코 계좌·주민번호 등 개인회원 570만명 정보 유출",
-     "link": "https://www.yna.co.kr/view/AKR20261208106300017",
-     "time": "2026-12-08 13:50"
-    },
-    {
-     "source": "매일경제",
-     "title": "“주민번호·계좌번호 다 털렸다”…산업은행 해킹에 216명 정보 유출",
-     "link": "https://www.mk.co.kr/news/economy/12228174",
-     "time": "2026-12-08 04:23"
-    }
-   ],
-   "id": "20261208-09"
+   "id": "20261209-06"
   },
   {
    "title": "미 증시 ‘23시간 거래’ 첫날…서학개미 투자 늘었다",
@@ -443,7 +324,333 @@
      "time": "2026-12-06 06:25"
     }
    ],
-   "id": "20261208-10"
+   "id": "20261209-07"
+  },
+  {
+   "title": "LG엔솔, 공장 15곳 중 13곳 재가동…이르면 내일 전체 정상화",
+   "media_count": 4,
+   "media": [
+    "SBS",
+    "경향신문",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-09 10:32",
+   "items": [
+    {
+     "source": "SBS",
+     "title": "LG엔솔, 공장 15곳 중 14곳 재가동…오후 중 전체 생산 재개",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884431&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-09 10:32"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "LG엔솔, 공장 15곳 중 14곳 재가동…오후 중 전체 생산 재개",
+     "link": "https://www.yna.co.kr/view/AKR20261209061500003",
+     "time": "2026-12-09 10:19"
+    },
+    {
+     "source": "경향신문",
+     "title": "LG에너지솔루션, 공장 15곳 중 13곳 재가동···이르면 9일 전체 정상화",
+     "link": "https://www.khan.co.kr/article/202612080858001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-08 15:56"
+    },
+    {
+     "source": "SBS",
+     "title": "LG엔솔, 공장 15곳 중 13곳 재가동…이르면 내일 전체 정상화",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882123&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-08 10:14"
+    },
+    {
+     "source": "SBS",
+     "title": "LG엔솔, 공장 15곳 중 13곳 재가동…이르면 내일 전체 정상화",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882249&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-08 09:32"
+    },
+    {
+     "source": "동아일보",
+     "title": "LG엔솔, 해킹 공격에 멈췄던 공장 15곳 중 13곳 생산 재개",
+     "link": "https://www.donga.com/news/Economy/article/all/20261208/135159793/1",
+     "time": "2026-12-08 08:37"
+    }
+   ],
+   "id": "20261209-08"
+  },
+  {
+   "title": "NHN페이코 계좌·주민번호 등 개인회원 570만명 정보 유출",
+   "media_count": 4,
+   "media": [
+    "SBS",
+    "경향신문",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-09 14:13",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "NHN페이코 606만명 정보 유출…주소·계좌번호·연락처 포함",
+     "link": "https://www.hani.co.kr/arti/economy/finance/1291039.html",
+     "time": "2026-12-09 14:13"
+    },
+    {
+     "source": "경향신문",
+     "title": "NHN페이코 계좌·주민번호 등 개인회원 570만명 정보 유출",
+     "link": "https://www.khan.co.kr/article/202612081409001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-08 15:56"
+    },
+    {
+     "source": "SBS",
+     "title": "NHN페이코 계좌·주민번호 등 개인회원 570만 명 정보 유출",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882806&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-08 14:46"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "NHN페이코 계좌·주민번호 등 개인회원 570만명 정보 유출",
+     "link": "https://www.yna.co.kr/view/AKR20261208106300017",
+     "time": "2026-12-08 13:50"
+    }
+   ],
+   "id": "20261209-09"
+  },
+  {
+   "title": "‘알박기’로 100억 챙기고 탈세…국세청, 84명 세무조사",
+   "media_count": 4,
+   "media": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-09 14:13",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "‘알박기’로 100억 챙기고 탈세…국세청, 84명 세무조사",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1291177.html",
+     "time": "2026-12-09 14:13"
+    },
+    {
+     "source": "뉴시스",
+     "title": "땅값 외 100억 더 받고 신고 안 해…부동산 개발 탈세 84명 세무조사(종합)",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901803",
+     "time": "2026-12-09 13:00"
+    },
+    {
+     "source": "동아일보",
+     "title": "‘알박기’로 100억 챙기고 탈세…골목길 쪼개 팔아 4배 폭리",
+     "link": "https://www.donga.com/news/Economy/article/all/20261209/135167266/1",
+     "time": "2026-12-09 12:02"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "'알박기' 대가 100억 용역비 둔갑…'개발 탈세' 세무조사",
+     "link": "https://www.yna.co.kr/view/AKR20261209085000002",
+     "time": "2026-12-09 12:00"
+    },
+    {
+     "source": "뉴시스",
+     "title": "주택개발 땅값 200억에 '알박기값' 100억 더…84명 세무조사",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901632",
+     "time": "2026-12-09 12:00"
+    }
+   ],
+   "id": "20261209-10"
+  },
+  {
+   "title": "정부, 텍사스 가스발전에 76억달러 연내 추가 송금 검토",
+   "media_count": 4,
+   "media": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "한겨레"
+   ],
+   "latest": "2026-12-09 14:13",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "정부, 텍사스 가스발전에 76억달러 연내 추가 송금 검토",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1291047.html",
+     "time": "2026-12-09 14:13"
+    },
+    {
+     "source": "동아일보",
+     "title": "美 ‘대미투자’ 압박에 연내 76억달러 추가송금 검토",
+     "link": "https://www.donga.com/news/Economy/article/all/20261209/135165731/2",
+     "time": "2026-12-09 04:30"
+    },
+    {
+     "source": "뉴시스",
+     "title": "美, 텍사스 발전사업에 76억弗 요구…정부 \"송금 여부 검토\"(종합)",
+     "link": "https://www.newsis.com/view/NISX20261208_0003900802",
+     "time": "2026-12-08 17:25"
+    },
+    {
+     "source": "SBS",
+     "title": "정부, 대미 투자 1호에 76억 달러 추가 송금 검토…총 100억 달러",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883212&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-08 16:06"
+    }
+   ],
+   "id": "20261209-11"
+  },
+  {
+   "title": "테슬라·스페이스X 합병 무산…기업가치 이견에 테슬라 주가 10% 급락",
+   "media_count": 4,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "동아일보",
+    "한국경제"
+   ],
+   "latest": "2026-12-09 14:13",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "‘몸값’ 이견에…테슬라·스페이스X ‘세기의 합병’ 불발",
+     "link": "https://www.khan.co.kr/article/202612082021025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-09 14:13"
+    },
+    {
+     "source": "동아일보",
+     "title": "테슬라, 스페이스X 합병 무산에 10%대 급락… 한숨 커진 서학개미",
+     "link": "https://www.donga.com/news/Economy/article/all/20261209/135165513/2",
+     "time": "2026-12-09 04:30"
+    },
+    {
+     "source": "한국경제",
+     "title": "테슬라 주가 더 떨어지면…스페이스X와 합병 가능성 커진다?",
+     "link": "https://www.hankyung.com/article/202612097787i",
+     "time": "2026-12-09 00:40"
+    },
+    {
+     "source": "뉴시스",
+     "title": "테슬라 합병 불발된 스페이스X, AI 자금 조달에 '비상'",
+     "link": "https://www.newsis.com/view/NISX20261208_0003900046",
+     "time": "2026-12-08 12:05"
+    },
+    {
+     "source": "뉴시스",
+     "title": "테슬라-스페이스X 합병 결렬…4700조원 메가 딜 좌초(종합)",
+     "link": "https://www.newsis.com/view/NISX20261208_0003899648",
+     "time": "2026-12-08 09:35"
+    },
+    {
+     "source": "한국경제",
+     "title": "테슬라·스페이스X 3.6조달러 합병 무산…기업가치 평가 이견",
+     "link": "https://www.hankyung.com/article/202612085569i",
+     "time": "2026-12-08 08:36"
+    },
+    {
+     "source": "한국경제",
+     "title": "[밤 사이 해외뉴스] 테슬라·스페이스X 3조6000억달러 초대형 합병 무산…테슬라 장중 10%대 급락 이유",
+     "link": "https://www.hankyung.com/article/202612085437i",
+     "time": "2026-12-08 08:01"
+    },
+    {
+     "source": "동아일보",
+     "title": "테슬라·스페이스X 합병 무산…기업가치 이견에 테슬라 주가 10% 급락",
+     "link": "https://www.donga.com/news/Inter/article/all/20261208/135159510/1",
+     "time": "2026-12-08 06:41"
+    },
+    {
+     "source": "동아일보",
+     "title": "테슬라-스페이스X 3조4000억달러 합병 협상 결렬",
+     "link": "https://www.donga.com/news/Economy/article/all/20261208/135159188/2",
+     "time": "2026-12-08 04:30"
+    },
+    {
+     "source": "뉴시스",
+     "title": "美증시, 테슬라·스페이스X 합병 협상 무산 영향 하락세",
+     "link": "https://www.newsis.com/view/NISX20261208_0003899427",
+     "time": "2026-12-08 01:37"
+    }
+   ],
+   "id": "20261209-12"
+  },
+  {
+   "title": "수도권 출퇴근 72→65분…광역교통에 150조 투입한다",
+   "media_count": 4,
+   "media": [
+    "SBS",
+    "경향신문",
+    "뉴시스",
+    "동아일보"
+   ],
+   "latest": "2026-12-09 14:13",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "수도권 대중교통 출퇴근 72분&#8594;65분…2040년 대도시권 ‘60분 교통생활권’ 구축",
+     "link": "https://www.khan.co.kr/article/202612082014001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-09 14:13"
+    },
+    {
+     "source": "SBS",
+     "title": "수도권 대중교통 출퇴근 72→65분…광역버스는 100% 친환경차",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883562&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-08 18:56"
+    },
+    {
+     "source": "동아일보",
+     "title": "수도권 출퇴근 72→65분…광역교통에 150조 투입한다",
+     "link": "https://www.donga.com/news/Economy/article/all/20261208/135162403/1",
+     "time": "2026-12-08 15:11"
+    },
+    {
+     "source": "뉴시스",
+     "title": "수도권 출퇴근 72→65분…광역교통에 150조 투입한다(종합)",
+     "link": "https://www.newsis.com/view/NISX20261208_0003900423",
+     "time": "2026-12-08 15:03"
+    },
+    {
+     "source": "뉴시스",
+     "title": "대도시권 60분 생활권…수도권 환승센터 늘린다",
+     "link": "https://www.newsis.com/view/NISX20261208_0003900271",
+     "time": "2026-12-08 14:00"
+    }
+   ],
+   "id": "20261209-13"
+  },
+  {
+   "title": "디지털 온누리 200만원어치 사면 17만원 할인…10일부터 연말까지",
+   "media_count": 4,
+   "media": [
+    "뉴시스",
+    "동아일보",
+    "매일경제",
+    "한국경제"
+   ],
+   "latest": "2026-12-09 17:35",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "“200만원어치 183만원에 산다”…디지털 온누리상품권 연말 최대 17만원 할인",
+     "link": "https://www.mk.co.kr/news/economy/12229534",
+     "time": "2026-12-09 17:35"
+    },
+    {
+     "source": "한국경제",
+     "title": "200만원어치 사는데 17만원 절약…연말 '특별 할인' 풀린다",
+     "link": "https://www.hankyung.com/article/202612098672i",
+     "time": "2026-12-09 10:30"
+    },
+    {
+     "source": "동아일보",
+     "title": "디지털 온누리 200만원어치 사면 17만원 할인…10일부터 연말까지",
+     "link": "https://www.donga.com/news/Economy/article/all/20261209/135167096/1",
+     "time": "2026-12-09 09:45"
+    },
+    {
+     "source": "뉴시스",
+     "title": "디지털 온누리 200만원어치 사면 17만원 할인…10일부터 연말까지",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901191",
+     "time": "2026-12-09 08:32"
+    }
+   ],
+   "id": "20261209-14"
   },
   {
    "title": "베테랑 부장의 노하우를 AI에 담는다…신한금융, 내년 그룹 전체로 확대",
@@ -474,7 +681,7 @@
      "time": "2026-12-06 09:00"
     }
    ],
-   "id": "20261208-11"
+   "id": "20261209-15"
   },
   {
    "title": "트럼프 “美금리 너무 높은건 연준 잘못…대폭 내려야”",
@@ -511,7 +718,7 @@
      "time": "2026-12-07 01:38"
     }
    ],
-   "id": "20261208-12"
+   "id": "20261209-16"
   },
   {
    "title": "금융자산 10억원 이상 ‘한국 부자’ 54만명 넘어서… 처음으로 인구 1% 돌파",
@@ -542,38 +749,7 @@
      "time": "2026-12-06 09:00"
     }
    ],
-   "id": "20261208-13"
-  },
-  {
-   "title": "한국 억만장자 68% 급증…지난해 31명에서 올해 52명으로",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "뉴시스",
-    "동아일보"
-   ],
-   "latest": "2026-12-07 11:10",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "한국 억만장자 52명으로 늘었지만…자수성가형은 46%, 부의 대물림 두드러져",
-     "link": "https://www.khan.co.kr/article/202612051601001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-07 11:10"
-    },
-    {
-     "source": "동아일보",
-     "title": "한국 억만장자 68% 급증…지난해 31명에서 올해 52명으로",
-     "link": "https://www.donga.com/news/Economy/article/all/20261205/135147735/1",
-     "time": "2026-12-05 11:47"
-    },
-    {
-     "source": "뉴시스",
-     "title": "한국 억만장자 68% 급증…지난해 31명에서 올해 52명으로",
-     "link": "https://www.newsis.com/view/NISX20261205_0003896918",
-     "time": "2026-12-05 11:39"
-    }
-   ],
-   "id": "20261208-14"
+   "id": "20261209-17"
   },
   {
    "title": "\"AI 활용기업 44%, AI 확산으로 청년·신입 채용 축소 전망\"",
@@ -604,7 +780,7 @@
      "time": "2026-12-06 12:00"
     }
    ],
-   "id": "20261208-15"
+   "id": "20261209-18"
   },
   {
    "title": "롯데, 한일 대학생·대학원생 대상 첫 공동 디자인 공모전",
@@ -641,199 +817,69 @@
      "time": "2026-12-06 12:25"
     }
    ],
-   "id": "20261208-16"
+   "id": "20261209-19"
   },
   {
-   "title": "롯데, 사회복지공동모금회에 이웃사랑 성금 70억원 기탁",
+   "title": "“주민번호·계좌번호 다 털렸다”…산업은행 해킹에 216명 정보 유출",
    "media_count": 3,
    "media": [
     "동아일보",
-    "연합뉴스",
+    "매일경제",
     "한겨레"
    ],
-   "latest": "2026-12-08 04:30",
+   "latest": "2026-12-08 04:23",
    "items": [
     {
-     "source": "동아일보",
-     "title": "롯데, 이웃사랑 성금 70억 기탁",
-     "link": "https://www.donga.com/news/People/article/all/20261208/135158918/2",
-     "time": "2026-12-08 04:30"
-    },
-    {
-     "source": "한겨레",
-     "title": "롯데, 사회복지공동모금회에 이웃사랑 성금 70억원 기탁",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1290811.html",
-     "time": "2026-12-07 11:10"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "롯데, 이웃사랑 성금 70억원 기탁…28년간 1천328억원",
-     "link": "https://www.yna.co.kr/view/AKR20261207026600030",
-     "time": "2026-12-07 09:10"
-    }
-   ],
-   "id": "20261208-17"
-  },
-  {
-   "title": "테슬라·스페이스X 합병 무산…기업가치 이견에 테슬라 주가 10% 급락",
-   "media_count": 3,
-   "media": [
-    "뉴시스",
-    "동아일보",
-    "한국경제"
-   ],
-   "latest": "2026-12-08 08:36",
-   "items": [
-    {
-     "source": "한국경제",
-     "title": "테슬라·스페이스X 3.6조달러 합병 무산…기업가치 평가 이견",
-     "link": "https://www.hankyung.com/article/202612085569i",
-     "time": "2026-12-08 08:36"
-    },
-    {
-     "source": "한국경제",
-     "title": "[밤 사이 해외뉴스] 테슬라·스페이스X 3조6000억달러 초대형 합병 무산…테슬라 장중 10%대 급락 이유",
-     "link": "https://www.hankyung.com/article/202612085437i",
-     "time": "2026-12-08 08:01"
+     "source": "매일경제",
+     "title": "“주민번호·계좌번호 다 털렸다”…산업은행 해킹에 216명 정보 유출",
+     "link": "https://www.mk.co.kr/news/economy/12228174",
+     "time": "2026-12-08 04:23"
     },
     {
      "source": "동아일보",
-     "title": "테슬라·스페이스X 합병 무산…기업가치 이견에 테슬라 주가 10% 급락",
-     "link": "https://www.donga.com/news/Inter/article/all/20261208/135159510/1",
-     "time": "2026-12-08 06:41"
-    },
-    {
-     "source": "뉴시스",
-     "title": "美증시, 테슬라·스페이스X 합병 협상 무산 영향 하락세",
-     "link": "https://www.newsis.com/view/NISX20261208_0003899427",
-     "time": "2026-12-08 01:37"
-    }
-   ],
-   "id": "20261208-18"
-  },
-  {
-   "title": "디지털엑스 \"비트코인 30% 급락…AI 암호 해독 주장은 미확인\"",
-   "media_count": 3,
-   "media": [
-    "SBS",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "latest": "2026-12-08 09:26",
-   "items": [
-    {
-     "source": "연합뉴스",
-     "title": "디지털엑스 \"비트코인 30% 급락…AI 암호 해독 주장은 미확인\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208042100002",
-     "time": "2026-12-08 09:26"
+     "title": "검사도 털렸다, 공소청 직원 1만3927명 정보 유출",
+     "link": "https://www.donga.com/news/Society/article/all/20261207/135152147/2",
+     "time": "2026-12-07 04:30"
     },
     {
      "source": "한겨레",
-     "title": "비트코인, 6천만원 밑까지 추락…AI·양자컴의 가상자산 암호 해독 공포",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1290663.html",
+     "title": "산업은행도 해킹…퇴직연금 가입정보 유출 가능성",
+     "link": "https://www.hani.co.kr/arti/economy/finance/1290615.html",
      "time": "2026-12-06 10:58"
-    },
-    {
-     "source": "SBS",
-     "title": "[자막뉴스] 비트코인 급락에 유통량 58% 손실 상태…커지는 'AI 암호 무력화' 공포",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878955&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-05 14:36"
     }
    ],
-   "id": "20261208-19"
+   "id": "20261209-20"
   },
   {
-   "title": "뉴욕증시 약세 여파…도쿄증시 3대 지수 일제히 하락 출발",
-   "media_count": 3,
-   "media": [
-    "SBS",
-    "뉴시스",
-    "동아일보"
-   ],
-   "latest": "2026-12-08 09:33",
-   "items": [
-    {
-     "source": "뉴시스",
-     "title": "뉴욕증시 약세 여파…도쿄증시 3대 지수 일제히 하락 출발",
-     "link": "https://www.newsis.com/view/NISX20261208_0003899671",
-     "time": "2026-12-08 09:33"
-    },
-    {
-     "source": "동아일보",
-     "title": "뉴욕증시, 테슬라·엔비디아 급락에 3대 지수 모두 하락 마감…나스닥 1.49%↓",
-     "link": "https://www.donga.com/news/Economy/article/all/20261208/135159723/2",
-     "time": "2026-12-08 08:28"
-    },
-    {
-     "source": "SBS",
-     "title": "[글로벌 마켓시황] 3대 지수 일제히 하락…반도체 투자심리 크게 위축",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881883&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-08 07:42"
-    }
-   ],
-   "id": "20261208-20"
-  },
-  {
-   "title": "10월 경상흑자 503억 6천만 달러…\"연간 5천억 달러 가능\"",
+   "title": "NHN페이코 해킹에 개인정보 570만 건 유출…\"결제정보는 미포함\"",
    "media_count": 3,
    "media": [
     "SBS",
     "동아일보",
     "연합뉴스"
    ],
-   "latest": "2026-12-08 09:37",
-   "items": [
-    {
-     "source": "SBS",
-     "title": "10월 경상흑자 503억 6천만 달러…\"연간 5천억 달러 가능\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882247&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-08 09:37"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "10월 경상흑자 503억6천만달러…\"연간 5천억달러 가능\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261208018451002",
-     "time": "2026-12-08 09:23"
-    },
-    {
-     "source": "동아일보",
-     "title": "10월 경상흑자 504억 달러 ‘역대 2위’…한은 “연간 5천억 달러 가능”",
-     "link": "https://www.donga.com/news/Economy/article/all/20261208/135159945/1",
-     "time": "2026-12-08 09:06"
-    }
-   ],
-   "id": "20261208-21"
-  },
-  {
-   "title": "\"OECD 30년 한국, 경제·혁신 역량 17위→7위…상승폭 최대\"",
-   "media_count": 3,
-   "media": [
-    "SBS",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-08 11:15",
+   "latest": "2026-12-08 15:11",
    "items": [
     {
      "source": "동아일보",
-     "title": "‘OECD 가입 30년’ 한국, 경제·혁신 역량 공동 7위…OECD 내 최대 상승",
-     "link": "https://www.donga.com/news/Economy/article/all/20261208/135160995/1",
-     "time": "2026-12-08 11:15"
+     "title": "NHN페이코도 해킹으로 개인정보 유출…개인·가맹점 606만명 피해",
+     "link": "https://www.donga.com/news/Economy/article/all/20261208/135162398/1",
+     "time": "2026-12-08 15:11"
     },
     {
      "source": "SBS",
-     "title": "\"OECD 30년 한국, 경제·혁신 역량 17위→7위…상승폭 최대\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882562&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-08 11:11"
+     "title": "NHN페이코 해킹에 개인정보 570만 건 유출…\"결제정보는 미포함\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882860&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-08 14:52"
     },
     {
      "source": "연합뉴스",
-     "title": "\"OECD 30년 한국, 경제·혁신 역량 17위→7위…상승폭 최대\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208069700003",
-     "time": "2026-12-08 11:00"
+     "title": "NHN페이코 해킹에 개인정보 570만건 유출…\"결제정보는 미포함\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261208112051017",
+     "time": "2026-12-08 14:41"
     }
    ],
-   "id": "20261208-22"
+   "id": "20261209-21"
   },
   {
    "title": "공정위, 신세계면세점 현장조사 ‘총수 친인척 여행사’ 특혜 의혹",
@@ -864,7 +910,7 @@
      "time": "2026-12-07 16:37"
     }
    ],
-   "id": "20261208-23"
+   "id": "20261209-22"
   },
   {
    "title": "서울 주택 매수 48%가 ‘생애 처음’, 역대 최고…노원구는 65%",
@@ -895,7 +941,7 @@
      "time": "2026-12-07 07:31"
     }
    ],
-   "id": "20261208-24"
+   "id": "20261209-23"
   },
   {
    "title": "LG엔솔, 사이버 공격에 전세계 공장 가동 중단…피해 규모 미공개",
@@ -938,7 +984,7 @@
      "time": "2026-12-07 10:49"
     }
    ],
-   "id": "20261208-25"
+   "id": "20261209-24"
   },
   {
    "title": "서울 아파트 상승거래 비중 6개월 만에 절반 아래로…강남3구는 38%까지 떨어져",
@@ -975,7 +1021,7 @@
      "time": "2026-12-07 09:23"
     }
    ],
-   "id": "20261208-26"
+   "id": "20261209-25"
   },
   {
    "title": "삼성 월렛, 연간 결제액 100조원 돌파…국내 간편결제 최초",
@@ -1012,7 +1058,322 @@
      "time": "2026-12-08 15:56"
     }
    ],
-   "id": "20261208-27"
+   "id": "20261209-26"
+  },
+  {
+   "title": "[속보] 국세청, ‘세무냥이’ 세무사 합격 취소 결정…추가 합격자는 없어",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "뉴시스",
+    "매일경제"
+   ],
+   "latest": "2026-12-09 01:42",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "[속보] 국세청, ‘세무냥이’ 세무사 합격 취소 결정…추가 합격자는 없어",
+     "link": "https://www.mk.co.kr/news/economy/12228987",
+     "time": "2026-12-09 01:42"
+    },
+    {
+     "source": "SBS",
+     "title": "국세청, '세무냥이' 세무사 합격 취소 결정…추가 합격자는 없어",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883311&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-08 20:04"
+    },
+    {
+     "source": "뉴시스",
+     "title": "국세청, 'AI 부정행위' 세무냥이 합격 취소…5년간 시험 못 본다(종합)",
+     "link": "https://www.newsis.com/view/NISX20261208_0003900891",
+     "time": "2026-12-08 17:44"
+    },
+    {
+     "source": "뉴시스",
+     "title": "국세청, '세무냥이' 합격 취소 결정…5년간 응시자격 정지",
+     "link": "https://www.newsis.com/view/NISX20261208_0003900765",
+     "time": "2026-12-08 16:49"
+    },
+    {
+     "source": "뉴시스",
+     "title": "[속보]국세청, '세무냥이' 합격 취소 결정…5년간 응시자격 정지",
+     "link": "https://www.newsis.com/view/NISX20261208_0003900748",
+     "time": "2026-12-08 16:41"
+    }
+   ],
+   "id": "20261209-27"
+  },
+  {
+   "title": "\"OECD 30년 한국, 경제·혁신 역량 17위→7위…상승폭 최대\"",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-09 10:25",
+   "items": [
+    {
+     "source": "SBS",
+     "title": "한국 경제·혁신 역량 17위→공동 7위…OECD 회원국 중 상승폭 최대",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884255&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-09 10:25"
+    },
+    {
+     "source": "동아일보",
+     "title": "‘OECD 가입 30년’ 한국, 경제·혁신 역량 공동 7위…OECD 내 최대 상승",
+     "link": "https://www.donga.com/news/Economy/article/all/20261208/135160995/1",
+     "time": "2026-12-08 11:15"
+    },
+    {
+     "source": "SBS",
+     "title": "\"OECD 30년 한국, 경제·혁신 역량 17위→7위…상승폭 최대\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882562&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-08 11:11"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "\"OECD 30년 한국, 경제·혁신 역량 17위→7위…상승폭 최대\"",
+     "link": "https://www.yna.co.kr/view/AKR20261208069700003",
+     "time": "2026-12-08 11:00"
+    }
+   ],
+   "id": "20261209-28"
+  },
+  {
+   "title": "전세사기 피해 472건 추가 인정…누적 4만2511건",
+   "media_count": 3,
+   "media": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-09 11:07",
+   "items": [
+    {
+     "source": "동아일보",
+     "title": "전세사기 피해 472건 추가 인정…누적 4만2511건",
+     "link": "https://www.donga.com/news/Economy/article/all/20261209/135167725/1",
+     "time": "2026-12-09 11:07"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "전세사기 피해자 472건 추가 인정…누적 4만2천511건",
+     "link": "https://www.yna.co.kr/view/AKR20261209053200003",
+     "time": "2026-12-09 11:00"
+    },
+    {
+     "source": "뉴시스",
+     "title": "전세사기 피해 472건 추가 인정…누적 4만2511건",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901249",
+     "time": "2026-12-09 11:00"
+    }
+   ],
+   "id": "20261209-29"
+  },
+  {
+   "title": "크라운제과, 온라인 대리점 과자값 통제…과징금 9800만원",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "한겨레"
+   ],
+   "latest": "2026-12-09 14:13",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "크라운제과, 온라인 대리점 과자값 통제…과징금 9800만원",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1291174.html",
+     "time": "2026-12-09 14:13"
+    },
+    {
+     "source": "경향신문",
+     "title": "“콘칩 OO원보다 싸게 팔지 마” 대리점에 최저가격 정한 크라운제과에 과징금 9800만원",
+     "link": "https://www.khan.co.kr/article/202612091349001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-09 14:13"
+    },
+    {
+     "source": "뉴시스",
+     "title": "크라운제과, 온라인 과자값 최저가 강제…과징금 약 1억",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901463",
+     "time": "2026-12-09 12:00"
+    }
+   ],
+   "id": "20261209-30"
+  },
+  {
+   "title": "현대차 넥쏘, 1회 수소 충전에 1468.95㎞ 주행 ‘기네스 세계기록’",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-09 14:13",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "현대차 넥쏘, 1회 수소 충전에 1468.95㎞ 주행 ‘기네스 세계기록’",
+     "link": "https://www.hani.co.kr/arti/economy/car/1291151.html",
+     "time": "2026-12-09 14:13"
+    },
+    {
+     "source": "경향신문",
+     "title": "현대차 ‘넥쏘’ 기네스 신기록 찍었다···1회 수소 충전으로 1468&#13214; 최장거리 주행",
+     "link": "https://www.khan.co.kr/article/202612091154001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-09 14:13"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "현대차 넥쏘, 1회 충전으로 1천469㎞ 달렸다…기네스 세계기록(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261209037751003",
+     "time": "2026-12-09 12:27"
+    }
+   ],
+   "id": "20261209-31"
+  },
+  {
+   "title": "2초 만에 한국어 통역…삼성·구글·젠틀몬스터 ‘AI 안경’ 써보니",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2026-12-09 14:13",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "2초 만에 한국어 통역…삼성·구글·젠틀몬스터 ‘AI 안경’ 써보니",
+     "link": "https://www.hani.co.kr/arti/economy/it/1291136.html",
+     "time": "2026-12-09 14:13"
+    },
+    {
+     "source": "경향신문",
+     "title": "통역도 제품 비교도 ‘척척’ 근데 박보검은 못 알아본다?···70만원짜리 젠틀몬스터 AI 안경 써보니",
+     "link": "https://www.khan.co.kr/article/202612090000001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-09 14:13"
+    },
+    {
+     "source": "한국경제",
+     "title": "\"책 내용 요약해서 갤럭시Z로 보내줘\"…'삼성 AI 안경' 써보니",
+     "link": "https://www.hankyung.com/article/202612086292i",
+     "time": "2026-12-09 09:24"
+    }
+   ],
+   "id": "20261209-32"
+  },
+  {
+   "title": "현대카드, 해킹으로 가맹점주 개인정보 80여만 건 유출",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "경향신문",
+    "한겨레"
+   ],
+   "latest": "2026-12-09 14:13",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "현대카드 가맹점주 80만명 정보 뚫렸다…이름·계좌번호·자택주소 유출",
+     "link": "https://www.hani.co.kr/arti/economy/finance/1291119.html",
+     "time": "2026-12-09 14:13"
+    },
+    {
+     "source": "경향신문",
+     "title": "현대카드도 당했다···가맹점주 개인정보 80만건 유출",
+     "link": "https://www.khan.co.kr/article/202612081914001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-09 14:13"
+    },
+    {
+     "source": "SBS",
+     "title": "국가 데이터센터도 뚫렸다…페이코 600만 명 정보 유출",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883514&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-09 08:53"
+    },
+    {
+     "source": "SBS",
+     "title": "현대카드, 해킹으로 가맹점주 개인정보 80여만 건 유출",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883511&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-08 20:00"
+    },
+    {
+     "source": "SBS",
+     "title": "현대카드, 해킹으로 가맹점주 개인정보 80만 건 유출",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883580&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-08 19:21"
+    }
+   ],
+   "id": "20261209-33"
+  },
+  {
+   "title": "10월 경상흑자 504억 달러 ‘역대 2위’…한은 “연간 5천억 달러 가능”",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-09 14:13",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "9월 최고 찍은 경상흑자, 10월도 ‘역대 2위’ 기록",
+     "link": "https://www.khan.co.kr/article/202612082055025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-09 14:13"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "10월 경상흑자 503억6천만달러…\"연간 5천억달러 가능\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261208018451002",
+     "time": "2026-12-08 09:23"
+    },
+    {
+     "source": "동아일보",
+     "title": "10월 경상흑자 504억 달러 ‘역대 2위’…한은 “연간 5천억 달러 가능”",
+     "link": "https://www.donga.com/news/Economy/article/all/20261208/135159945/1",
+     "time": "2026-12-08 09:06"
+    }
+   ],
+   "id": "20261209-34"
+  },
+  {
+   "title": "지적도·토지대장, 116년 만에 한 장으로…수수료 1200원&#8594;500원",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-09 14:13",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "지적도·토지대장 ‘한 장’으로 받는다",
+     "link": "https://www.khan.co.kr/article/202612082025015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-09 14:13"
+    },
+    {
+     "source": "경향신문",
+     "title": "지적도·토지대장, 116년 만에 한 장으로…수수료 1200원&#8594;500원",
+     "link": "https://www.khan.co.kr/article/202612081709011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-09 14:13"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "지적도·토지대장 한 장으로 통합…수수료 500원으로 인하",
+     "link": "https://www.yna.co.kr/view/AKR20261208064400003",
+     "time": "2026-12-08 11:00"
+    },
+    {
+     "source": "뉴시스",
+     "title": "지적도·토지대장 한 장으로…방문 발급비 1200원→500원",
+     "link": "https://www.newsis.com/view/NISX20261208_0003899578",
+     "time": "2026-12-08 11:00"
+    }
+   ],
+   "id": "20261209-35"
   }
  ]
 }
