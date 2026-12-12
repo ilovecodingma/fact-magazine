@@ -1,108 +1,51 @@
 {
- "made_at": "2026-12-11 10:43",
- "article_count": 2075,
+ "made_at": "2026-12-12 10:51",
+ "article_count": 1648,
  "topics": [
   {
-   "title": "[속보] ‘반도체 호황’ 3분기 명목 GDP 증가율 47년 만에 최고",
+   "title": "석유 최고가격 60원 인하…휘발유 1724원·경유 1713원",
    "media_count": 5,
    "media": [
-    "SBS",
     "경향신문",
+    "뉴시스",
     "동아일보",
     "매일경제",
     "한겨레"
    ],
-   "latest": "2026-12-09 17:05",
+   "latest": "2026-12-12 19:51",
    "items": [
+    {
+     "source": "한겨레",
+     "title": "석유 최고가격 60원↓…휘발유, 국제시세보다 비싼 1724원",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1291667.html",
+     "time": "2026-12-12 19:51"
+    },
+    {
+     "source": "경향신문",
+     "title": "석유 최고가격 6개월 만에 인하…휘발유·경유·등유 &#8467;당 60원씩",
+     "link": "https://www.khan.co.kr/article/202612111800001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-12 19:51"
+    },
     {
      "source": "매일경제",
-     "title": "[속보] ‘반도체 호황’ 3분기 명목 GDP 증가율 47년 만에 최고",
-     "link": "https://www.mk.co.kr/news/economy/12229524",
-     "time": "2026-12-09 17:05"
-    },
-    {
-     "source": "한겨레",
-     "title": "3분기 명목 GDP 작년 대비 29.7%↑...47년 만에 최고",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1291144.html",
-     "time": "2026-12-09 14:13"
-    },
-    {
-     "source": "경향신문",
-     "title": "3분기 명목 GDP 29.7% &#8593; ‘47년 만에 최고’···“1인당 국민소득 4만5천달러 넘을 듯”",
-     "link": "https://www.khan.co.kr/article/202612091024001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-09 14:13"
+     "title": "석유가격 반년만에 60원 인하…휘발유 1724원, 경유 1713원",
+     "link": "https://www.mk.co.kr/news/economy/12232284",
+     "time": "2026-12-12 03:04"
     },
     {
      "source": "동아일보",
-     "title": "반도체 호황에 3분기 명목 GDP 29.7% 증가, 47년만에 최고",
-     "link": "https://www.donga.com/news/Economy/article/all/20261209/135168301/1",
-     "time": "2026-12-09 13:44"
+     "title": "석유 최고가격 60원 인하…휘발유 1724원·경유 1713원",
+     "link": "https://www.donga.com/news/Economy/article/all/20261211/135184713/1",
+     "time": "2026-12-11 18:10"
     },
     {
-     "source": "SBS",
-     "title": "반도체 호황 속 3분기 명목 GDP 29.7%↑…47년 만에 최고치",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884467&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-09 10:43"
+     "source": "뉴시스",
+     "title": "석유 최고가격 ℓ당 60원 인하…휘발유 1724원·경유 1713원",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905462",
+     "time": "2026-12-11 18:00"
     }
    ],
-   "id": "20261211-01"
-  },
-  {
-   "title": "분당 아파트도 1년9개월만에 하락 전환···서울 낙폭 -0.05%로 커지며 2주 연속 하락",
-   "media_count": 5,
-   "media": [
-    "SBS",
-    "경향신문",
-    "동아일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "latest": "2026-12-11 19:43",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "분당 아파트도 1년9개월만에 하락 전환···서울 낙폭 -0.05%로 커지며 2주 연속 하락",
-     "link": "https://www.khan.co.kr/article/202612101510001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-11 19:43"
-    },
-    {
-     "source": "경향신문",
-     "title": "92주 만에…분당 아파트도 하락",
-     "link": "https://www.khan.co.kr/article/202612102026015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-11 19:43"
-    },
-    {
-     "source": "SBS",
-     "title": "서울 아파트값 0.05%↓…낙폭 키우며 2주 연속 하락",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888259&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-11 10:32"
-    },
-    {
-     "source": "한겨레",
-     "title": "서울 아파트 매맷값 2주째 하락…과천·분당도 내림세 전환",
-     "link": "https://www.hani.co.kr/arti/economy/property/1291401.html",
-     "time": "2026-12-10 18:07"
-    },
-    {
-     "source": "SBS",
-     "title": "서울 아파트값 0.05%↓…낙폭 키우며 2주째 하락",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886976&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-10 14:44"
-    },
-    {
-     "source": "동아일보",
-     "title": "서울 아파트값 2주 연속 하락…과천-분당도 내림세 전환",
-     "link": "https://www.donga.com/news/Economy/article/all/20261210/135176622/1",
-     "time": "2026-12-10 14:28"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "서울 아파트 매매가격 0.05%↓…낙폭 키우며 2주째 하락",
-     "link": "https://www.yna.co.kr/view/AKR20261210100200003",
-     "time": "2026-12-10 14:00"
-    }
-   ],
-   "id": "20261211-02"
+   "id": "20261212-01"
   },
   {
    "title": "12월 1~10일 수출 377억달러 ‘역대 최대’…반도체 243% 급증",
@@ -114,19 +57,19 @@
     "연합뉴스",
     "한겨레"
    ],
-   "latest": "2026-12-11 19:43",
+   "latest": "2026-12-12 19:51",
    "items": [
     {
      "source": "한겨레",
      "title": "12월 1~10일 수출 377억달러 ‘역대 최대’…반도체 243% 급증",
      "link": "https://www.hani.co.kr/arti/economy/economy_general/1291553.html",
-     "time": "2026-12-11 19:43"
+     "time": "2026-12-12 19:51"
     },
     {
      "source": "경향신문",
      "title": "12월 초 수출 83% 급증 ‘역대 최대’…반도체 비중 절반 육박",
      "link": "https://www.khan.co.kr/article/202612111022001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-11 19:43"
+     "time": "2026-12-12 19:51"
     },
     {
      "source": "매일경제",
@@ -153,7 +96,7 @@
      "time": "2026-12-11 09:37"
     }
    ],
-   "id": "20261211-03"
+   "id": "20261212-02"
   },
   {
    "title": "현대차, 국내 자동차 생태계 지원 프로그램 가동…“협력사 미래차 경쟁력 높인다”",
@@ -165,13 +108,13 @@
     "매일경제",
     "한국경제"
    ],
-   "latest": "2026-12-11 19:43",
+   "latest": "2026-12-12 19:51",
    "items": [
     {
      "source": "경향신문",
      "title": "현대차, 국내 자동차 생태계 지원 프로그램 가동…“협력사 미래차 경쟁력 높인다”",
      "link": "https://www.khan.co.kr/article/202612111222011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-11 19:43"
+     "time": "2026-12-12 19:51"
     },
     {
      "source": "한국경제",
@@ -198,134 +141,64 @@
      "time": "2026-12-10 23:51"
     }
    ],
-   "id": "20261211-04"
+   "id": "20261212-03"
   },
   {
-   "title": "석유 최고가격 60원 인하…휘발유 1724원·경유 1713원",
+   "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려(종합)",
    "media_count": 5,
    "media": [
-    "뉴시스",
-    "동아일보",
-    "매일경제",
+    "SBS",
+    "경향신문",
+    "연합뉴스",
     "한겨레",
     "한국경제"
    ],
-   "latest": "2026-12-12 03:04",
+   "latest": "2026-12-12 19:51",
    "items": [
     {
-     "source": "매일경제",
-     "title": "석유가격 반년만에 60원 인하…휘발유 1724원, 경유 1713원",
-     "link": "https://www.mk.co.kr/news/economy/12232284",
-     "time": "2026-12-12 03:04"
-    },
-    {
-     "source": "매일경제",
-     "title": "5개월만에 석유최고가격 인하… 휘발유 1724원·경유 1713원",
-     "link": "https://www.mk.co.kr/news/economy/12232282",
-     "time": "2026-12-12 03:02"
-    },
-    {
      "source": "한겨레",
-     "title": "석유 최고가격 60원↓…휘발유, 국제시세보다 비싼 1724원",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1291667.html",
-     "time": "2026-12-11 19:43"
+     "title": "공동현관 비번도 털려…풀무원, 57만명 개인정보 유출",
+     "link": "https://www.hani.co.kr/arti/economy/it/1291715.html",
+     "time": "2026-12-12 19:51"
     },
     {
-     "source": "동아일보",
-     "title": "석유 최고가격 60원 인하…휘발유 1724원·경유 1713원",
-     "link": "https://www.donga.com/news/Economy/article/all/20261211/135184713/1",
-     "time": "2026-12-11 18:10"
+     "source": "경향신문",
+     "title": "공동현관 비밀번호까지 털렸다···풀무원도 고객 개인정보 유출",
+     "link": "https://www.khan.co.kr/article/202612121458001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-12 19:51"
     },
     {
-     "source": "뉴시스",
-     "title": "석유 최고가격 ℓ당 60원 인하…휘발유 1724원·경유 1713원",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905462",
-     "time": "2026-12-11 18:00"
+     "source": "SBS",
+     "title": "풀무원 고객 57만 명 개인정보 유출…공동현관 비밀번호까지 털려",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889926&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-12 18:18"
     },
     {
      "source": "한국경제",
-     "title": "12일부터 L당 휘발유 1724원·경유 1713원…60원씩 싸진다",
-     "link": "https://www.hankyung.com/article/2026121151981",
-     "time": "2026-12-11 18:00"
-    }
-   ],
-   "id": "20261211-05"
-  },
-  {
-   "title": "LG엔솔, 공장 15곳 중 14곳 재가동…오후 중 전체 생산 재개",
-   "media_count": 4,
-   "media": [
-    "SBS",
-    "경향신문",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "latest": "2026-12-09 10:32",
-   "items": [
-    {
-     "source": "SBS",
-     "title": "LG엔솔, 공장 15곳 중 14곳 재가동…오후 중 전체 생산 재개",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884431&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-09 10:32"
+     "title": "\"집 현관 비번까지 털렸다\"…풀무원 고객 57만명 정보 유출",
+     "link": "https://www.hankyung.com/article/2026121258247",
+     "time": "2026-12-12 15:15"
     },
     {
      "source": "연합뉴스",
-     "title": "LG엔솔, 공장 15곳 중 14곳 재가동…오후 중 전체 생산 재개",
-     "link": "https://www.yna.co.kr/view/AKR20261209061500003",
-     "time": "2026-12-09 10:19"
-    },
-    {
-     "source": "한겨레",
-     "title": "해킹당한 LG엔솔 공장 13곳 생산재개…내일 전체 정상화 전망",
-     "link": "https://www.hani.co.kr/arti/economy/marketing/1290982.html",
-     "time": "2026-12-08 15:56"
-    },
-    {
-     "source": "경향신문",
-     "title": "LG에너지솔루션, 공장 15곳 중 13곳 재가동···이르면 9일 전체 정상화",
-     "link": "https://www.khan.co.kr/article/202612080858001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-08 15:56"
-    }
-   ],
-   "id": "20261211-06"
-  },
-  {
-   "title": "NHN페이코 계좌·주민번호 등 개인회원 570만명 정보 유출",
-   "media_count": 4,
-   "media": [
-    "SBS",
-    "경향신문",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "latest": "2026-12-09 14:13",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "NHN페이코 606만명 정보 유출…주소·계좌번호·연락처 포함",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1291039.html",
-     "time": "2026-12-09 14:13"
-    },
-    {
-     "source": "경향신문",
-     "title": "NHN페이코 계좌·주민번호 등 개인회원 570만명 정보 유출",
-     "link": "https://www.khan.co.kr/article/202612081409001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-08 15:56"
-    },
-    {
-     "source": "SBS",
-     "title": "NHN페이코 계좌·주민번호 등 개인회원 570만 명 정보 유출",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882806&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-08 14:46"
+     "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261212033451030",
+     "time": "2026-12-12 14:55"
     },
     {
      "source": "연합뉴스",
-     "title": "NHN페이코 계좌·주민번호 등 개인회원 570만명 정보 유출",
-     "link": "https://www.yna.co.kr/view/AKR20261208106300017",
-     "time": "2026-12-08 13:50"
+     "title": "풀무원도 고객 개인정보 유출…공동현관 비밀번호까지",
+     "link": "https://www.yna.co.kr/view/AKR20261212033400030",
+     "time": "2026-12-12 14:10"
+    },
+    {
+     "source": "SBS",
+     "title": "롯데온 714만 명 개인정보 유출…공동현관 비밀번호도",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887580&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-11 10:00"
     }
    ],
-   "id": "20261211-07"
+   "id": "20261212-04"
   },
   {
    "title": "‘알박기’로 100억 챙기고 탈세…국세청, 84명 세무조사",
@@ -369,130 +242,48 @@
      "time": "2026-12-09 12:00"
     }
    ],
-   "id": "20261211-08"
+   "id": "20261212-05"
   },
   {
-   "title": "정부, 텍사스 가스발전에 76억달러 연내 추가 송금 검토",
+   "title": "[속보] ‘반도체 호황’ 3분기 명목 GDP 증가율 47년 만에 최고",
    "media_count": 4,
    "media": [
-    "SBS",
-    "뉴시스",
+    "경향신문",
     "동아일보",
+    "매일경제",
     "한겨레"
    ],
-   "latest": "2026-12-09 14:13",
+   "latest": "2026-12-09 17:05",
    "items": [
+    {
+     "source": "매일경제",
+     "title": "[속보] ‘반도체 호황’ 3분기 명목 GDP 증가율 47년 만에 최고",
+     "link": "https://www.mk.co.kr/news/economy/12229524",
+     "time": "2026-12-09 17:05"
+    },
     {
      "source": "한겨레",
-     "title": "정부, 텍사스 가스발전에 76억달러 연내 추가 송금 검토",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1291047.html",
+     "title": "3분기 명목 GDP 작년 대비 29.7%↑...47년 만에 최고",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1291144.html",
      "time": "2026-12-09 14:13"
     },
-    {
-     "source": "동아일보",
-     "title": "美 ‘대미투자’ 압박에 연내 76억달러 추가송금 검토",
-     "link": "https://www.donga.com/news/Economy/article/all/20261209/135165731/2",
-     "time": "2026-12-09 04:30"
-    },
-    {
-     "source": "뉴시스",
-     "title": "美, 텍사스 발전사업에 76억弗 요구…정부 \"송금 여부 검토\"(종합)",
-     "link": "https://www.newsis.com/view/NISX20261208_0003900802",
-     "time": "2026-12-08 17:25"
-    },
-    {
-     "source": "SBS",
-     "title": "정부, 대미 투자 1호에 76억 달러 추가 송금 검토…총 100억 달러",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883212&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-08 16:06"
-    }
-   ],
-   "id": "20261211-09"
-  },
-  {
-   "title": "‘몸값’ 이견에…테슬라·스페이스X ‘세기의 합병’ 불발",
-   "media_count": 4,
-   "media": [
-    "경향신문",
-    "뉴시스",
-    "동아일보",
-    "한국경제"
-   ],
-   "latest": "2026-12-09 14:13",
-   "items": [
     {
      "source": "경향신문",
-     "title": "‘몸값’ 이견에…테슬라·스페이스X ‘세기의 합병’ 불발",
-     "link": "https://www.khan.co.kr/article/202612082021025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "title": "3분기 명목 GDP 29.7% &#8593; ‘47년 만에 최고’···“1인당 국민소득 4만5천달러 넘을 듯”",
+     "link": "https://www.khan.co.kr/article/202612091024001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
      "time": "2026-12-09 14:13"
     },
     {
      "source": "동아일보",
-     "title": "테슬라, 스페이스X 합병 무산에 10%대 급락… 한숨 커진 서학개미",
-     "link": "https://www.donga.com/news/Economy/article/all/20261209/135165513/2",
-     "time": "2026-12-09 04:30"
-    },
-    {
-     "source": "한국경제",
-     "title": "테슬라 주가 더 떨어지면…스페이스X와 합병 가능성 커진다?",
-     "link": "https://www.hankyung.com/article/202612097787i",
-     "time": "2026-12-09 00:40"
-    },
-    {
-     "source": "뉴시스",
-     "title": "테슬라 합병 불발된 스페이스X, AI 자금 조달에 '비상'",
-     "link": "https://www.newsis.com/view/NISX20261208_0003900046",
-     "time": "2026-12-08 12:05"
+     "title": "반도체 호황에 3분기 명목 GDP 29.7% 증가, 47년만에 최고",
+     "link": "https://www.donga.com/news/Economy/article/all/20261209/135168301/1",
+     "time": "2026-12-09 13:44"
     }
    ],
-   "id": "20261211-10"
+   "id": "20261212-06"
   },
   {
-   "title": "수도권 출퇴근 72→65분…광역교통에 150조 투입한다",
-   "media_count": 4,
-   "media": [
-    "SBS",
-    "경향신문",
-    "뉴시스",
-    "동아일보"
-   ],
-   "latest": "2026-12-09 14:13",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "수도권 대중교통 출퇴근 72분&#8594;65분…2040년 대도시권 ‘60분 교통생활권’ 구축",
-     "link": "https://www.khan.co.kr/article/202612082014001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-09 14:13"
-    },
-    {
-     "source": "SBS",
-     "title": "수도권 대중교통 출퇴근 72→65분…광역버스는 100% 친환경차",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883562&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-08 18:56"
-    },
-    {
-     "source": "동아일보",
-     "title": "수도권 출퇴근 72→65분…광역교통에 150조 투입한다",
-     "link": "https://www.donga.com/news/Economy/article/all/20261208/135162403/1",
-     "time": "2026-12-08 15:11"
-    },
-    {
-     "source": "뉴시스",
-     "title": "수도권 출퇴근 72→65분…광역교통에 150조 투입한다(종합)",
-     "link": "https://www.newsis.com/view/NISX20261208_0003900423",
-     "time": "2026-12-08 15:03"
-    },
-    {
-     "source": "뉴시스",
-     "title": "대도시권 60분 생활권…수도권 환승센터 늘린다",
-     "link": "https://www.newsis.com/view/NISX20261208_0003900271",
-     "time": "2026-12-08 14:00"
-    }
-   ],
-   "id": "20261211-11"
-  },
-  {
-   "title": "ADB, 올해 한국 성장률 전망치 3.8%로 상향…내년 3.2% 전망",
+   "title": "AMRO, 내년 韓 성장률 4% 전망…\"반도체 호황, 가계·고용 확산해야\"(종합)",
    "media_count": 4,
    "media": [
     "SBS",
@@ -531,21 +322,9 @@
      "title": "ADB, 올해 한국 성장률 전망치 3.8%로 상향…내년 3.2% 전망",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884516&plink=RSSLINK&cooper=RSSREADER",
      "time": "2026-12-09 10:55"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "ADB, 올해 한국 성장률 전망치 3.8%로 상향…내년 3.2% 전망",
-     "link": "https://www.yna.co.kr/view/AKR20261209029200002",
-     "time": "2026-12-09 09:00"
-    },
-    {
-     "source": "뉴시스",
-     "title": "ADB, 올해 한국 성장률 3.2%→3.8% 상향…내년도 3.2% 전망",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901250",
-     "time": "2026-12-09 09:00"
     }
    ],
-   "id": "20261211-12"
+   "id": "20261212-07"
   },
   {
    "title": "롯데온, 회원 714만명 개인정보 유출···홈페이지·문자로 공지",
@@ -578,12 +357,6 @@
     },
     {
      "source": "SBS",
-     "title": "롯데온 714만 명 개인정보 유출…공동현관 비밀번호도",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887580&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-11 10:00"
-    },
-    {
-     "source": "SBS",
      "title": "롯데온, 회원 714만 명 개인정보 유출…홈페이지·문자로 공지",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887128&plink=RSSLINK&cooper=RSSREADER",
      "time": "2026-12-10 15:33"
@@ -595,7 +368,7 @@
      "time": "2026-12-10 15:24"
     }
    ],
-   "id": "20261211-13"
+   "id": "20261212-08"
   },
   {
    "title": "아디다스, 대리점 등급 매겨 상품 주문 제한…공정위 제재",
@@ -633,69 +406,51 @@
      "time": "2026-12-10 12:00"
     }
    ],
-   "id": "20261211-14"
+   "id": "20261212-09"
   },
   {
-   "title": "삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조 원에 인수",
+   "title": "조원태, 한진칼 최대주주 탈환…호반에 0.36%p 앞서",
    "media_count": 4,
    "media": [
-    "SBS",
+    "경향신문",
     "동아일보",
     "한겨레",
     "한국경제"
    ],
-   "latest": "2026-12-11 19:43",
+   "latest": "2026-12-12 19:51",
    "items": [
     {
-     "source": "한겨레",
-     "title": "삼성전자, 모덱서스 19조 인수 “성장성 높게 봐” “너무 비싸”",
-     "link": "https://www.hani.co.kr/arti/economy/marketing/1291483.html",
-     "time": "2026-12-11 19:43"
+     "source": "경향신문",
+     "title": "조원태, 한진칼 최대주주 탈환…호반에 0.36%p 앞서",
+     "link": "https://www.khan.co.kr/article/202612111931001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-12 19:51"
     },
     {
      "source": "한겨레",
-     "title": "삼성전자, 데이터센터 냉각 시장 ‘빠른 진입’…모덱서스 19조에 인수",
-     "link": "https://www.hani.co.kr/arti/economy/marketing/1291280.html",
-     "time": "2026-12-10 18:07"
-    },
-    {
-     "source": "SBS",
-     "title": "삼성전자 \"미 냉각기업 19조에 인수\"…이유는?",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885959&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-10 11:28"
-    },
-    {
-     "source": "SBS",
-     "title": "삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조 원에 인수",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884019&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-09 13:42"
+     "title": "조원태 한달 만에…호반 제치고 다시 한진칼 최대주주",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1291686.html",
+     "time": "2026-12-12 19:51"
     },
     {
      "source": "동아일보",
-     "title": "삼성전자, 美데이터센터 냉각기업 ‘모덱서스’ 19조 원에 인수",
-     "link": "https://www.donga.com/news/Economy/article/all/20261209/135167715/1",
-     "time": "2026-12-09 11:13"
+     "title": "조원태, 한진칼 최대주주 복귀… 호반보다 0.36%P 앞서",
+     "link": "https://www.donga.com/news/Economy/article/all/20261211/135187166/1",
+     "time": "2026-12-11 21:33"
     },
     {
      "source": "한국경제",
-     "title": "삼성전자, 19조 쏟아부었다…사상 최대 M&A 승부수",
-     "link": "https://www.hankyung.com/article/202612098114g",
-     "time": "2026-12-09 08:30"
-    },
-    {
-     "source": "동아일보",
-     "title": "삼성전자, 美데이터센터 냉각업체 모덱서스 19조 원에 인수",
-     "link": "https://www.donga.com/news/Economy/article/all/20261209/135166433/2",
-     "time": "2026-12-09 08:27"
+     "title": "조원태 한진그룹 회장, 한진칼 최대주주 되찾아",
+     "link": "https://www.hankyung.com/article/2026121152991",
+     "time": "2026-12-11 19:37"
     },
     {
      "source": "한국경제",
-     "title": "[속보] 삼성전자, 美 냉각업체 모덱서스 19조원에 인수",
-     "link": "https://www.hankyung.com/article/2026120979927",
-     "time": "2026-12-09 07:58"
+     "title": "조원태, 한 달 만에 한진칼 최대주주 탈환…호반과 격차 0.36%p",
+     "link": "https://www.hankyung.com/article/202612115056g",
+     "time": "2026-12-11 18:13"
     }
    ],
-   "id": "20261211-15"
+   "id": "20261212-10"
   },
   {
    "title": "코스피 ‘검은 금요일’···5% 급락해 5000선 ‘위태’",
@@ -706,13 +461,13 @@
     "동아일보",
     "연합뉴스"
    ],
-   "latest": "2026-12-11 19:43",
+   "latest": "2026-12-12 19:51",
    "items": [
     {
      "source": "경향신문",
      "title": "코스피 ‘검은 금요일’···5% 급락해 5000선 ‘위태’",
      "link": "https://www.khan.co.kr/article/202612111547001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-11 19:43"
+     "time": "2026-12-12 19:51"
     },
     {
      "source": "SBS",
@@ -745,155 +500,95 @@
      "time": "2026-12-11 15:33"
     }
    ],
-   "id": "20261211-16"
+   "id": "20261212-11"
   },
   {
-   "title": "반도체 호황에 10월 경상수지 흑자 503억달러···역대 2위",
-   "media_count": 3,
+   "title": "분당 아파트도 1년9개월만에 하락 전환···서울 낙폭 -0.05%로 커지며 2주 연속 하락",
+   "media_count": 4,
    "media": [
     "경향신문",
-    "동아일보",
-    "한겨레"
-   ],
-   "latest": "2026-12-08 15:56",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "경상수지 흑자 503.6억달러 ‘역대 2위’…반도체 수출 호조 영향",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1290972.html",
-     "time": "2026-12-08 15:56"
-    },
-    {
-     "source": "경향신문",
-     "title": "반도체 호황에 10월 경상수지 흑자 503억달러···역대 2위",
-     "link": "https://www.khan.co.kr/article/202612080847001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-08 15:56"
-    },
-    {
-     "source": "동아일보",
-     "title": "반도체 수출 호황에…10월 경상수지 503억6000만 달러 흑자 기록",
-     "link": "https://www.donga.com/news/Economy/article/all/20261208/135162172/1",
-     "time": "2026-12-08 15:55"
-    }
-   ],
-   "id": "20261211-17"
-  },
-  {
-   "title": "삼성 월렛, 연간 결제액 100조원 돌파…국내 간편결제 최초",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "매일경제",
-    "한겨레"
-   ],
-   "latest": "2026-12-08 23:11",
-   "items": [
-    {
-     "source": "매일경제",
-     "title": "삼성월렛, 연간 결제액 100조원 시대…가입자도 2000만명 돌파",
-     "link": "https://www.mk.co.kr/news/economy/12228810",
-     "time": "2026-12-08 23:11"
-    },
-    {
-     "source": "매일경제",
-     "title": "삼성월렛, 연간 결제액 100조원 돌파…국내 간편결제 서비스 ‘최초’",
-     "link": "https://www.mk.co.kr/news/economy/12228680",
-     "time": "2026-12-08 20:25"
-    },
-    {
-     "source": "한겨레",
-     "title": "삼성 월렛, 연간 결제액 100조원 돌파…국내 간편결제 최초",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1291019.html",
-     "time": "2026-12-08 15:56"
-    },
-    {
-     "source": "경향신문",
-     "title": "삼성 월렛 연간 결제금액 100조원 돌파",
-     "link": "https://www.khan.co.kr/article/202612081103001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-08 15:56"
-    }
-   ],
-   "id": "20261211-18"
-  },
-  {
-   "title": "[속보] 국세청, ‘세무냥이’ 세무사 합격 취소 결정…추가 합격자는 없어",
-   "media_count": 3,
-   "media": [
-    "SBS",
     "뉴시스",
-    "매일경제"
+    "연합뉴스",
+    "한겨레"
    ],
-   "latest": "2026-12-09 01:42",
+   "latest": "2026-12-12 19:51",
    "items": [
     {
-     "source": "매일경제",
-     "title": "[속보] 국세청, ‘세무냥이’ 세무사 합격 취소 결정…추가 합격자는 없어",
-     "link": "https://www.mk.co.kr/news/economy/12228987",
-     "time": "2026-12-09 01:42"
+     "source": "경향신문",
+     "title": "92주 만에…분당 아파트도 하락",
+     "link": "https://www.khan.co.kr/article/202612102026015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-12 19:51"
     },
     {
-     "source": "SBS",
-     "title": "국세청, '세무냥이' 세무사 합격 취소 결정…추가 합격자는 없어",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883311&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-08 20:04"
+     "source": "경향신문",
+     "title": "분당 아파트도 1년9개월만에 하락 전환···서울 낙폭 -0.05%로 커지며 2주 연속 하락",
+     "link": "https://www.khan.co.kr/article/202612101510001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-11 19:43"
     },
     {
-     "source": "뉴시스",
-     "title": "국세청, 'AI 부정행위' 세무냥이 합격 취소…5년간 시험 못 본다(종합)",
-     "link": "https://www.newsis.com/view/NISX20261208_0003900891",
-     "time": "2026-12-08 17:44"
-    },
-    {
-     "source": "뉴시스",
-     "title": "국세청, '세무냥이' 합격 취소 결정…5년간 응시자격 정지",
-     "link": "https://www.newsis.com/view/NISX20261208_0003900765",
-     "time": "2026-12-08 16:49"
+     "source": "한겨레",
+     "title": "서울 아파트 매맷값 2주째 하락…과천·분당도 내림세 전환",
+     "link": "https://www.hani.co.kr/arti/economy/property/1291401.html",
+     "time": "2026-12-10 18:07"
     },
     {
      "source": "뉴시스",
-     "title": "[속보]국세청, '세무냥이' 합격 취소 결정…5년간 응시자격 정지",
-     "link": "https://www.newsis.com/view/NISX20261208_0003900748",
-     "time": "2026-12-08 16:41"
-    }
-   ],
-   "id": "20261211-19"
-  },
-  {
-   "title": "\"OECD 30년 한국, 경제·혁신 역량 17위→7위…상승폭 최대\"",
-   "media_count": 3,
-   "media": [
-    "SBS",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-09 10:25",
-   "items": [
-    {
-     "source": "SBS",
-     "title": "한국 경제·혁신 역량 17위→공동 7위…OECD 회원국 중 상승폭 최대",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884255&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-09 10:25"
-    },
-    {
-     "source": "동아일보",
-     "title": "‘OECD 가입 30년’ 한국, 경제·혁신 역량 공동 7위…OECD 내 최대 상승",
-     "link": "https://www.donga.com/news/Economy/article/all/20261208/135160995/1",
-     "time": "2026-12-08 11:15"
-    },
-    {
-     "source": "SBS",
-     "title": "\"OECD 30년 한국, 경제·혁신 역량 17위→7위…상승폭 최대\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882562&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-08 11:11"
+     "title": "정부 \"강남발 집값 하락 과천·분당 확산…강북도 매물 쌓여\"",
+     "link": "https://www.newsis.com/view/NISX20261210_0003903904",
+     "time": "2026-12-10 15:18"
     },
     {
      "source": "연합뉴스",
-     "title": "\"OECD 30년 한국, 경제·혁신 역량 17위→7위…상승폭 최대\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208069700003",
-     "time": "2026-12-08 11:00"
+     "title": "서울 아파트 매매가격 0.05%↓…낙폭 키우며 2주째 하락",
+     "link": "https://www.yna.co.kr/view/AKR20261210100200003",
+     "time": "2026-12-10 14:00"
     }
    ],
-   "id": "20261211-20"
+   "id": "20261212-12"
+  },
+  {
+   "title": "이재용 장녀 이원주, 첫 직장은 구글…데이터 사이언티스트로 입사",
+   "media_count": 4,
+   "media": [
+    "경향신문",
+    "동아일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2026-12-12 19:51",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "이재용 딸 이원주, 구글 입사…데이터 사이언티스트로",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1291707.html",
+     "time": "2026-12-12 19:51"
+    },
+    {
+     "source": "경향신문",
+     "title": "이재용 딸 이원주, 삼성 아닌 구글에 입사했다···실리콘밸리서 근무 시작",
+     "link": "https://www.khan.co.kr/article/202612121133001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-12 19:51"
+    },
+    {
+     "source": "동아일보",
+     "title": "이재용 장녀 이원주, 첫 직장은 구글…데이터 사이언티스트로 입사",
+     "link": "https://www.donga.com/news/Economy/article/all/20261212/135188040/1",
+     "time": "2026-12-12 11:20"
+    },
+    {
+     "source": "한국경제",
+     "title": "'이재용 장녀' 이원주, 구글 입사…실리콘밸리 본사 근무",
+     "link": "https://www.hankyung.com/article/2026121257037",
+     "time": "2026-12-12 10:58"
+    },
+    {
+     "source": "동아일보",
+     "title": "이재용 회장 장녀 이원주 씨, 구글  본사 입사",
+     "link": "https://www.donga.com/news/Economy/article/all/20261212/135187992/1",
+     "time": "2026-12-12 10:04"
+    }
+   ],
+   "id": "20261212-13"
   },
   {
    "title": "전세사기 피해 472건 추가 인정…누적 4만2511건",
@@ -924,149 +619,7 @@
      "time": "2026-12-09 11:00"
     }
    ],
-   "id": "20261211-21"
-  },
-  {
-   "title": "디지털 온누리 200만원어치 사면 17만원 할인…10일부터 연말까지",
-   "media_count": 3,
-   "media": [
-    "뉴시스",
-    "동아일보",
-    "한겨레"
-   ],
-   "latest": "2026-12-09 14:13",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "디지털 온누리, 10일부터 10% 특별할인…최대 17만원 절약",
-     "link": "https://www.hani.co.kr/arti/economy/consumer/1291152.html",
-     "time": "2026-12-09 14:13"
-    },
-    {
-     "source": "동아일보",
-     "title": "디지털 온누리 200만원어치 사면 17만원 할인…10일부터 연말까지",
-     "link": "https://www.donga.com/news/Economy/article/all/20261209/135167096/1",
-     "time": "2026-12-09 09:45"
-    },
-    {
-     "source": "뉴시스",
-     "title": "디지털 온누리 200만원어치 사면 17만원 할인…10일부터 연말까지",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901191",
-     "time": "2026-12-09 08:32"
-    }
-   ],
-   "id": "20261211-22"
-  },
-  {
-   "title": "현대카드, 해킹으로 가맹점주 개인정보 80여만 건 유출",
-   "media_count": 3,
-   "media": [
-    "SBS",
-    "경향신문",
-    "한겨레"
-   ],
-   "latest": "2026-12-09 14:13",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "현대카드 가맹점주 80만명 정보 뚫렸다…이름·계좌번호·자택주소 유출",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1291119.html",
-     "time": "2026-12-09 14:13"
-    },
-    {
-     "source": "경향신문",
-     "title": "현대카드도 당했다···가맹점주 개인정보 80만건 유출",
-     "link": "https://www.khan.co.kr/article/202612081914001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-09 14:13"
-    },
-    {
-     "source": "SBS",
-     "title": "국가 데이터센터도 뚫렸다…페이코 600만 명 정보 유출",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883514&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-09 08:53"
-    },
-    {
-     "source": "SBS",
-     "title": "현대카드, 해킹으로 가맹점주 개인정보 80여만 건 유출",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883511&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-08 20:00"
-    },
-    {
-     "source": "SBS",
-     "title": "현대카드, 해킹으로 가맹점주 개인정보 80만 건 유출",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883580&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-08 19:21"
-    }
-   ],
-   "id": "20261211-23"
-  },
-  {
-   "title": "지적도·토지대장, 116년 만에 한 장으로…수수료 1200원&#8594;500원",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "뉴시스",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-09 14:13",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "지적도·토지대장 ‘한 장’으로 받는다",
-     "link": "https://www.khan.co.kr/article/202612082025015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-09 14:13"
-    },
-    {
-     "source": "경향신문",
-     "title": "지적도·토지대장, 116년 만에 한 장으로…수수료 1200원&#8594;500원",
-     "link": "https://www.khan.co.kr/article/202612081709011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-09 14:13"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "지적도·토지대장 한 장으로 통합…수수료 500원으로 인하",
-     "link": "https://www.yna.co.kr/view/AKR20261208064400003",
-     "time": "2026-12-08 11:00"
-    },
-    {
-     "source": "뉴시스",
-     "title": "지적도·토지대장 한 장으로…방문 발급비 1200원→500원",
-     "link": "https://www.newsis.com/view/NISX20261208_0003899578",
-     "time": "2026-12-08 11:00"
-    }
-   ],
-   "id": "20261211-24"
-  },
-  {
-   "title": "[오그랲] 삼성·구글 손잡고 만든 AI 안경… 메타의 94% 독주 깰 수 있을까",
-   "media_count": 3,
-   "media": [
-    "SBS",
-    "동아일보",
-    "한겨레"
-   ],
-   "latest": "2026-12-10 17:14",
-   "items": [
-    {
-     "source": "SBS",
-     "title": "[오그랲] 삼성·구글 손잡고 만든 AI 안경… 메타의 94% 독주 깰 수 있을까",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882260&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-10 17:14"
-    },
-    {
-     "source": "동아일보",
-     "title": "와이즈버즈, 메타 ‘AI 이노베이션’ 수상",
-     "link": "https://www.donga.com/news/Economy/article/all/20261210/135176563/2",
-     "time": "2026-12-10 14:12"
-    },
-    {
-     "source": "한겨레",
-     "title": "2초 만에 한국어 통역…삼성·구글·젠틀몬스터 ‘AI 안경’ 써보니",
-     "link": "https://www.hani.co.kr/arti/economy/it/1291136.html",
-     "time": "2026-12-09 14:13"
-    }
-   ],
-   "id": "20261211-25"
+   "id": "20261212-14"
   },
   {
    "title": "가계대출, 11월에도 큰 폭 증가…주담대 3.6조 늘어 한 달 새 4.7조↑",
@@ -1097,7 +650,7 @@
      "time": "2026-12-10 12:00"
     }
    ],
-   "id": "20261211-26"
+   "id": "20261212-15"
   },
   {
    "title": "LG엔솔, 초유의 공장 '셧다운' 87시간 만에…모두 재가동",
@@ -1128,7 +681,7 @@
      "time": "2026-12-09 14:13"
     }
    ],
-   "id": "20261211-27"
+   "id": "20261212-16"
   },
   {
    "title": "중국 올해 자동차 수출 첫 1000만대 돌파",
@@ -1159,7 +712,7 @@
      "time": "2026-12-10 09:06"
     }
    ],
-   "id": "20261211-28"
+   "id": "20261212-17"
   },
   {
    "title": "현대차 넥쏘, 1회 수소 충전에 1468.95㎞ 주행 ‘기네스 세계기록’",
@@ -1196,38 +749,7 @@
      "time": "2026-12-09 14:13"
     }
    ],
-   "id": "20261211-29"
-  },
-  {
-   "title": "[포토] 신한카드, 전통시장 소비 촉진 캠페인",
-   "media_count": 3,
-   "media": [
-    "동아일보",
-    "매일경제",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-11 02:38",
-   "items": [
-    {
-     "source": "매일경제",
-     "title": "[포토] 신한카드, 전통시장 소비 촉진 캠페인",
-     "link": "https://www.mk.co.kr/news/economy/12231282",
-     "time": "2026-12-11 02:38"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "농식품부, '찾아가는 양조장' 관광 확대…전통주 소비 촉진",
-     "link": "https://www.yna.co.kr/view/AKR20261210069400030",
-     "time": "2026-12-10 11:00"
-    },
-    {
-     "source": "동아일보",
-     "title": "농협경제지주, 골프대회 기부금 농산물 소비 촉진 연결",
-     "link": "https://www.donga.com/news/Economy/article/all/20261209/135166429/2",
-     "time": "2026-12-09 08:24"
-    }
-   ],
-   "id": "20261211-30"
+   "id": "20261212-18"
   },
   {
    "title": "예탁결제원 \"주주 63명 이름·주소 해킹으로 유출\"",
@@ -1258,7 +780,7 @@
      "time": "2026-12-11 10:46"
     }
    ],
-   "id": "20261211-31"
+   "id": "20261212-19"
   },
   {
    "title": "장애인고용공단, 지역사회공헌 최고등급 S 획득…2년 연속 인정기관 선정",
@@ -1289,177 +811,106 @@
      "time": "2026-12-10 10:10"
     }
    ],
-   "id": "20261211-32"
+   "id": "20261212-20"
   },
   {
-   "title": "김현진 이음산부인과의원 대표원장, ‘2026 대한민국 존경받는 의료대상’ 여성 성형 부문 대상 수상",
+   "title": "5개월만에 석유최고가격 인하… 휘발유 1724원·경유 1713원",
    "media_count": 3,
    "media": [
     "동아일보",
-    "연합뉴스",
+    "매일경제",
     "한국경제"
    ],
-   "latest": "2026-12-11 17:33",
+   "latest": "2026-12-12 03:02",
    "items": [
     {
-     "source": "동아일보",
-     "title": "김현진 이음산부인과의원 대표원장, ‘2026 대한민국 존경받는 의료대상’ 여성 성형 부문 대상 수상",
-     "link": "https://www.donga.com/news/Economy/article/all/20261211/135182246/1",
-     "time": "2026-12-11 17:33"
+     "source": "매일경제",
+     "title": "5개월만에 석유최고가격 인하… 휘발유 1724원·경유 1713원",
+     "link": "https://www.mk.co.kr/news/economy/12232282",
+     "time": "2026-12-12 03:02"
     },
     {
      "source": "동아일보",
-     "title": "이좋은치과, ‘2026 대한민국 존경받는 의료대상’ 임플란트 부문 대상 수상",
-     "link": "https://www.donga.com/news/Economy/article/all/20261211/135182254/1",
-     "time": "2026-12-11 17:33"
-    },
-    {
-     "source": "동아일보",
-     "title": "웰니스365의원, ‘2026 대한민국 존경받는 의료대상’ 비만클리닉 부문 대상 수상",
-     "link": "https://www.donga.com/news/Economy/article/all/20261211/135182252/1",
-     "time": "2026-12-11 17:33"
-    },
-    {
-     "source": "동아일보",
-     "title": "파주쾌척한방병원, ‘2026 대한민국 존경받는 의료대상’ 척추 비수술 통증 치료 부문 대상 수상",
-     "link": "https://www.donga.com/news/Economy/article/all/20261211/135182248/1",
-     "time": "2026-12-11 17:32"
-    },
-    {
-     "source": "동아일보",
-     "title": "서울페이스21치과병원, ‘2026 대한민국 존경받는 의료대상’ 양악수술 부문 대상 수상",
-     "link": "https://www.donga.com/news/Economy/article/all/20261211/135182244/1",
-     "time": "2026-12-11 17:32"
-    },
-    {
-     "source": "동아일보",
-     "title": "서울자연의원, ‘2026 대한민국 존경받는 의료대상’ 암환자 통합면역관리 부문 대상 수상",
-     "link": "https://www.donga.com/news/Economy/article/all/20261211/135182406/1",
-     "time": "2026-12-11 17:19"
-    },
-    {
-     "source": "동아일보",
-     "title": "밝은희망안과의원, ‘2026 대한민국 존경받는 의료대상’ 백내장 부문 대상 수상",
-     "link": "https://www.donga.com/news/Economy/article/all/20261211/135182452/1",
-     "time": "2026-12-11 17:17"
-    },
-    {
-     "source": "동아일보",
-     "title": "예수병원, ‘2026 대한민국 존경받는 의료대상’ 의료선교 사회공헌 우수병원 부문 대상 수상",
-     "link": "https://www.donga.com/news/Economy/article/all/20261211/135182518/1",
-     "time": "2026-12-11 17:16"
-    },
-    {
-     "source": "동아일보",
-     "title": "삼성미래여성병원, ‘2026 대한민국 존경받는 의료대상’ 여성질환 로봇수술 부문 대상 수상",
-     "link": "https://www.donga.com/news/Economy/article/all/20261211/135182701/1",
-     "time": "2026-12-11 17:16"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "기아 오토랜드광주, '대한민국 나눔국민대상' 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261211097500054",
-     "time": "2026-12-11 13:59"
-    },
-    {
-     "source": "동아일보",
-     "title": "전북대병원, ‘2026 대한민국 존경받는 의료대상’ 지역 의료 공헌 부문 대상 수상",
-     "link": "https://www.donga.com/news/Economy/article/all/20261210/135178209/1",
-     "time": "2026-12-10 17:30"
-    },
-    {
-     "source": "동아일보",
-     "title": "연세더고운치과교정과의원, ‘2026 대한민국 존경받는 의료대상’ 치아 교정 부문 대상 수상",
-     "link": "https://www.donga.com/news/Economy/article/all/20261210/135178207/1",
-     "time": "2026-12-10 17:30"
-    },
-    {
-     "source": "동아일보",
-     "title": "서울미즈병원, ‘2026 대한민국 존경받는 의료대상’ 산부인과 부문 대상 수상",
-     "link": "https://www.donga.com/news/Economy/article/all/20261210/135178203/1",
-     "time": "2026-12-10 17:30"
-    },
-    {
-     "source": "동아일보",
-     "title": "현대메딕스, ‘2026 대한민국 존경받는 의료대상’ 헬스케어 스타트업 부문 대상 수상",
-     "link": "https://www.donga.com/news/Economy/article/all/20261210/135178201/1",
-     "time": "2026-12-10 17:29"
-    },
-    {
-     "source": "동아일보",
-     "title": "서울아산병원, ‘2026 대한민국 존경받는 의료대상’ 환자만족도 최우수 병원 부문 대상 수상",
-     "link": "https://www.donga.com/news/Economy/article/all/20261210/135176122/1",
-     "time": "2026-12-10 17:29"
-    },
-    {
-     "source": "동아일보",
-     "title": "애드쿠아, ‘KODAF 2026’서 6관왕… 2개 부문 대상 수상",
-     "link": "https://www.donga.com/news/Economy/article/all/20261209/135167890/1",
-     "time": "2026-12-09 11:27"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "[게시판] SK증권, 한국의경영대상 ESG경영 부문 대상 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261209077900008",
-     "time": "2026-12-09 11:07"
+     "title": "석유 최고가 반년만에 60원 인하, 휘발유 1724원-경유 1713원",
+     "link": "https://www.donga.com/news/Economy/article/all/20261211/135187454/2",
+     "time": "2026-12-12 01:40"
     },
     {
      "source": "한국경제",
-     "title": "[포토] 대한민국 국제지상군방위산업전(K-DEX 2026) 개막",
-     "link": "https://www.hankyung.com/article/202612086883i",
-     "time": "2026-12-08 15:14"
+     "title": "12일부터 L당 휘발유 1724원·경유 1713원…60원씩 싸진다",
+     "link": "https://www.hankyung.com/article/2026121151981",
+     "time": "2026-12-11 18:00"
     }
    ],
-   "id": "20261211-33"
+   "id": "20261212-21"
   },
   {
-   "title": "메타 ‘뮤즈’ 한국 출시…‘AI 비서’ 누가 누가 일 잘하나",
+   "title": "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”",
    "media_count": 3,
    "media": [
-    "경향신문",
-    "동아일보",
-    "한겨레"
+    "SBS",
+    "뉴시스",
+    "동아일보"
    ],
-   "latest": "2026-12-11 19:43",
+   "latest": "2026-12-12 08:17",
    "items": [
     {
-     "source": "한겨레",
-     "title": "메타 ‘뮤즈’ 한국 상륙…인공지능 비서 경쟁 달아오른다",
-     "link": "https://www.hani.co.kr/arti/economy/it/1291429.html",
-     "time": "2026-12-11 19:43"
+     "source": "동아일보",
+     "title": "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”",
+     "link": "https://www.donga.com/news/Economy/article/all/20261212/135187887/1",
+     "time": "2026-12-12 08:17"
     },
     {
-     "source": "경향신문",
-     "title": "메타 ‘뮤즈’ 한국 상륙, 구글도 가세…일 잘하는 AI만 살아남는다",
-     "link": "https://www.khan.co.kr/article/202612101641001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-11 19:43"
+     "source": "뉴시스",
+     "title": "서울 아파트값, 민간 통계에선 96주 연속 상승",
+     "link": "https://www.newsis.com/view/NISX20261210_0003904275",
+     "time": "2026-12-11 06:00"
     },
     {
-     "source": "한겨레",
-     "title": "메타 ‘뮤즈’ 한국 상륙 다음날…앤트로픽 AI에이전트 ‘듀엣’ 출시",
-     "link": "https://www.hani.co.kr/arti/economy/it/1291570.html",
-     "time": "2026-12-11 19:43"
-    },
-    {
-     "source": "경향신문",
-     "title": "메타 ‘뮤즈’ 한국 출시…‘AI 비서’ 누가 누가 일 잘하나",
-     "link": "https://www.khan.co.kr/article/202612102022025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-11 19:43"
+     "source": "SBS",
+     "title": "서울 아파트값 0.05%↓…낙폭 키우며 2주째 하락",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886976&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-10 14:44"
     },
     {
      "source": "동아일보",
-     "title": "메타 ‘뮤즈’ 첫날 27만 명 썼다…불붙는 AI 비서 경쟁",
-     "link": "https://www.donga.com/news/It/article/all/20261211/135184653/1",
-     "time": "2026-12-11 15:49"
-    },
-    {
-     "source": "동아일보",
-     "title": "메타, AI 비서 ‘뮤즈’ 한국 출시… 쇼핑·배달·예약도 대신한다",
-     "link": "https://www.donga.com/news/Economy/article/all/20261210/135175661/1",
-     "time": "2026-12-10 15:04"
+     "title": "서울 아파트값 2주 연속 하락…과천-분당도 내림세 전환",
+     "link": "https://www.donga.com/news/Economy/article/all/20261210/135176622/1",
+     "time": "2026-12-10 14:28"
     }
    ],
-   "id": "20261211-34"
+   "id": "20261212-22"
+  },
+  {
+   "title": "코렌스알티엑스, ‘2026 올해의 산업기술혁신상’ 산업통상부 장관상 수상",
+   "media_count": 3,
+   "media": [
+    "동아일보",
+    "매일경제",
+    "한국경제"
+   ],
+   "latest": "2026-12-12 12:15",
+   "items": [
+    {
+     "source": "동아일보",
+     "title": "코렌스알티엑스, ‘2026 올해의 산업기술혁신상’ 산업통상부 장관상 수상",
+     "link": "https://www.donga.com/news/Economy/article/all/20261212/135188160/2",
+     "time": "2026-12-12 12:15"
+    },
+    {
+     "source": "매일경제",
+     "title": "김정관 산업통상부 장관, ‘2026 한국자원경제학회 에너지대상’ 수상",
+     "link": "https://www.mk.co.kr/news/economy/12231848",
+     "time": "2026-12-11 22:38"
+    },
+    {
+     "source": "한국경제",
+     "title": "코렌스 알티엑스, '올해의 산업기술혁신상' 산업통상부 장관상 수상",
+     "link": "https://www.hankyung.com/article/202612114925g",
+     "time": "2026-12-11 16:47"
+    }
+   ],
+   "id": "20261212-23"
   },
   {
    "title": "부산역 승강장 침하 조사위 “승강장·열차 확대 따른 하중 증가가 원인···현재는 안정화 단계”",
@@ -1469,13 +920,13 @@
     "뉴시스",
     "연합뉴스"
    ],
-   "latest": "2026-12-11 19:43",
+   "latest": "2026-12-12 19:51",
    "items": [
     {
      "source": "경향신문",
      "title": "부산역 승강장 침하 조사위 “승강장·열차 확대 따른 하중 증가가 원인···현재는 안정화 단계”",
      "link": "https://www.khan.co.kr/article/202612101748001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-11 19:43"
+     "time": "2026-12-12 19:51"
     },
     {
      "source": "연합뉴스",
@@ -1490,7 +941,7 @@
      "time": "2026-12-10 11:00"
     }
    ],
-   "id": "20261211-35"
+   "id": "20261212-24"
   },
   {
    "title": "두산 오너가 5세 박상수·박상우, 동시 임원 승진…나란히 상무",
@@ -1500,17 +951,17 @@
     "한겨레",
     "한국경제"
    ],
-   "latest": "2026-12-11 19:43",
+   "latest": "2026-12-12 19:51",
    "items": [
     {
      "source": "한겨레",
      "title": "입사 3~4년 만에…두산 총수일가 박상수·박상우, 32살에 상무",
      "link": "https://www.hani.co.kr/arti/economy/marketing/1291654.html",
-     "time": "2026-12-11 19:43"
+     "time": "2026-12-12 19:51"
     },
     {
      "source": "한국경제",
-     "title": "'두산 5세' 박상수·상우 상무로 승진",
+     "title": "'두산 5세' 박상수·상우, ㈜두산 상무로 승진",
      "link": "https://www.hankyung.com/article/2026121150741",
      "time": "2026-12-11 17:38"
     },
@@ -1521,7 +972,7 @@
      "time": "2026-12-11 16:57"
     }
    ],
-   "id": "20261211-36"
+   "id": "20261212-25"
   },
   {
    "title": "DL이앤씨 박상신 대표, 회장 심야 소집 사과…\"무거운 책임 통감\"",
@@ -1531,13 +982,13 @@
     "연합뉴스",
     "한겨레"
    ],
-   "latest": "2026-12-11 19:43",
+   "latest": "2026-12-12 19:51",
    "items": [
     {
      "source": "한겨레",
      "title": "‘한밤 호출’은 회장, 사과는 대표가?…DL이앤씨 대표이사 “진심 죄송”",
      "link": "https://www.hani.co.kr/arti/economy/economy_general/1291640.html",
-     "time": "2026-12-11 19:43"
+     "time": "2026-12-12 19:51"
     },
     {
      "source": "뉴시스",
@@ -1552,27 +1003,33 @@
      "time": "2026-12-11 14:10"
     }
    ],
-   "id": "20261211-37"
+   "id": "20261212-26"
   },
   {
-   "title": "'美 국적 포기' 이재용 장남 이지호…이번엔 UAE 파병 자원",
+   "title": "이재용 장남 이지호, UAE 파병 자원",
    "media_count": 3,
    "media": [
     "동아일보",
     "한겨레",
     "한국경제"
    ],
-   "latest": "2026-12-11 19:43",
+   "latest": "2026-12-12 19:51",
    "items": [
     {
      "source": "한겨레",
      "title": "이재용 아들 이지호, 해외 파병 자원…UAE서 통역장교로 복무한다",
      "link": "https://www.hani.co.kr/arti/economy/marketing/1291556.html",
-     "time": "2026-12-11 19:43"
+     "time": "2026-12-12 19:51"
+    },
+    {
+     "source": "동아일보",
+     "title": "이재용 장남 이지호, UAE 파병 자원",
+     "link": "https://www.donga.com/news/People/article/all/20261211/135187388/2",
+     "time": "2026-12-12 01:40"
     },
     {
      "source": "한국경제",
-     "title": "'美 국적 포기' 이재용 장남 이지호…이번엔 UAE 파병 자원",
+     "title": "이재용 장남 이지호, 美 국적 포기 이어 '위험지역 파병' 자원",
      "link": "https://www.hankyung.com/article/2026121151751",
      "time": "2026-12-11 18:13"
     },
@@ -1583,7 +1040,50 @@
      "time": "2026-12-11 16:05"
     }
    ],
-   "id": "20261211-38"
+   "id": "20261212-27"
+  },
+  {
+   "title": "삼성전자, 美데이터센터 냉각기업 ‘모덱서스’ 19조 원에 인수",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "동아일보",
+    "한겨레"
+   ],
+   "latest": "2026-12-12 19:51",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "삼성전자, 모덱서스 19조 인수 “성장성 높게 봐” “너무 비싸”",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1291483.html",
+     "time": "2026-12-12 19:51"
+    },
+    {
+     "source": "한겨레",
+     "title": "삼성전자, 데이터센터 냉각 시장 ‘빠른 진입’…모덱서스 19조에 인수",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1291280.html",
+     "time": "2026-12-10 18:07"
+    },
+    {
+     "source": "SBS",
+     "title": "삼성전자 \"미 냉각기업 19조에 인수\"…이유는?",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885959&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-10 11:28"
+    },
+    {
+     "source": "SBS",
+     "title": "삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조 원에 인수",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884019&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-09 13:42"
+    },
+    {
+     "source": "동아일보",
+     "title": "삼성전자, 美데이터센터 냉각기업 ‘모덱서스’ 19조 원에 인수",
+     "link": "https://www.donga.com/news/Economy/article/all/20261209/135167715/1",
+     "time": "2026-12-09 11:13"
+    }
+   ],
+   "id": "20261212-28"
   },
   {
    "title": "뉴욕증시, 추가 긴축·AI 투자 불안에 일제히 급락…다우 3.1%&#8595;",
@@ -1593,13 +1093,13 @@
     "뉴시스",
     "연합뉴스"
    ],
-   "latest": "2026-12-11 19:43",
+   "latest": "2026-12-12 19:51",
    "items": [
     {
      "source": "경향신문",
      "title": "뉴욕증시, 추가 긴축·AI 투자 불안에 일제히 급락…다우 3.1%&#8595;",
      "link": "https://www.khan.co.kr/article/202612110702001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-11 19:43"
+     "time": "2026-12-12 19:51"
     },
     {
      "source": "연합뉴스",
@@ -1614,7 +1114,7 @@
      "time": "2026-12-11 06:28"
     }
    ],
-   "id": "20261211-39"
+   "id": "20261212-29"
   },
   {
    "title": "노인이 아이의 7배…50년 뒤 韓 인구 3691만명, 절반이 '62세 이상'",
@@ -1624,13 +1124,13 @@
     "뉴시스",
     "매일경제"
    ],
-   "latest": "2026-12-11 19:43",
+   "latest": "2026-12-12 19:51",
    "items": [
     {
      "source": "경향신문",
      "title": "50년 뒤…인구 절반이 ‘65세 이상’",
      "link": "https://www.khan.co.kr/article/202612102125005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-11 19:43"
+     "time": "2026-12-12 19:51"
     },
     {
      "source": "매일경제",
@@ -1651,7 +1151,7 @@
      "time": "2026-12-10 12:00"
     }
    ],
-   "id": "20261211-40"
+   "id": "20261212-30"
   },
   {
    "title": "네이버 “내년말까지 서울 전역에 당일·새벽배송”…쿠팡에 도전장",
@@ -1661,13 +1161,13 @@
     "경향신문",
     "동아일보"
    ],
-   "latest": "2026-12-11 19:43",
+   "latest": "2026-12-12 19:51",
    "items": [
     {
      "source": "경향신문",
      "title": "현관문 열면 쿠팡과 나란히…네이버 “서울 전역 새벽배송”",
      "link": "https://www.khan.co.kr/article/202612102022005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-11 19:43"
+     "time": "2026-12-12 19:51"
     },
     {
      "source": "동아일보",
@@ -1682,7 +1182,7 @@
      "time": "2026-12-10 14:55"
     }
    ],
-   "id": "20261211-41"
+   "id": "20261212-31"
   },
   {
    "title": "한수원, 체코원전 시공사 재선정 착수···한·체코 “두코바니 원전 차질 없이 추진”",
@@ -1692,13 +1192,13 @@
     "뉴시스",
     "동아일보"
    ],
-   "latest": "2026-12-11 19:43",
+   "latest": "2026-12-12 19:51",
    "items": [
     {
      "source": "경향신문",
      "title": "체코 두코바니 원전 시공사 재선정 착수",
      "link": "https://www.khan.co.kr/article/202612102018025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-11 19:43"
+     "time": "2026-12-12 19:51"
     },
     {
      "source": "뉴시스",
@@ -1735,15 +1235,46 @@
      "title": "韓·체코, 두코바니 원전 성공 이행 공동선언…첨단산업으로 협력 확대",
      "link": "https://www.newsis.com/view/NISX20261210_0003902927",
      "time": "2026-12-10 09:00"
-    },
-    {
-     "source": "뉴시스",
-     "title": "한수원, 체코 원전 시공사 입찰설명회 앞당겨…두코바니 사업 속도",
-     "link": "https://www.newsis.com/view/NISX20261208_0003899931",
-     "time": "2026-12-08 14:59"
     }
    ],
-   "id": "20261211-42"
+   "id": "20261212-32"
+  },
+  {
+   "title": "주유소 기름값 30주째 하락…서울 4주 연속 평균 1천800원대",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-12 19:51",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "기름값 30주 연속 하락…서울 휘발유도 1800원대",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1291710.html",
+     "time": "2026-12-12 19:51"
+    },
+    {
+     "source": "SBS",
+     "title": "주유소 기름값 30주째 하락…서울 4주 연속 평균 1천800원대",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889801&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-12 10:51"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "주유소 기름값 30주째 하락…서울 4주 연속 평균 1천800원대",
+     "link": "https://www.yna.co.kr/view/AKR20261211105800003",
+     "time": "2026-12-12 06:01"
+    },
+    {
+     "source": "SBS",
+     "title": "서울 아파트값 0.05%↓…낙폭 키우며 2주 연속 하락",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888259&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-11 10:32"
+    }
+   ],
+   "id": "20261212-33"
   }
  ]
 }
