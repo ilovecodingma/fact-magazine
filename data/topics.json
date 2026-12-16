@@ -1,68 +1,112 @@
 {
- "made_at": "2026-12-15 15:11",
- "article_count": 1564,
+ "made_at": "2026-12-16 09:23",
+ "article_count": 1854,
  "topics": [
   {
-   "title": "공정위, ‘갑질 논란’ DL이앤씨 등 건설사 9곳 현장조사···담합·리베이트 의혹",
-   "media_count": 6,
+   "title": "주담대 금리 또 오른다…11월 코픽스 2년 11개월 만에 최고",
+   "media_count": 7,
    "media": [
     "SBS",
     "경향신문",
-    "뉴시스",
+    "동아일보",
+    "매일경제",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2026-12-16 16:01",
+   "items": [
+    {
+     "source": "SBS",
+     "title": "주담대 금리 또 오른다…11월 코픽스 2년 11개월 만에 최고",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896115&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-16 16:01"
+    },
+    {
+     "source": "매일경제",
+     "title": "\"주담대 변동금리 오르겠네\" … 코픽스 3년만에 최고 수준",
+     "link": "https://www.mk.co.kr/news/economy/12234905",
+     "time": "2026-12-16 02:40"
+    },
+    {
+     "source": "한겨레",
+     "title": "주담대 금리 최고 6% 중반까지 또 오른다",
+     "link": "https://www.hani.co.kr/arti/economy/finance/1292106.html",
+     "time": "2026-12-16 00:10"
+    },
+    {
+     "source": "경향신문",
+     "title": "내일부터 주담대 변동금리 또 오른다···코픽스 2년 11개월만 최고",
+     "link": "https://www.khan.co.kr/article/202612151709011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-16 00:10"
+    },
+    {
+     "source": "한국경제",
+     "title": "코픽스 2년 11개월 만에 최고치",
+     "link": "https://www.hankyung.com/article/2026121519371",
+     "time": "2026-12-15 17:39"
+    },
+    {
+     "source": "동아일보",
+     "title": "주담대 금리 또 오른다…코픽스 2년 11개월만에 최고치",
+     "link": "https://www.donga.com/news/Economy/article/all/20261215/135204675/1",
+     "time": "2026-12-15 16:41"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "주담대 금리 또 오른다…11월 코픽스 2년 11개월 만에 최고",
+     "link": "https://www.yna.co.kr/view/AKR20261215144300002",
+     "time": "2026-12-15 16:02"
+    }
+   ],
+   "id": "20261216-01"
+  },
+  {
+   "title": "LH 사장 \"더 빚내서 집 살 상황 아냐…대출규제 유지 필요\"",
+   "media_count": 4,
+   "media": [
+    "SBS",
     "동아일보",
     "연합뉴스",
-    "한국경제"
+    "한겨레"
    ],
    "latest": "2026-12-14 18:16",
    "items": [
     {
-     "source": "경향신문",
-     "title": "공정위, ‘갑질 논란’ DL이앤씨 등 건설사 9곳 현장조사···담합·리베이트 의혹",
-     "link": "https://www.khan.co.kr/article/202612141437001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "source": "한겨레",
+     "title": "LH 사장 “집값 안정 위해 대출규제 유지돼야…빚내서 집 살 상황 아냐”",
+     "link": "https://www.hani.co.kr/arti/economy/property/1291931.html",
      "time": "2026-12-14 18:16"
     },
     {
      "source": "동아일보",
-     "title": "공정위, DL이앤씨 등 건설사 9곳 입찰 담합 현장조사 착수",
-     "link": "https://www.donga.com/news/Economy/article/all/20261214/135196121/1",
-     "time": "2026-12-14 16:00"
+     "title": "LH 사장 “더 빚내서 집 살 상황 아니다”…대출·거래규제 유지 입장",
+     "link": "https://www.donga.com/news/Economy/article/all/20261214/135196616/1",
+     "time": "2026-12-14 16:48"
     },
     {
      "source": "SBS",
-     "title": "공정위, 대형 건설사 9곳 동시 조사…담합·리베이트 의혹",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892116&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-14 15:09"
+     "title": "LH 사장 \"더 빚내서 집 살 상황 아냐…대출규제 유지 필요\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892296&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-14 16:13"
     },
     {
      "source": "연합뉴스",
-     "title": "공정위, 대형 건설사 9곳 동시 조사…담합·리베이트 의혹",
-     "link": "https://www.yna.co.kr/view/AKR20261214117600002",
-     "time": "2026-12-14 15:03"
-    },
-    {
-     "source": "한국경제",
-     "title": "공정위, 현대건설 등 대형 건설사 9곳 현장조사…재건축 입찰 담합 혐의",
-     "link": "https://www.hankyung.com/article/202612148401i",
-     "time": "2026-12-14 14:15"
-    },
-    {
-     "source": "뉴시스",
-     "title": "공정위, 건설사 9곳 현장조사…재건축·재개발 담합·리베이트 혐의",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907679",
-     "time": "2026-12-14 11:39"
+     "title": "LH 사장 \"더 빚내서 집살 상황 아냐…대출규제 유지 필요\"",
+     "link": "https://www.yna.co.kr/view/AKR20261214128600003",
+     "time": "2026-12-14 16:00"
     }
    ],
-   "id": "20261215-01"
+   "id": "20261216-02"
   },
   {
    "title": "한국, 재산 세수 비중 3년 연속 OECD 1위…‘세금 편식’ 여전",
-   "media_count": 5,
+   "media_count": 4,
    "media": [
     "SBS",
     "경향신문",
     "뉴시스",
-    "매일경제",
-    "연합뉴스"
+    "매일경제"
    ],
    "latest": "2026-12-14 18:16",
    "items": [
@@ -101,167 +145,9 @@
      "title": "재산 관련 세금 비중, 한국 3년째 OECD 1위···세금·사회보험료 부담은 하위권",
      "link": "https://www.khan.co.kr/article/202612131609001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
      "time": "2026-12-13 17:56"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "한국 재산 관련 세수 비중 OECD 1위…부동산 보유세는 12위",
-     "link": "https://www.yna.co.kr/view/AKR20261212030900002",
-     "time": "2026-12-13 05:53"
     }
    ],
-   "id": "20261215-02"
-  },
-  {
-   "title": "'부익부' 심화…상위 20%가 전체 순자산 65.5% 차지",
-   "media_count": 4,
-   "media": [
-    "SBS",
-    "동아일보",
-    "매일경제",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-13 17:45",
-   "items": [
-    {
-     "source": "매일경제",
-     "title": "“역시 돈이 돈을 버네”…상위 20%가 순자산 65.5% 차지",
-     "link": "https://www.mk.co.kr/news/economy/12232756",
-     "time": "2026-12-13 17:45"
-    },
-    {
-     "source": "동아일보",
-     "title": "상위 20% 순자산 16억 돌파…전체 순자산의 65.5% 보유",
-     "link": "https://www.donga.com/news/Economy/article/all/20261213/135189663/1",
-     "time": "2026-12-13 14:01"
-    },
-    {
-     "source": "SBS",
-     "title": "'부익부' 심화…상위 20%가 전체 순자산 65.5% 차지",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890343&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-13 09:21"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "'부익부' 심화…상위 20%가 전체 순자산 65.5% 차지",
-     "link": "https://www.yna.co.kr/view/AKR20261211179500002",
-     "time": "2026-12-13 05:53"
-    }
-   ],
-   "id": "20261215-03"
-  },
-  {
-   "title": "공동현관 비밀번호까지 털렸다···풀무원도 고객 개인정보 유출",
-   "media_count": 4,
-   "media": [
-    "SBS",
-    "경향신문",
-    "한겨레",
-    "한국경제"
-   ],
-   "latest": "2026-12-13 17:56",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "공동현관 비번도 털려…풀무원, 57만명 개인정보 유출",
-     "link": "https://www.hani.co.kr/arti/economy/it/1291715.html",
-     "time": "2026-12-13 17:56"
-    },
-    {
-     "source": "경향신문",
-     "title": "공동현관 비밀번호까지 털렸다···풀무원도 고객 개인정보 유출",
-     "link": "https://www.khan.co.kr/article/202612121458001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-13 17:56"
-    },
-    {
-     "source": "SBS",
-     "title": "풀무원 고객 57만 명 개인정보 유출…공동현관 비밀번호까지 털려",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889926&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-12 18:18"
-    },
-    {
-     "source": "한국경제",
-     "title": "\"집 현관 비번까지 털렸다\"…풀무원 고객 57만명 정보 유출",
-     "link": "https://www.hankyung.com/article/2026121258247",
-     "time": "2026-12-12 15:15"
-    }
-   ],
-   "id": "20261215-04"
-  },
-  {
-   "title": "12월 초 수출 83% 급증 ‘역대 최대’…반도체 비중 절반 육박",
-   "media_count": 4,
-   "media": [
-    "경향신문",
-    "동아일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "latest": "2026-12-14 16:00",
-   "items": [
-    {
-     "source": "연합뉴스",
-     "title": "인천 올해 수출 650억달러 전망…역대 최대",
-     "link": "https://www.yna.co.kr/view/AKR20261214115200065",
-     "time": "2026-12-14 16:00"
-    },
-    {
-     "source": "동아일보",
-     "title": "반도체, 사상 처음 韓 전체 수출의 절반 넘어…11월 ICT 수출 역대 최대",
-     "link": "https://www.donga.com/news/Economy/article/all/20261214/135194718/1",
-     "time": "2026-12-14 14:48"
-    },
-    {
-     "source": "경향신문",
-     "title": "12월 초 수출 83% 급증 ‘역대 최대’…반도체 비중 절반 육박",
-     "link": "https://www.khan.co.kr/article/202612111022001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-13 17:56"
-    },
-    {
-     "source": "한겨레",
-     "title": "12월 1~10일 수출 377억달러 ‘역대 최대’…반도체 243% 급증",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1291553.html",
-     "time": "2026-12-12 19:51"
-    }
-   ],
-   "id": "20261215-05"
-  },
-  {
-   "title": "LH 사장 \"더 빚내서 집 살 상황 아냐…대출규제 유지 필요\"",
-   "media_count": 4,
-   "media": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "latest": "2026-12-14 18:16",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "LH 사장 “집값 안정 위해 대출규제 유지돼야…빚내서 집 살 상황 아냐”",
-     "link": "https://www.hani.co.kr/arti/economy/property/1291931.html",
-     "time": "2026-12-14 18:16"
-    },
-    {
-     "source": "동아일보",
-     "title": "LH 사장 “더 빚내서 집 살 상황 아니다”…대출·거래규제 유지 입장",
-     "link": "https://www.donga.com/news/Economy/article/all/20261214/135196616/1",
-     "time": "2026-12-14 16:48"
-    },
-    {
-     "source": "SBS",
-     "title": "LH 사장 \"더 빚내서 집 살 상황 아냐…대출규제 유지 필요\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892296&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-14 16:13"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "LH 사장 \"더 빚내서 집살 상황 아냐…대출규제 유지 필요\"",
-     "link": "https://www.yna.co.kr/view/AKR20261214128600003",
-     "time": "2026-12-14 16:00"
-    }
-   ],
-   "id": "20261215-06"
+   "id": "20261216-03"
   },
   {
    "title": "산업차관 \"전기차, 향후 2~3년이 골든타임\"…현대차에 생태계 강화 주문",
@@ -299,7 +185,89 @@
      "time": "2026-12-13 17:56"
     }
    ],
-   "id": "20261215-07"
+   "id": "20261216-04"
+  },
+  {
+   "title": "서울 20억 집, 10년 살고 팔면 세금 2억1000만원···해외 주요 도시 평균의 45%",
+   "media_count": 4,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-16 18:23",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "“서울 20억 집 10년 살다 팔 때까지 낸 세금, 해외 도시 절반도 안 돼”",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292288.html",
+     "time": "2026-12-16 18:23"
+    },
+    {
+     "source": "경향신문",
+     "title": "서울 20억 집, 10년 살고 팔면 세금 2억1000만원···해외 주요 도시 평균의 45%",
+     "link": "https://www.khan.co.kr/article/202612161731001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-16 18:23"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "서울 20억 집 10년 살고 팔면 세금 2.1억원…해외 평균의 45%",
+     "link": "https://www.yna.co.kr/view/AKR20261216098100003",
+     "time": "2026-12-16 12:04"
+    },
+    {
+     "source": "뉴시스",
+     "title": "20억 서울 아파트 10년치 세금…해외 9개 도시 평균의 45%",
+     "link": "https://www.newsis.com/view/NISX20261214_0003908397",
+     "time": "2026-12-16 05:00"
+    }
+   ],
+   "id": "20261216-05"
+  },
+  {
+   "title": "11월 취업자 증가폭 10만명 하회…청년·내수 고용한파 심화(종합2보)",
+   "media_count": 4,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "매일경제",
+    "한겨레"
+   ],
+   "latest": "2026-12-17 01:08",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "11월 취업자 증가폭 10만명 밑돌아…청년고용률 31개월째 하락",
+     "link": "https://www.mk.co.kr/news/economy/12235677",
+     "time": "2026-12-17 01:08"
+    },
+    {
+     "source": "한겨레",
+     "title": "11월 취업자 9만4천명 증가…5개월 만에 10만명 밑돌아",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292207.html",
+     "time": "2026-12-16 18:23"
+    },
+    {
+     "source": "경향신문",
+     "title": "11월 취업자 증감 5개월 만에 10만명 밑돌아···고용 발목 잡는 날씨",
+     "link": "https://www.khan.co.kr/article/202612160800001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-16 18:23"
+    },
+    {
+     "source": "뉴시스",
+     "title": "11월 취업자 증가폭 10만명 하회…청년·내수 고용한파 심화(종합2보)",
+     "link": "https://www.newsis.com/view/NISX20261216_0003911057",
+     "time": "2026-12-16 10:38"
+    },
+    {
+     "source": "뉴시스",
+     "title": "11월 취업자 증가폭 10만명 하회…청년·내수 고용한파 심화(종합)",
+     "link": "https://www.newsis.com/view/NISX20261216_0003910922",
+     "time": "2026-12-16 09:51"
+    }
+   ],
+   "id": "20261216-06"
   },
   {
    "title": "현대건설, 불가리아에 신규 원전 2기 추가 설계 계약 체결",
@@ -330,38 +298,69 @@
      "time": "2026-12-13 09:31"
     }
    ],
-   "id": "20261215-08"
+   "id": "20261216-07"
   },
   {
-   "title": "\"농축산 가격 안정이 물가 잡았다\"…물가상승률 3개월 연속 둔화",
+   "title": "반도체, 사상 처음 韓 전체 수출의 절반 넘어…11월 ICT 수출 역대 최대",
    "media_count": 3,
    "media": [
-    "SBS",
-    "매일경제",
+    "경향신문",
+    "동아일보",
     "연합뉴스"
    ],
-   "latest": "2026-12-13 23:41",
+   "latest": "2026-12-14 16:00",
    "items": [
     {
-     "source": "매일경제",
-     "title": "“장보기 겁났는데, 좀 나아지는 건가요?”…물가상승률 3개월 연속 둔화",
-     "link": "https://www.mk.co.kr/news/economy/12232858",
-     "time": "2026-12-13 23:41"
-    },
-    {
-     "source": "SBS",
-     "title": "\"농축산 가격 안정이 물가 잡았다\"…물가상승률 3개월 연속 둔화",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890334&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-13 09:18"
-    },
-    {
      "source": "연합뉴스",
-     "title": "\"농축산 가격 안정이 물가 잡았다\"…물가상승률 3개월 연속 둔화",
-     "link": "https://www.yna.co.kr/view/AKR20261212046700030",
-     "time": "2026-12-13 05:31"
+     "title": "인천 올해 수출 650억달러 전망…역대 최대",
+     "link": "https://www.yna.co.kr/view/AKR20261214115200065",
+     "time": "2026-12-14 16:00"
+    },
+    {
+     "source": "동아일보",
+     "title": "반도체, 사상 처음 韓 전체 수출의 절반 넘어…11월 ICT 수출 역대 최대",
+     "link": "https://www.donga.com/news/Economy/article/all/20261214/135194718/1",
+     "time": "2026-12-14 14:48"
+    },
+    {
+     "source": "경향신문",
+     "title": "12월 초 수출 83% 급증 ‘역대 최대’…반도체 비중 절반 육박",
+     "link": "https://www.khan.co.kr/article/202612111022001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-13 17:56"
     }
    ],
-   "id": "20261215-09"
+   "id": "20261216-08"
+  },
+  {
+   "title": "공정위, 현대건설 등 대형 건설사 9곳 현장조사…재건축 입찰 담합 혐의",
+   "media_count": 3,
+   "media": [
+    "뉴시스",
+    "동아일보",
+    "한국경제"
+   ],
+   "latest": "2026-12-14 16:00",
+   "items": [
+    {
+     "source": "동아일보",
+     "title": "공정위, DL이앤씨 등 건설사 9곳 입찰 담합 현장조사 착수",
+     "link": "https://www.donga.com/news/Economy/article/all/20261214/135196121/1",
+     "time": "2026-12-14 16:00"
+    },
+    {
+     "source": "한국경제",
+     "title": "공정위, 현대건설 등 대형 건설사 9곳 현장조사…재건축 입찰 담합 혐의",
+     "link": "https://www.hankyung.com/article/202612148401i",
+     "time": "2026-12-14 14:15"
+    },
+    {
+     "source": "뉴시스",
+     "title": "공정위, 건설사 9곳 현장조사…재건축·재개발 담합·리베이트 혐의",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907679",
+     "time": "2026-12-14 11:39"
+    }
+   ],
+   "id": "20261216-09"
   },
   {
    "title": "삼성전자 내년 사업전략 짠다… ‘에이전틱 AI·냉각’으로 DX 반등 모색",
@@ -392,38 +391,7 @@
      "time": "2026-12-13 17:25"
     }
    ],
-   "id": "20261215-10"
-  },
-  {
-   "title": "가계부채 비율 80% 목표 조기 달성…반도체 특수 빼면 88%",
-   "media_count": 3,
-   "media": [
-    "SBS",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "latest": "2026-12-14 18:16",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "[단독] 80% 이하 떨어진 가계부채 비율 ‘반도체 착시’ 지적…정부, ‘빚 갚을 능력’ 본다",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1291934.html",
-     "time": "2026-12-14 18:16"
-    },
-    {
-     "source": "SBS",
-     "title": "가계부채 비율 80% 목표 조기 달성…반도체 특수 빼면 88%",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890345&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-13 09:23"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "가계부채 비율 80% 목표 조기 달성…반도체 특수 빼면 88%",
-     "link": "https://www.yna.co.kr/view/AKR20261212042200002",
-     "time": "2026-12-13 05:50"
-    }
-   ],
-   "id": "20261215-11"
+   "id": "20261216-10"
   },
   {
    "title": "신혼부부 수 10년 만에 첫 반등…‘고소득·유주택’ 뚜렷",
@@ -454,7 +422,7 @@
      "time": "2026-12-14 12:00"
     }
    ],
-   "id": "20261215-12"
+   "id": "20261216-11"
   },
   {
    "title": "LG전자, ‘로봇용’ 피지컬 AI 안전 글로벌 인증 획득",
@@ -485,7 +453,7 @@
      "time": "2026-12-14 16:00"
     }
    ],
-   "id": "20261215-13"
+   "id": "20261216-12"
   },
   {
    "title": "GS건설·한진, 아파트 로봇 택배 배송 실증",
@@ -516,7 +484,7 @@
      "time": "2026-12-14 09:29"
     }
    ],
-   "id": "20261215-14"
+   "id": "20261216-13"
   },
   {
    "title": "한은, 국내 생산 금 350㎏ 첫 매입…13년 만에 실물 금 매입",
@@ -547,7 +515,7 @@
      "time": "2026-12-14 18:10"
     }
    ],
-   "id": "20261215-15"
+   "id": "20261216-14"
   },
   {
    "title": "전화부터 예매까지…'모두의 AI' 오늘 정식 출시",
@@ -578,7 +546,7 @@
      "time": "2026-12-14 14:56"
     }
    ],
-   "id": "20261215-16"
+   "id": "20261216-15"
   },
   {
    "title": "환율, 미국 기술주 반등·연말 달러 매도에 하락…1,322.3원",
@@ -615,44 +583,7 @@
      "time": "2026-12-14 15:57"
     }
    ],
-   "id": "20261215-17"
-  },
-  {
-   "title": "고려아연, ISS ESG 평가 15개월 연속 전 부문 최고 등급 획득",
-   "media_count": 3,
-   "media": [
-    "동아일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "latest": "2026-12-15 17:23",
-   "items": [
-    {
-     "source": "동아일보",
-     "title": "고려아연, ISS ESG 평가 15개월 연속 전 부문 최고 등급 획득",
-     "link": "https://www.donga.com/news/Economy/article/all/20261215/135205869/1",
-     "time": "2026-12-15 17:23"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "울산대병원, 복지부 응급의료기관 평가 3년 연속 최고 등급",
-     "link": "https://www.yna.co.kr/view/AKR20261214135400057",
-     "time": "2026-12-14 16:15"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "GS리테일, CDP 기후변화 평가 2년 연속 'A-' 등급",
-     "link": "https://www.yna.co.kr/view/AKR20261213010400030",
-     "time": "2026-12-13 08:52"
-    },
-    {
-     "source": "한겨레",
-     "title": "DL이앤씨, 기후변화 대응 평가 최고 A등급 획득",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1291508.html",
-     "time": "2026-12-12 19:51"
-    }
-   ],
-   "id": "20261215-18"
+   "id": "20261216-16"
   },
   {
    "title": "[속보] 한은 총재 “소비자물가 상승률 2% 목표제 유지하기로”",
@@ -689,106 +620,7 @@
      "time": "2026-12-15 14:07"
     }
    ],
-   "id": "20261215-19"
-  },
-  {
-   "title": "LG이노텍, 반도체 기판 3조 투자…“글로벌 고객에 중장기 물량 공급”",
-   "media_count": 3,
-   "media": [
-    "동아일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "latest": "2026-12-16 00:10",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "LG이노텍, 반도체 기판 3조 투자…“글로벌 고객에 중장기 물량 공급”",
-     "link": "https://www.hani.co.kr/arti/economy/marketing/1292162.html",
-     "time": "2026-12-16 00:10"
-    },
-    {
-     "source": "동아일보",
-     "title": "AI 반도체 기판 시장 정조준…LG이노텍, 국내·베트남에 3조원 투자",
-     "link": "https://www.donga.com/news/Economy/article/all/20261215/135206609/1",
-     "time": "2026-12-15 18:21"
-    },
-    {
-     "source": "한국경제",
-     "title": "LG이노텍, 반도체기판에 역대 최대 3조 투자",
-     "link": "https://www.hankyung.com/article/2026121519811",
-     "time": "2026-12-15 18:06"
-    }
-   ],
-   "id": "20261215-20"
-  },
-  {
-   "title": "주담대 금리 또 오른다…11월 코픽스 2년 11개월 만에 최고",
-   "media_count": 3,
-   "media": [
-    "동아일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "latest": "2026-12-16 00:10",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "주담대 금리 최고 6% 중반까지 또 오른다",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1292106.html",
-     "time": "2026-12-16 00:10"
-    },
-    {
-     "source": "동아일보",
-     "title": "주담대 금리 또 오른다…코픽스 2년 11개월만에 최고치",
-     "link": "https://www.donga.com/news/Economy/article/all/20261215/135204675/1",
-     "time": "2026-12-15 16:41"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "주담대 금리 또 오른다…11월 코픽스 2년 11개월 만에 최고",
-     "link": "https://www.yna.co.kr/view/AKR20261215144300002",
-     "time": "2026-12-15 16:02"
-    }
-   ],
-   "id": "20261215-21"
-  },
-  {
-   "title": "‘체납 유튜버’ 집에서 10억 명품 압류…국세청, 고액체납자 914명 추적",
-   "media_count": 3,
-   "media": [
-    "SBS",
-    "경향신문",
-    "한겨레"
-   ],
-   "latest": "2026-12-16 00:10",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "‘체납 유튜버’ 집에서 10억 명품 압류…국세청, 고액체납자 914명 추적",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292048.html",
-     "time": "2026-12-16 00:10"
-    },
-    {
-     "source": "경향신문",
-     "title": "‘남의 집’ 사는 체납자 찾아 명품 10억 압류",
-     "link": "https://www.khan.co.kr/article/202612152027015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-16 00:10"
-    },
-    {
-     "source": "경향신문",
-     "title": "남의 아파트 드레스룸에 명품 10억원 어치 숨긴 체납자…국세청, 고액체납자 914명 추적",
-     "link": "https://www.khan.co.kr/article/202612151430001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-16 00:10"
-    },
-    {
-     "source": "SBS",
-     "title": "'10억 체납' 유튜버도 걸렸다…숨긴 사치품 10억 상당",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894492&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-15 23:56"
-    }
-   ],
-   "id": "20261215-22"
+   "id": "20261216-17"
   },
   {
    "title": "내년 단독주택 공시가격 2.83% 올라 5년 만에 최대…이명희 한남동 자택 327억원 1위",
@@ -831,7 +663,279 @@
      "time": "2026-12-15 11:00"
     }
    ],
-   "id": "20261215-23"
+   "id": "20261216-18"
+  },
+  {
+   "title": "강호동 농협중앙회장, 한국협동조합협의회장 취임",
+   "media_count": 3,
+   "media": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-16 08:58",
+   "items": [
+    {
+     "source": "뉴시스",
+     "title": "강호동 농협중앙회장, 한국협동조합협의회장 취임",
+     "link": "https://www.newsis.com/view/NISX20261216_0003910750",
+     "time": "2026-12-16 08:58"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "강호동 농협중앙회장, 한국협동조합협의회장 취임",
+     "link": "https://www.yna.co.kr/view/AKR20261215181400030",
+     "time": "2026-12-15 20:48"
+    },
+    {
+     "source": "동아일보",
+     "title": "강호동 농협중앙회장, 한국협동조합협의회 신임 회장 취임",
+     "link": "https://www.donga.com/news/Economy/article/all/20261215/135206912/2",
+     "time": "2026-12-15 18:51"
+    }
+   ],
+   "id": "20261216-19"
+  },
+  {
+   "title": "서울 아파트 월세 170만원 돌파…1년 새 13% 뛰었다",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "뉴시스",
+    "동아일보"
+   ],
+   "latest": "2026-12-16 11:31",
+   "items": [
+    {
+     "source": "뉴시스",
+     "title": "서울 아파트 월세 170만원 돌파…1년 새 13% 뛰었다",
+     "link": "https://www.newsis.com/view/NISX20261216_0003911147",
+     "time": "2026-12-16 11:31"
+    },
+    {
+     "source": "SBS",
+     "title": "서울 월세 170만 원 돌파…세입자들 커지는 한숨",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894706&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-16 07:38"
+    },
+    {
+     "source": "동아일보",
+     "title": "서울 아파트 평균 월세 170만원 넘었다…대단지 위주로 상승",
+     "link": "https://www.donga.com/news/Economy/article/all/20261215/135204990/1",
+     "time": "2026-12-15 16:52"
+    }
+   ],
+   "id": "20261216-20"
+  },
+  {
+   "title": "인천공항 보안 자회사 랜섬웨어 감염…임직원 개인정보 유출 가능성",
+   "media_count": 3,
+   "media": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-16 12:14",
+   "items": [
+    {
+     "source": "뉴시스",
+     "title": "'랜섬웨어 감염' 인천국제공항보안 \"유출 정황 없고, 여객 개인정보와 무관\"",
+     "link": "https://www.newsis.com/view/NISX20261216_0003911324",
+     "time": "2026-12-16 12:14"
+    },
+    {
+     "source": "뉴시스",
+     "title": "인천공항 보안 자회사 랜섬웨어 감염…임직원 개인정보 유출 가능성",
+     "link": "https://www.newsis.com/view/NISX20261216_0003911071",
+     "time": "2026-12-16 10:35"
+    },
+    {
+     "source": "동아일보",
+     "title": "인천공항 보안 자회사 랜섬웨어 감염…임직원 개인정보 유출 가능성",
+     "link": "https://www.donga.com/news/Economy/article/all/20261215/135207627/1",
+     "time": "2026-12-15 22:04"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "인천공항 보안 자회사 랜섬웨어 감염…\"개인정보 유출 가능성\"",
+     "link": "https://www.yna.co.kr/view/AKR20261215184200065",
+     "time": "2026-12-15 20:44"
+    }
+   ],
+   "id": "20261216-21"
+  },
+  {
+   "title": "공정위, 대형 건설사 9곳 동시 조사…담합·리베이트 의혹",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "경향신문",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-16 15:53",
+   "items": [
+    {
+     "source": "연합뉴스",
+     "title": "[특징주] 공정위 담합·리베이트 의혹 조사 탓?…건설주 이틀째 약세(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261216057151008",
+     "time": "2026-12-16 15:53"
+    },
+    {
+     "source": "경향신문",
+     "title": "공정위, ‘갑질 논란’ DL이앤씨 등 건설사 9곳 현장조사···담합·리베이트 의혹",
+     "link": "https://www.khan.co.kr/article/202612141437001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-14 18:16"
+    },
+    {
+     "source": "SBS",
+     "title": "공정위, 대형 건설사 9곳 동시 조사…담합·리베이트 의혹",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892116&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-14 15:09"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "공정위, 대형 건설사 9곳 동시 조사…담합·리베이트 의혹",
+     "link": "https://www.yna.co.kr/view/AKR20261214117600002",
+     "time": "2026-12-14 15:03"
+    }
+   ],
+   "id": "20261216-22"
+  },
+  {
+   "title": "LG이노텍, 반도체 기판 3조 투자…“글로벌 고객에 중장기 물량 공급”",
+   "media_count": 3,
+   "media": [
+    "동아일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2026-12-16 18:23",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "LG이노텍, 반도체 기판 3조 투자…“글로벌 고객에 중장기 물량 공급”",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1292162.html",
+     "time": "2026-12-16 18:23"
+    },
+    {
+     "source": "동아일보",
+     "title": "AI 반도체 기판 시장 정조준…LG이노텍, 국내·베트남에 3조원 투자",
+     "link": "https://www.donga.com/news/Economy/article/all/20261215/135206609/1",
+     "time": "2026-12-15 18:21"
+    },
+    {
+     "source": "한국경제",
+     "title": "LG이노텍, 반도체기판에 역대 최대 3조 투자",
+     "link": "https://www.hankyung.com/article/2026121519811",
+     "time": "2026-12-15 18:06"
+    }
+   ],
+   "id": "20261216-23"
+  },
+  {
+   "title": "LH·서울시, 공공 건설현장 안전관리 ‘매우 미흡’ 낙제점",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-16 18:23",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "LH·서울시, 공공 건설현장 안전관리 ‘매우 미흡’ 낙제점",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292234.html",
+     "time": "2026-12-16 18:23"
+    },
+    {
+     "source": "경향신문",
+     "title": "공공 건설현장 안전관리 평가해보니···LH·서울시 등 ‘매우 미흡’",
+     "link": "https://www.khan.co.kr/article/202612161741001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-16 18:23"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "공공 건설현장 안전관리 수준 개선…LH·서울시는 '매우 미흡'",
+     "link": "https://www.yna.co.kr/view/AKR20261216039500003",
+     "time": "2026-12-16 11:00"
+    }
+   ],
+   "id": "20261216-24"
+  },
+  {
+   "title": "[속보] 한은 총재 “한은 지방 이전 시 대외신인도에 부정적” 공개 우려 표명",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "매일경제",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-17 00:31",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "[속보] 한은 총재 “한은 지방 이전 시 대외신인도에 부정적” 공개 우려 표명",
+     "link": "https://www.mk.co.kr/news/economy/12235626",
+     "time": "2026-12-17 00:31"
+    },
+    {
+     "source": "SBS",
+     "title": "한은 총재 \"한은 지방 이전 시 대외신인도에 부정적\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896010&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-16 16:30"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "한은 총재, 지방 이전 움직임에 반발…\"대외신인도에 부정적\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261216138451002",
+     "time": "2026-12-16 15:48"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "한은 총재 \"한은 지방 이전 시 대외신인도에 부정적\"",
+     "link": "https://www.yna.co.kr/view/AKR20261216138400002",
+     "time": "2026-12-16 15:33"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "[속보] 한은 총재 \"한은 지방 이전 시 대외신인도에 부정적\"",
+     "link": "https://www.yna.co.kr/view/AKR20261216136400002",
+     "time": "2026-12-16 15:27"
+    }
+   ],
+   "id": "20261216-25"
+  },
+  {
+   "title": "한은 노조 \"정부가 강제 지방 이전 시도…졸속 불법 행정\"",
+   "media_count": 3,
+   "media": [
+    "매일경제",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-17 01:16",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "신현송 “한은 지방 이전, 대내외 신뢰 훼손”…노조도 “졸속 행정” 반발",
+     "link": "https://www.mk.co.kr/news/economy/12235693",
+     "time": "2026-12-17 01:16"
+    },
+    {
+     "source": "한겨레",
+     "title": "한은 2029년 ‘세종 이전설’에…노조 “경제불안 초래할 졸속 불법 행정”",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292266.html",
+     "time": "2026-12-16 18:23"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "한은 노조 \"정부가 강제 지방 이전 시도…졸속 불법 행정\"",
+     "link": "https://www.yna.co.kr/view/AKR20261216117900002",
+     "time": "2026-12-16 14:17"
+    }
+   ],
+   "id": "20261216-26"
   }
  ]
 }
