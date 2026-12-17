@@ -1,6 +1,6 @@
 {
- "made_at": "2026-12-16 09:23",
- "article_count": 1854,
+ "made_at": "2026-12-17 01:39",
+ "article_count": 2007,
  "topics": [
   {
    "title": "주담대 금리 또 오른다…11월 코픽스 2년 11개월 만에 최고",
@@ -59,7 +59,64 @@
      "time": "2026-12-15 16:02"
     }
    ],
-   "id": "20261216-01"
+   "id": "20261217-01"
+  },
+  {
+   "title": "11월 취업자 9만4천명 증가…5개월 만에 10만명 밑돌아",
+   "media_count": 5,
+   "media": [
+    "SBS",
+    "경향신문",
+    "뉴시스",
+    "매일경제",
+    "한겨레"
+   ],
+   "latest": "2026-12-17 10:39",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "11월 취업자 9만4천명 증가…5개월 만에 10만명 밑돌아",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292207.html",
+     "time": "2026-12-17 10:39"
+    },
+    {
+     "source": "매일경제",
+     "title": "11월 취업자 증가폭 10만명 밑돌아…청년고용률 31개월째 하락",
+     "link": "https://www.mk.co.kr/news/economy/12235677",
+     "time": "2026-12-17 01:08"
+    },
+    {
+     "source": "경향신문",
+     "title": "11월 취업자 증감 5개월 만에 10만명 밑돌아···고용 발목 잡는 날씨",
+     "link": "https://www.khan.co.kr/article/202612160800001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-16 18:23"
+    },
+    {
+     "source": "매일경제",
+     "title": "[속보] 11월 취업자 9만4000명 늘어…5개월만 최소폭 증가",
+     "link": "https://www.mk.co.kr/news/economy/12235248",
+     "time": "2026-12-16 17:03"
+    },
+    {
+     "source": "SBS",
+     "title": "취업자 증가 폭 5개월 만에 최소…청년 고용률 2020년 이후 최저",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895412&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-16 10:42"
+    },
+    {
+     "source": "뉴시스",
+     "title": "11월 취업자 9만4000명↑…5개월 만에 10만명 아래로(2보)",
+     "link": "https://www.newsis.com/view/NISX20261216_0003910700",
+     "time": "2026-12-16 08:46"
+    },
+    {
+     "source": "뉴시스",
+     "title": "11월 취업자 9만4000명↑…5개월 만에 10만명 아래로(1보)",
+     "link": "https://www.newsis.com/view/NISX20261216_0003910593",
+     "time": "2026-12-16 08:00"
+    }
+   ],
+   "id": "20261217-02"
   },
   {
    "title": "LH 사장 \"더 빚내서 집 살 상황 아냐…대출규제 유지 필요\"",
@@ -97,7 +154,7 @@
      "time": "2026-12-14 16:00"
     }
    ],
-   "id": "20261216-02"
+   "id": "20261217-03"
   },
   {
    "title": "한국, 재산 세수 비중 3년 연속 OECD 1위…‘세금 편식’ 여전",
@@ -139,53 +196,9 @@
      "title": "한국, 높은 취득·상속세에 재산 세수 비중 OECD 1위",
      "link": "https://www.mk.co.kr/news/economy/12233054",
      "time": "2026-12-14 02:33"
-    },
-    {
-     "source": "경향신문",
-     "title": "재산 관련 세금 비중, 한국 3년째 OECD 1위···세금·사회보험료 부담은 하위권",
-     "link": "https://www.khan.co.kr/article/202612131609001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-13 17:56"
     }
    ],
-   "id": "20261216-03"
-  },
-  {
-   "title": "산업차관 \"전기차, 향후 2~3년이 골든타임\"…현대차에 생태계 강화 주문",
-   "media_count": 4,
-   "media": [
-    "SBS",
-    "경향신문",
-    "뉴시스",
-    "매일경제"
-   ],
-   "latest": "2026-12-15 10:26",
-   "items": [
-    {
-     "source": "SBS",
-     "title": "'업무협약 체결' 정부·현대차, 전기차 생태계 경쟁력 강화",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893236&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-15 10:26"
-    },
-    {
-     "source": "매일경제",
-     "title": "현대차그룹·산업부 “향후 2~3년이 골든타임”…전기차 경쟁력 강화에 총력",
-     "link": "https://www.mk.co.kr/news/business/12233428",
-     "time": "2026-12-14 20:00"
-    },
-    {
-     "source": "뉴시스",
-     "title": "산업차관 \"전기차, 향후 2~3년이 골든타임\"…현대차에 생태계 강화 주문",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907265",
-     "time": "2026-12-14 11:00"
-    },
-    {
-     "source": "경향신문",
-     "title": "현대차, 국내 자동차 생태계 지원 프로그램 가동…“협력사 미래차 경쟁력 높인다”",
-     "link": "https://www.khan.co.kr/article/202612111222011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-13 17:56"
-    }
-   ],
-   "id": "20261216-04"
+   "id": "20261217-04"
   },
   {
    "title": "서울 20억 집, 10년 살고 팔면 세금 2억1000만원···해외 주요 도시 평균의 45%",
@@ -196,19 +209,25 @@
     "연합뉴스",
     "한겨레"
    ],
-   "latest": "2026-12-16 18:23",
+   "latest": "2026-12-17 10:39",
    "items": [
     {
      "source": "한겨레",
      "title": "“서울 20억 집 10년 살다 팔 때까지 낸 세금, 해외 도시 절반도 안 돼”",
      "link": "https://www.hani.co.kr/arti/economy/economy_general/1292288.html",
-     "time": "2026-12-16 18:23"
+     "time": "2026-12-17 10:39"
     },
     {
      "source": "경향신문",
      "title": "서울 20억 집, 10년 살고 팔면 세금 2억1000만원···해외 주요 도시 평균의 45%",
      "link": "https://www.khan.co.kr/article/202612161731001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-16 18:23"
+     "time": "2026-12-17 10:39"
+    },
+    {
+     "source": "경향신문",
+     "title": "서울 20억 집에 10년 살고 37억에 팔면…세금, 세계 주요 도시 ‘절반 이하’",
+     "link": "https://www.khan.co.kr/article/202612162039035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-17 10:39"
     },
     {
      "source": "연합뉴스",
@@ -223,113 +242,7 @@
      "time": "2026-12-16 05:00"
     }
    ],
-   "id": "20261216-05"
-  },
-  {
-   "title": "11월 취업자 증가폭 10만명 하회…청년·내수 고용한파 심화(종합2보)",
-   "media_count": 4,
-   "media": [
-    "경향신문",
-    "뉴시스",
-    "매일경제",
-    "한겨레"
-   ],
-   "latest": "2026-12-17 01:08",
-   "items": [
-    {
-     "source": "매일경제",
-     "title": "11월 취업자 증가폭 10만명 밑돌아…청년고용률 31개월째 하락",
-     "link": "https://www.mk.co.kr/news/economy/12235677",
-     "time": "2026-12-17 01:08"
-    },
-    {
-     "source": "한겨레",
-     "title": "11월 취업자 9만4천명 증가…5개월 만에 10만명 밑돌아",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292207.html",
-     "time": "2026-12-16 18:23"
-    },
-    {
-     "source": "경향신문",
-     "title": "11월 취업자 증감 5개월 만에 10만명 밑돌아···고용 발목 잡는 날씨",
-     "link": "https://www.khan.co.kr/article/202612160800001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-16 18:23"
-    },
-    {
-     "source": "뉴시스",
-     "title": "11월 취업자 증가폭 10만명 하회…청년·내수 고용한파 심화(종합2보)",
-     "link": "https://www.newsis.com/view/NISX20261216_0003911057",
-     "time": "2026-12-16 10:38"
-    },
-    {
-     "source": "뉴시스",
-     "title": "11월 취업자 증가폭 10만명 하회…청년·내수 고용한파 심화(종합)",
-     "link": "https://www.newsis.com/view/NISX20261216_0003910922",
-     "time": "2026-12-16 09:51"
-    }
-   ],
-   "id": "20261216-06"
-  },
-  {
-   "title": "현대건설, 불가리아에 신규 원전 2기 추가 설계 계약 체결",
-   "media_count": 3,
-   "media": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-13 15:44",
-   "items": [
-    {
-     "source": "동아일보",
-     "title": "현대건설, 불가리아에 신규 원전 2기 추가 설계 계약 체결",
-     "link": "https://www.donga.com/news/Economy/article/all/20261213/135190445/1",
-     "time": "2026-12-13 15:44"
-    },
-    {
-     "source": "뉴시스",
-     "title": "현대건설, 불가리아 코즐로두이 대형원전 추가설계 계약 체결",
-     "link": "https://www.newsis.com/view/NISX20261213_0003906602",
-     "time": "2026-12-13 09:34"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "현대건설, 불가리아 코즐로두이 신규원전 추가 설계계약",
-     "link": "https://www.yna.co.kr/view/AKR20261213014300003",
-     "time": "2026-12-13 09:31"
-    }
-   ],
-   "id": "20261216-07"
-  },
-  {
-   "title": "반도체, 사상 처음 韓 전체 수출의 절반 넘어…11월 ICT 수출 역대 최대",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-14 16:00",
-   "items": [
-    {
-     "source": "연합뉴스",
-     "title": "인천 올해 수출 650억달러 전망…역대 최대",
-     "link": "https://www.yna.co.kr/view/AKR20261214115200065",
-     "time": "2026-12-14 16:00"
-    },
-    {
-     "source": "동아일보",
-     "title": "반도체, 사상 처음 韓 전체 수출의 절반 넘어…11월 ICT 수출 역대 최대",
-     "link": "https://www.donga.com/news/Economy/article/all/20261214/135194718/1",
-     "time": "2026-12-14 14:48"
-    },
-    {
-     "source": "경향신문",
-     "title": "12월 초 수출 83% 급증 ‘역대 최대’…반도체 비중 절반 육박",
-     "link": "https://www.khan.co.kr/article/202612111022001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-13 17:56"
-    }
-   ],
-   "id": "20261216-08"
+   "id": "20261217-05"
   },
   {
    "title": "공정위, 현대건설 등 대형 건설사 9곳 현장조사…재건축 입찰 담합 혐의",
@@ -360,38 +273,7 @@
      "time": "2026-12-14 11:39"
     }
    ],
-   "id": "20261216-09"
-  },
-  {
-   "title": "삼성전자 내년 사업전략 짠다… ‘에이전틱 AI·냉각’으로 DX 반등 모색",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "동아일보",
-    "한겨레"
-   ],
-   "latest": "2026-12-14 18:16",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "삼성전자 내년 사업전략 짠다… ‘에이전틱 AI·냉각’으로 DX 반등 모색",
-     "link": "https://www.hani.co.kr/arti/economy/marketing/1291746.html",
-     "time": "2026-12-14 18:16"
-    },
-    {
-     "source": "경향신문",
-     "title": "삼성전자, 16일부터 글로벌 전략회의…로봇·AI로 DX 적자 돌파구 모색",
-     "link": "https://www.khan.co.kr/article/202612131638001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-14 18:16"
-    },
-    {
-     "source": "동아일보",
-     "title": "삼성전자, 에이전틱 AI 내세운 프리미엄 가전으로 DX 회복 나선다",
-     "link": "https://www.donga.com/news/Economy/article/all/20261213/135190519/1",
-     "time": "2026-12-13 17:25"
-    }
-   ],
-   "id": "20261216-10"
+   "id": "20261217-06"
   },
   {
    "title": "신혼부부 수 10년 만에 첫 반등…‘고소득·유주택’ 뚜렷",
@@ -422,7 +304,7 @@
      "time": "2026-12-14 12:00"
     }
    ],
-   "id": "20261216-11"
+   "id": "20261217-07"
   },
   {
    "title": "LG전자, ‘로봇용’ 피지컬 AI 안전 글로벌 인증 획득",
@@ -453,7 +335,7 @@
      "time": "2026-12-14 16:00"
     }
    ],
-   "id": "20261216-12"
+   "id": "20261217-08"
   },
   {
    "title": "GS건설·한진, 아파트 로봇 택배 배송 실증",
@@ -484,7 +366,7 @@
      "time": "2026-12-14 09:29"
     }
    ],
-   "id": "20261216-13"
+   "id": "20261217-09"
   },
   {
    "title": "한은, 국내 생산 금 350㎏ 첫 매입…13년 만에 실물 금 매입",
@@ -515,7 +397,38 @@
      "time": "2026-12-14 18:10"
     }
    ],
-   "id": "20261216-14"
+   "id": "20261217-10"
+  },
+  {
+   "title": "산업차관 \"전기차, 향후 2~3년이 골든타임\"…현대차에 생태계 강화 주문",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "뉴시스",
+    "매일경제"
+   ],
+   "latest": "2026-12-15 10:26",
+   "items": [
+    {
+     "source": "SBS",
+     "title": "'업무협약 체결' 정부·현대차, 전기차 생태계 경쟁력 강화",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893236&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-15 10:26"
+    },
+    {
+     "source": "매일경제",
+     "title": "현대차그룹·산업부 “향후 2~3년이 골든타임”…전기차 경쟁력 강화에 총력",
+     "link": "https://www.mk.co.kr/news/business/12233428",
+     "time": "2026-12-14 20:00"
+    },
+    {
+     "source": "뉴시스",
+     "title": "산업차관 \"전기차, 향후 2~3년이 골든타임\"…현대차에 생태계 강화 주문",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907265",
+     "time": "2026-12-14 11:00"
+    }
+   ],
+   "id": "20261217-11"
   },
   {
    "title": "전화부터 예매까지…'모두의 AI' 오늘 정식 출시",
@@ -546,7 +459,7 @@
      "time": "2026-12-14 14:56"
     }
    ],
-   "id": "20261216-15"
+   "id": "20261217-12"
   },
   {
    "title": "환율, 미국 기술주 반등·연말 달러 매도에 하락…1,322.3원",
@@ -583,7 +496,7 @@
      "time": "2026-12-14 15:57"
     }
    ],
-   "id": "20261216-16"
+   "id": "20261217-13"
   },
   {
    "title": "[속보] 한은 총재 “소비자물가 상승률 2% 목표제 유지하기로”",
@@ -620,7 +533,7 @@
      "time": "2026-12-15 14:07"
     }
    ],
-   "id": "20261216-17"
+   "id": "20261217-14"
   },
   {
    "title": "내년 단독주택 공시가격 2.83% 올라 5년 만에 최대…이명희 한남동 자택 327억원 1위",
@@ -663,7 +576,7 @@
      "time": "2026-12-15 11:00"
     }
    ],
-   "id": "20261216-18"
+   "id": "20261217-15"
   },
   {
    "title": "강호동 농협중앙회장, 한국협동조합협의회장 취임",
@@ -694,7 +607,7 @@
      "time": "2026-12-15 18:51"
     }
    ],
-   "id": "20261216-19"
+   "id": "20261217-16"
   },
   {
    "title": "서울 아파트 월세 170만원 돌파…1년 새 13% 뛰었다",
@@ -725,7 +638,7 @@
      "time": "2026-12-15 16:52"
     }
    ],
-   "id": "20261216-20"
+   "id": "20261217-17"
   },
   {
    "title": "인천공항 보안 자회사 랜섬웨어 감염…임직원 개인정보 유출 가능성",
@@ -762,7 +675,7 @@
      "time": "2026-12-15 20:44"
     }
    ],
-   "id": "20261216-21"
+   "id": "20261217-18"
   },
   {
    "title": "공정위, 대형 건설사 9곳 동시 조사…담합·리베이트 의혹",
@@ -799,7 +712,7 @@
      "time": "2026-12-14 15:03"
     }
    ],
-   "id": "20261216-22"
+   "id": "20261217-19"
   },
   {
    "title": "LG이노텍, 반도체 기판 3조 투자…“글로벌 고객에 중장기 물량 공급”",
@@ -830,7 +743,106 @@
      "time": "2026-12-15 18:06"
     }
    ],
-   "id": "20261216-23"
+   "id": "20261217-20"
+  },
+  {
+   "title": "美 연준 부의장 “AI 투자 붐, 증시 급락·신용경색 촉발할 수도”",
+   "media_count": 3,
+   "media": [
+    "뉴시스",
+    "동아일보",
+    "한국경제"
+   ],
+   "latest": "2026-12-17 08:46",
+   "items": [
+    {
+     "source": "한국경제",
+     "title": "미 Fed 부의장 \"불투명한 AI 자금조달, 증시 급락·신용경색 촉발 위험\"",
+     "link": "https://www.hankyung.com/article/202612175310i",
+     "time": "2026-12-17 08:46"
+    },
+    {
+     "source": "동아일보",
+     "title": "美 연준 부의장 “AI 투자 붐, 증시 급락·신용경색 촉발할 수도”",
+     "link": "https://www.donga.com/news/Inter/article/all/20261217/135215446/1",
+     "time": "2026-12-17 04:31"
+    },
+    {
+     "source": "뉴시스",
+     "title": "美 연준 부의장 \"AI 투자 붐, 증시 급락·신용경색 촉발할 수도\"",
+     "link": "https://www.newsis.com/view/NISX20261217_0003912287",
+     "time": "2026-12-17 04:10"
+    }
+   ],
+   "id": "20261217-21"
+  },
+  {
+   "title": "[친절한 경제] 주말부부, 연말정산 달라진다…\"월세 공제 각자 가능\"",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "매일경제",
+    "한국경제"
+   ],
+   "latest": "2026-12-17 09:19",
+   "items": [
+    {
+     "source": "SBS",
+     "title": "[친절한 경제] 주말부부, 연말정산 달라진다…\"월세 공제 각자 가능\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896707&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-17 09:19"
+    },
+    {
+     "source": "매일경제",
+     "title": "주말부부 월세 세액공제 각자 받는다",
+     "link": "https://www.mk.co.kr/news/economy/12235905",
+     "time": "2026-12-17 02:38"
+    },
+    {
+     "source": "매일경제",
+     "title": "“주말부부 월세도 각각 공제받는다”…올해 연말정산 달라진 점 보니",
+     "link": "https://www.mk.co.kr/news/realestate/12235585",
+     "time": "2026-12-16 23:47"
+    },
+    {
+     "source": "한국경제",
+     "title": "주말부부 각자 월세·초2 피아노 학원비도 공제받는다",
+     "link": "https://www.hankyung.com/article/2026121646211",
+     "time": "2026-12-16 18:03"
+    }
+   ],
+   "id": "20261217-22"
+  },
+  {
+   "title": "삼성전자 DX부문 임원 600명 전원 내년 연봉 동결…“실적 부진 책임 통감”",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2026-12-17 10:39",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "삼성전자, ‘반도체 초호황’ 속 DX 부문 임원 600여명 연봉 동결",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1292282.html",
+     "time": "2026-12-17 10:39"
+    },
+    {
+     "source": "경향신문",
+     "title": "삼성전자 DX부문 임원 600명 전원 내년 연봉 동결…“실적 부진 책임 통감”",
+     "link": "https://www.khan.co.kr/article/202612161612011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-17 10:39"
+    },
+    {
+     "source": "한국경제",
+     "title": "삼성전자, DX부문 임원 전원 연봉 동결",
+     "link": "https://www.hankyung.com/article/2026121646401",
+     "time": "2026-12-16 18:22"
+    }
+   ],
+   "id": "20261217-23"
   },
   {
    "title": "LH·서울시, 공공 건설현장 안전관리 ‘매우 미흡’ 낙제점",
@@ -840,19 +852,19 @@
     "연합뉴스",
     "한겨레"
    ],
-   "latest": "2026-12-16 18:23",
+   "latest": "2026-12-17 10:39",
    "items": [
     {
      "source": "한겨레",
      "title": "LH·서울시, 공공 건설현장 안전관리 ‘매우 미흡’ 낙제점",
      "link": "https://www.hani.co.kr/arti/economy/economy_general/1292234.html",
-     "time": "2026-12-16 18:23"
+     "time": "2026-12-17 10:39"
     },
     {
      "source": "경향신문",
      "title": "공공 건설현장 안전관리 평가해보니···LH·서울시 등 ‘매우 미흡’",
      "link": "https://www.khan.co.kr/article/202612161741001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-16 18:23"
+     "time": "2026-12-17 10:39"
     },
     {
      "source": "연합뉴스",
@@ -861,35 +873,201 @@
      "time": "2026-12-16 11:00"
     }
    ],
-   "id": "20261216-24"
+   "id": "20261217-24"
   },
   {
-   "title": "[속보] 한은 총재 “한은 지방 이전 시 대외신인도에 부정적” 공개 우려 표명",
+   "title": "유럽 문 연 테슬라 FSD, 한국은?…거세지는 ‘허용’ 요구에 정부 검증은 ‘조용’",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "경향신문",
+    "뉴시스"
+   ],
+   "latest": "2026-12-17 10:39",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "유럽 문 연 테슬라 FSD, 한국은?…거세지는 ‘허용’ 요구에 정부 검증은 ‘조용’",
+     "link": "https://www.khan.co.kr/article/202612161523011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-17 10:39"
+    },
+    {
+     "source": "경향신문",
+     "title": "유럽, 테슬라 FSD 개방…국내 ‘검증’ 시급",
+     "link": "https://www.khan.co.kr/article/202612162039005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-17 10:39"
+    },
+    {
+     "source": "SBS",
+     "title": "유럽도 테슬라 자율주행 허용…한국은 검토 중",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896783&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-17 07:05"
+    },
+    {
+     "source": "SBS",
+     "title": "유럽도 테슬라 자율주행 허용…한국은 검토 중",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896657&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-17 00:51"
+    },
+    {
+     "source": "SBS",
+     "title": "유럽도 테슬라 자율주행 허용…한국은 검토 중",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896484&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-16 23:14"
+    },
+    {
+     "source": "뉴시스",
+     "title": "국토부 \"테슬라 FSD, 국내 도로서 안전성 검증 후 허용\"",
+     "link": "https://www.newsis.com/view/NISX20261216_0003912051",
+     "time": "2026-12-16 18:01"
+    }
+   ],
+   "id": "20261217-25"
+  },
+  {
+   "title": "삼성전자, 미 텍사스 투자 50조→180조…반도체 공장 3개 추가 건설",
+   "media_count": 3,
+   "media": [
+    "뉴시스",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2026-12-17 10:39",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "삼성전자, 미 텍사스 투자 50조→180조…반도체 공장 3개 추가 건설",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1292393.html",
+     "time": "2026-12-17 10:39"
+    },
+    {
+     "source": "한국경제",
+     "title": "삼성전자, 텍사스 투자 181조원으로 확대…첨단 패키징 공장 3곳 추가 건설",
+     "link": "https://www.hankyung.com/article/202612175427i",
+     "time": "2026-12-17 09:46"
+    },
+    {
+     "source": "한국경제",
+     "title": "삼성, 美 텍사스 투자 3.6배로 키운다…180조 '통 큰 베팅'",
+     "link": "https://www.hankyung.com/article/202612174959i",
+     "time": "2026-12-17 01:21"
+    },
+    {
+     "source": "뉴시스",
+     "title": "삼성전자, 美 텍사스 투자 최대 180조원…공장 3곳 추가-CNBC",
+     "link": "https://www.newsis.com/view/NISX20261217_0003912283",
+     "time": "2026-12-17 01:11"
+    },
+    {
+     "source": "한국경제",
+     "title": "HD현대일렉, 韓·美 공장 증설에 6000억 투자",
+     "link": "https://www.hankyung.com/article/2026121519781",
+     "time": "2026-12-15 18:04"
+    }
+   ],
+   "id": "20261217-26"
+  },
+  {
+   "title": "장인화 포스코 회장, 연임 도전…실적 반등 속 중대재해·노사 갈등 변수",
+   "media_count": 3,
+   "media": [
+    "동아일보",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-17 10:39",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "장인화 포스코 회장, 연임 도전…실적 반등 속 중대재해·노사 갈등 변수",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1292336.html",
+     "time": "2026-12-17 10:39"
+    },
+    {
+     "source": "동아일보",
+     "title": "포스코 장인화 회장 연임 도전…안정이냐 쇄신이냐",
+     "link": "https://www.donga.com/news/Economy/article/all/20261215/135204031/1",
+     "time": "2026-12-15 16:41"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "충주상공회의소 23대 회장에 박광석 회장 연임",
+     "link": "https://www.yna.co.kr/view/AKR20261214112100064",
+     "time": "2026-12-14 14:48"
+    }
+   ],
+   "id": "20261217-27"
+  },
+  {
+   "title": "은행 대출 연체율 0.65%…10월 기준 10년 만에 최고",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-17 10:39",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "은행 대출 연체율 0.65%…10월 기준 10년 만에 최고",
+     "link": "https://www.khan.co.kr/article/202612170746001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-17 10:39"
+    },
+    {
+     "source": "동아일보",
+     "title": "금리 상승기 경고등…은행 연체율 10월 기준 10년 만에 최고",
+     "link": "https://www.donga.com/news/Economy/article/all/20261217/135215999/1",
+     "time": "2026-12-17 09:09"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "은행 대출 연체율 0.65%…10월 기준 10년 만에 최고",
+     "link": "https://www.yna.co.kr/view/AKR20261216175900002",
+     "time": "2026-12-17 06:00"
+    }
+   ],
+   "id": "20261217-28"
+  },
+  {
+   "title": "[속보] ‘지방 이전 반대’ 한은 노조 “파업 찬반 총투표 추진”",
    "media_count": 3,
    "media": [
     "SBS",
     "매일경제",
     "연합뉴스"
    ],
-   "latest": "2026-12-17 00:31",
+   "latest": "2026-12-17 18:11",
    "items": [
     {
      "source": "매일경제",
-     "title": "[속보] 한은 총재 “한은 지방 이전 시 대외신인도에 부정적” 공개 우려 표명",
-     "link": "https://www.mk.co.kr/news/economy/12235626",
-     "time": "2026-12-17 00:31"
+     "title": "[속보] ‘지방 이전 반대’ 한은 노조 “파업 찬반 총투표 추진”",
+     "link": "https://www.mk.co.kr/news/economy/12236404",
+     "time": "2026-12-17 18:11"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "한은 지방 이전 갈등 격화…노조, 파업 찬반 투표 추진",
+     "link": "https://www.yna.co.kr/view/AKR20261217042700002",
+     "time": "2026-12-17 09:23"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "[속보] '지방 이전 반대' 한은 노조 \"파업 찬반 총투표 추진\"",
+     "link": "https://www.yna.co.kr/view/AKR20261217037800002",
+     "time": "2026-12-17 09:07"
+    },
+    {
+     "source": "매일경제",
+     "title": "신현송 “한은 지방 이전, 대내외 신뢰 훼손”…노조도 “졸속 행정” 반발",
+     "link": "https://www.mk.co.kr/news/economy/12235693",
+     "time": "2026-12-17 01:16"
     },
     {
      "source": "SBS",
      "title": "한은 총재 \"한은 지방 이전 시 대외신인도에 부정적\"",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896010&plink=RSSLINK&cooper=RSSREADER",
      "time": "2026-12-16 16:30"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "한은 총재, 지방 이전 움직임에 반발…\"대외신인도에 부정적\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261216138451002",
-     "time": "2026-12-16 15:48"
     },
     {
      "source": "연합뉴스",
@@ -904,38 +1082,7 @@
      "time": "2026-12-16 15:27"
     }
    ],
-   "id": "20261216-25"
-  },
-  {
-   "title": "한은 노조 \"정부가 강제 지방 이전 시도…졸속 불법 행정\"",
-   "media_count": 3,
-   "media": [
-    "매일경제",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "latest": "2026-12-17 01:16",
-   "items": [
-    {
-     "source": "매일경제",
-     "title": "신현송 “한은 지방 이전, 대내외 신뢰 훼손”…노조도 “졸속 행정” 반발",
-     "link": "https://www.mk.co.kr/news/economy/12235693",
-     "time": "2026-12-17 01:16"
-    },
-    {
-     "source": "한겨레",
-     "title": "한은 2029년 ‘세종 이전설’에…노조 “경제불안 초래할 졸속 불법 행정”",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292266.html",
-     "time": "2026-12-16 18:23"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "한은 노조 \"정부가 강제 지방 이전 시도…졸속 불법 행정\"",
-     "link": "https://www.yna.co.kr/view/AKR20261216117900002",
-     "time": "2026-12-16 14:17"
-    }
-   ],
-   "id": "20261216-26"
+   "id": "20261217-29"
   }
  ]
 }
