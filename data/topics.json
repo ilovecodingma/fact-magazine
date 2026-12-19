@@ -1,227 +1,7 @@
 {
- "made_at": "2026-12-18 00:02",
- "article_count": 2024,
+ "made_at": "2026-12-19 00:00",
+ "article_count": 2079,
  "topics": [
-  {
-   "title": "주담대 금리 또 오른다…11월 코픽스 2년 11개월 만에 최고",
-   "media_count": 7,
-   "media": [
-    "SBS",
-    "경향신문",
-    "동아일보",
-    "매일경제",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "latest": "2026-12-16 16:01",
-   "items": [
-    {
-     "source": "SBS",
-     "title": "주담대 금리 또 오른다…11월 코픽스 2년 11개월 만에 최고",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896115&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-16 16:01"
-    },
-    {
-     "source": "매일경제",
-     "title": "\"주담대 변동금리 오르겠네\" … 코픽스 3년만에 최고 수준",
-     "link": "https://www.mk.co.kr/news/economy/12234905",
-     "time": "2026-12-16 02:40"
-    },
-    {
-     "source": "한겨레",
-     "title": "주담대 금리 최고 6% 중반까지 또 오른다",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1292106.html",
-     "time": "2026-12-16 00:10"
-    },
-    {
-     "source": "경향신문",
-     "title": "내일부터 주담대 변동금리 또 오른다···코픽스 2년 11개월만 최고",
-     "link": "https://www.khan.co.kr/article/202612151709011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-16 00:10"
-    },
-    {
-     "source": "한국경제",
-     "title": "코픽스 2년 11개월 만에 최고치",
-     "link": "https://www.hankyung.com/article/2026121519371",
-     "time": "2026-12-15 17:39"
-    },
-    {
-     "source": "동아일보",
-     "title": "주담대 금리 또 오른다…코픽스 2년 11개월만에 최고치",
-     "link": "https://www.donga.com/news/Economy/article/all/20261215/135204675/1",
-     "time": "2026-12-15 16:41"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "주담대 금리 또 오른다…11월 코픽스 2년 11개월 만에 최고",
-     "link": "https://www.yna.co.kr/view/AKR20261215144300002",
-     "time": "2026-12-15 16:02"
-    }
-   ],
-   "id": "20261218-01"
-  },
-  {
-   "title": "한은 총재·노조 이어 부서장들도 지방 이전 반발…“대외신인도 부정적 영향”",
-   "media_count": 7,
-   "media": [
-    "SBS",
-    "경향신문",
-    "동아일보",
-    "매일경제",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "latest": "2026-12-18 09:02",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "한은 총재·노조 이어 부서장들도 지방 이전 반발…“대외신인도 부정적 영향”",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292422.html",
-     "time": "2026-12-18 09:02"
-    },
-    {
-     "source": "경향신문",
-     "title": "한은 노조, 지방 이전 가능성에 파업 찬반 투표 추진",
-     "link": "https://www.khan.co.kr/article/202612171329001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-18 09:02"
-    },
-    {
-     "source": "동아일보",
-     "title": "한은 노조 “지방 이전 중단하라” 파업 예고… 與 “전쟁 거론, 선 넘어”",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135222371/2",
-     "time": "2026-12-18 04:30"
-    },
-    {
-     "source": "한국경제",
-     "title": "한은 \"세종 이전에 최소 9600억…대외신인도 하락 우려\"",
-     "link": "https://www.hankyung.com/article/2026121774027",
-     "time": "2026-12-17 19:41"
-    },
-    {
-     "source": "매일경제",
-     "title": "[속보] ‘지방 이전 반대’ 한은 노조 “파업 찬반 총투표 추진”",
-     "link": "https://www.mk.co.kr/news/economy/12236404",
-     "time": "2026-12-17 18:11"
-    },
-    {
-     "source": "SBS",
-     "title": "이창용, 한은 지방 이전에 \"한은에 대한 이해 부족…유감\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898094&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-17 15:52"
-    },
-    {
-     "source": "SBS",
-     "title": "한은 지방 이전 갈등 격화…노조, 민주당 지도부에 면담 요청",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897814&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-17 14:18"
-    },
-    {
-     "source": "SBS",
-     "title": "한은 부서장들도 '지방 이전' 반발…\"논의 즉각 중단해야\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897573&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-17 12:25"
-    },
-    {
-     "source": "SBS",
-     "title": "한국은행 부서장들도 지방 이전 반발…\"논의 즉각 중단해야\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897416&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-17 10:53"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "한은 부서장들도 지방 이전 반발…\"논의 즉각 중단해야\"",
-     "link": "https://www.yna.co.kr/view/AKR20261217068900002",
-     "time": "2026-12-17 10:25"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "[속보] 한국은행 부서장들 \"지방 이전 논의 즉각 중단해야\"",
-     "link": "https://www.yna.co.kr/view/AKR20261217067500002",
-     "time": "2026-12-17 10:21"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "한은 지방 이전 갈등 격화…노조, 파업 찬반 투표 추진",
-     "link": "https://www.yna.co.kr/view/AKR20261217042700002",
-     "time": "2026-12-17 09:23"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "[속보] '지방 이전 반대' 한은 노조 \"파업 찬반 총투표 추진\"",
-     "link": "https://www.yna.co.kr/view/AKR20261217037800002",
-     "time": "2026-12-17 09:07"
-    },
-    {
-     "source": "SBS",
-     "title": "다음 주 '지방 이전' 발표…한은 총재 반발",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896759&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-17 06:28"
-    },
-    {
-     "source": "동아일보",
-     "title": "한은 지방이전 거론에… 신현송 “대외신뢰 부정적 영향”",
-     "link": "https://www.donga.com/news/Economy/article/all/20261217/135214754/2",
-     "time": "2026-12-17 04:30"
-    },
-    {
-     "source": "매일경제",
-     "title": "\"한은 지방이전땐 국가 대외신인도 악영향\"",
-     "link": "https://www.mk.co.kr/news/economy/12235917",
-     "time": "2026-12-17 02:40"
-    },
-    {
-     "source": "매일경제",
-     "title": "신현송 “한은 지방 이전, 대내외 신뢰 훼손”…노조도 “졸속 행정” 반발",
-     "link": "https://www.mk.co.kr/news/economy/12235693",
-     "time": "2026-12-17 01:16"
-    },
-    {
-     "source": "SBS",
-     "title": "한은 지방이전 추진…총재 이례적 공개 반발",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896659&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-17 00:56"
-    },
-    {
-     "source": "매일경제",
-     "title": "[속보] 한은 총재 “한은 지방 이전 시 대외신인도에 부정적” 공개 우려 표명",
-     "link": "https://www.mk.co.kr/news/economy/12235626",
-     "time": "2026-12-17 00:31"
-    },
-    {
-     "source": "SBS",
-     "title": "한은 지방이전 추진…총재 이례적 공개 반발",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896494&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-16 23:22"
-    },
-    {
-     "source": "SBS",
-     "title": "한은 총재 \"한은 지방 이전 시 대외신인도에 부정적\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896010&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-16 16:30"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "한은 총재, 지방 이전 움직임에 반발…\"대외신인도에 부정적\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261216138451002",
-     "time": "2026-12-16 15:48"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "한은 총재 \"한은 지방 이전 시 대외신인도에 부정적\"",
-     "link": "https://www.yna.co.kr/view/AKR20261216138400002",
-     "time": "2026-12-16 15:33"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "[속보] 한은 총재 \"한은 지방 이전 시 대외신인도에 부정적\"",
-     "link": "https://www.yna.co.kr/view/AKR20261216136400002",
-     "time": "2026-12-16 15:27"
-    }
-   ],
-   "id": "20261218-02"
-  },
   {
    "title": "우리·SC제일은행도 뚫렸다…고객·직원 정보 1만4천건 유출",
    "media_count": 6,
@@ -272,7 +52,187 @@
      "time": "2026-12-17 14:13"
     }
    ],
-   "id": "20261218-03"
+   "id": "20261219-01"
+  },
+  {
+   "title": "상상인플러스저축은행 또 해킹…통장 비밀번호까지 유출",
+   "media_count": 6,
+   "media": [
+    "SBS",
+    "경향신문",
+    "뉴시스",
+    "매일경제",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "latest": "2026-12-18 21:38",
+   "items": [
+    {
+     "source": "SBS",
+     "title": "상상인플러스저축은행 또 해킹…통장 비밀번호까지 유출",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899797&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-18 21:38"
+    },
+    {
+     "source": "한국경제",
+     "title": "상상인플러스저축은행 통장 비밀번호 털렸다",
+     "link": "https://www.hankyung.com/article/2026121894981",
+     "time": "2026-12-18 17:36"
+    },
+    {
+     "source": "뉴시스",
+     "title": "포스코이앤씨 '더샵' 홈페이지 개인정보 유출…\"해킹 의심\"",
+     "link": "https://www.newsis.com/view/NISX20261218_0003915592",
+     "time": "2026-12-18 17:30"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "상상인플러스저축은행도 해킹…통장 비밀번호까지 유출",
+     "link": "https://www.yna.co.kr/view/AKR20261218119000002",
+     "time": "2026-12-18 15:15"
+    },
+    {
+     "source": "매일경제",
+     "title": "우리은행, 제휴서비스 시스템 해킹…개인정보 1만4000건 유출",
+     "link": "https://www.mk.co.kr/news/economy/12236575",
+     "time": "2026-12-17 22:06"
+    },
+    {
+     "source": "경향신문",
+     "title": "인천공항 자회사 2곳 연이어 해킹···“항공·여객 정보 유출 없어”",
+     "link": "https://www.khan.co.kr/article/202612161359001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-17 10:39"
+    }
+   ],
+   "id": "20261219-02"
+  },
+  {
+   "title": "‘통합 대한항공’ 공식 출범…아시아나 품고 퍼스트무버 항공사 도약",
+   "media_count": 6,
+   "media": [
+    "SBS",
+    "경향신문",
+    "뉴시스",
+    "동아일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2026-12-19 09:00",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "[포토뉴스]‘더 넓은 세상을 향해’…통합 대한항공 출범",
+     "link": "https://www.khan.co.kr/article/202612172054005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-19 09:00"
+    },
+    {
+     "source": "한겨레",
+     "title": "‘통합 대한항공’ 오늘 출범…국제선 여객 50% 차지, 소비자 부담 커지나",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1292376.html",
+     "time": "2026-12-18 09:02"
+    },
+    {
+     "source": "경향신문",
+     "title": "아시아나항공 품은 ‘통합 대한항공’ 인천공항서 공식 출범",
+     "link": "https://www.khan.co.kr/article/202612171120001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-18 09:02"
+    },
+    {
+     "source": "SBS",
+     "title": "대한항공·아시아나 통합 출범…단일 항공사 체제로",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898198&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-17 16:35"
+    },
+    {
+     "source": "뉴시스",
+     "title": "통합 대한항공 출범…국토장관 '안전관리 강화·서비스 개선' 당부",
+     "link": "https://www.newsis.com/view/NISX20261217_0003913073",
+     "time": "2026-12-17 11:49"
+    },
+    {
+     "source": "동아일보",
+     "title": "‘통합 대한항공’ 공식 출범…아시아나 품고 퍼스트무버 항공사 도약",
+     "link": "https://www.donga.com/news/K-TECH Global Leaders/article/all/20261217/135215540/1",
+     "time": "2026-12-17 06:33"
+    },
+    {
+     "source": "한국경제",
+     "title": "\"OZ→KE\" 아시아나 품은 '통합 대한항공' 출범…조원태 \"韓 항공산업 새시대 첫걸음\"",
+     "link": "https://www.hankyung.com/article/202612164298g",
+     "time": "2026-12-17 06:00"
+    }
+   ],
+   "id": "20261219-03"
+  },
+  {
+   "title": "서울 전역·경기 12개 지역 토허구역 재지정…6개월 연장",
+   "media_count": 6,
+   "media": [
+    "SBS",
+    "경향신문",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-19 09:00",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "서울·경기 토지거래허가구역 6개월 더 연장…규제지역도 유지",
+     "link": "https://www.hani.co.kr/arti/economy/property/1292640.html",
+     "time": "2026-12-19 09:00"
+    },
+    {
+     "source": "경향신문",
+     "title": "서울 전역 토지거래허가구역 ‘반년’ 연장…1년 아닌 6개월인 이유는?",
+     "link": "https://www.khan.co.kr/article/202612181406001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-19 09:00"
+    },
+    {
+     "source": "동아일보",
+     "title": "서울 전역-경기 12곳 토허구역 6개월 연장",
+     "link": "https://www.donga.com/news/Economy/article/all/20261218/135228737/2",
+     "time": "2026-12-19 01:40"
+    },
+    {
+     "source": "SBS",
+     "title": "서울 전역·경기 12개 지역 토허구역 재지정…6개월 연장",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899574&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-18 17:27"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "서울 전역·경기 12개 지역 토허구역 재지정…6개월 연장(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261218107100003",
+     "time": "2026-12-18 14:27"
+    },
+    {
+     "source": "뉴시스",
+     "title": "서울 전역·경기 12개 지역 토지거래허가구역 6개월 연장",
+     "link": "https://www.newsis.com/view/NISX20261218_0003915084",
+     "time": "2026-12-18 14:17"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "[2보] 서울 전역·경기 12개 지역 토허구역 지정 6개월 연장",
+     "link": "https://www.yna.co.kr/view/AKR20261218101751003",
+     "time": "2026-12-18 14:07"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "[1보] 서울 전역·경기 12개 지역 토지거래허가구역 6개월 연장",
+     "link": "https://www.yna.co.kr/view/AKR20261218101700003",
+     "time": "2026-12-18 14:02"
+    },
+    {
+     "source": "뉴시스",
+     "title": "[속보]서울 전역·경기 12곳 토허제 6개월 연장…현행 유지",
+     "link": "https://www.newsis.com/view/NISX20261218_0003915057",
+     "time": "2026-12-18 14:02"
+    }
+   ],
+   "id": "20261219-04"
   },
   {
    "title": "11월 취업자 9만4천명 증가…5개월 만에 10만명 밑돌아",
@@ -329,76 +289,210 @@
      "time": "2026-12-16 08:00"
     }
    ],
-   "id": "20261218-04"
+   "id": "20261219-05"
   },
   {
-   "title": "삼성전자, 미 텍사스 투자 50조→180조…반도체 공장 3개 추가 건설",
+   "title": "정부, 대미투자 1호에 76억달러 추가 송금",
    "media_count": 5,
    "media": [
-    "경향신문",
-    "뉴시스",
     "동아일보",
+    "매일경제",
+    "연합뉴스",
     "한겨레",
     "한국경제"
    ],
-   "latest": "2026-12-18 09:02",
+   "latest": "2026-12-19 09:00",
    "items": [
     {
      "source": "한겨레",
-     "title": "삼성전자, 미 텍사스 투자 50조→180조…반도체 공장 3개 추가 건설",
-     "link": "https://www.hani.co.kr/arti/economy/marketing/1292393.html",
-     "time": "2026-12-18 09:02"
+     "title": "정부, 텍사스주 대미투자 프로젝트에 76억달러 추가 송금",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292608.html",
+     "time": "2026-12-19 09:00"
     },
     {
-     "source": "한겨레",
-     "title": "삼성전자, 한-미 정상회담 앞 텍사스에 180조로 투자 확대…첨단 팹 3개 증설",
-     "link": "https://www.hani.co.kr/arti/economy/marketing/1292508.html",
-     "time": "2026-12-18 09:02"
+     "source": "동아일보",
+     "title": "정부, 대미투자 1호에 76억달러 더 보낸다",
+     "link": "https://www.donga.com/news/Economy/article/all/20261218/135228863/2",
+     "time": "2026-12-19 01:40"
+    },
+    {
+     "source": "매일경제",
+     "title": "[속보] 정부, 대미투자 1호 프로젝트에 76억달러 추가송금 결정",
+     "link": "https://www.mk.co.kr/news/economy/12237636",
+     "time": "2026-12-18 20:05"
+    },
+    {
+     "source": "한국경제",
+     "title": "정부, 대미투자 1호에 76억달러 추가 송금",
+     "link": "https://www.hankyung.com/article/2026121895491",
+     "time": "2026-12-18 17:39"
+    },
+    {
+     "source": "동아일보",
+     "title": "정부, 대미투자 1호에 76억 달러 추가 송금…누적 100억 달러",
+     "link": "https://www.donga.com/news/Economy/article/all/20261218/135225294/1",
+     "time": "2026-12-18 16:12"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "정부, 대미투자 1호에 76억달러 추가 송금…총 100억달러(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261218074151002",
+     "time": "2026-12-18 11:35"
+    }
+   ],
+   "id": "20261219-06"
+  },
+  {
+   "title": "[속보] ‘지방 이전 반대’ 한은 노조 “파업 찬반 총투표 추진”",
+   "media_count": 5,
+   "media": [
+    "SBS",
+    "경향신문",
+    "동아일보",
+    "매일경제",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-19 09:00",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "재경부 제1차관도 “한은 지방 이전 공식 발표도 전에 파업 얘기···과하다”",
+     "link": "https://www.khan.co.kr/article/202612181400021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-19 09:00"
     },
     {
      "source": "경향신문",
-     "title": "삼성전자, 텍사스 투자 180조원으로 확대…반도체 팹 3곳 신설",
-     "link": "https://www.khan.co.kr/article/202612172022015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-18 09:02"
-    },
-    {
-     "source": "경향신문",
-     "title": "삼성전자, 미국 텍사스주 반도체 투자 180조원으로 확대…공장 3곳 더 짓는다",
-     "link": "https://www.khan.co.kr/article/202612171656001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "title": "한은 노조, 지방 이전 가능성에 파업 찬반 투표 추진",
+     "link": "https://www.khan.co.kr/article/202612171329001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
      "time": "2026-12-18 09:02"
     },
     {
      "source": "동아일보",
-     "title": "TSMC “美 반도체공장 추가… 텍사스에 226억달러 투자”",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135222378/2",
+     "title": "한은 노조 “지방 이전 중단하라” 파업 예고… 與 “전쟁 거론, 선 넘어”",
+     "link": "https://www.donga.com/news/Economy/article/all/20261218/135222371/2",
      "time": "2026-12-18 04:30"
     },
     {
-     "source": "한국경제",
-     "title": "글로벌 반도체 전쟁 새 격전지 된 텍사스",
-     "link": "https://www.hankyung.com/article/2026121772791",
-     "time": "2026-12-17 17:45"
+     "source": "매일경제",
+     "title": "[속보] ‘지방 이전 반대’ 한은 노조 “파업 찬반 총투표 추진”",
+     "link": "https://www.mk.co.kr/news/economy/12236404",
+     "time": "2026-12-17 18:11"
     },
     {
-     "source": "한국경제",
-     "title": "삼성전자, 텍사스 투자 181조원으로 확대…첨단 패키징 공장 3곳 추가 건설",
-     "link": "https://www.hankyung.com/article/202612175427i",
-     "time": "2026-12-17 09:46"
+     "source": "SBS",
+     "title": "이창용, 한은 지방 이전에 \"한은에 대한 이해 부족…유감\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898094&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-17 15:52"
     },
     {
-     "source": "뉴시스",
-     "title": "삼성전자, 美 텍사스 투자 최대 180조원…공장 3곳 추가-CNBC",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912283",
-     "time": "2026-12-17 01:11"
-    },
-    {
-     "source": "한국경제",
-     "title": "HD현대일렉, 韓·美 공장 증설에 6000억 투자",
-     "link": "https://www.hankyung.com/article/2026121519781",
-     "time": "2026-12-15 18:04"
+     "source": "연합뉴스",
+     "title": "[속보] '지방 이전 반대' 한은 노조 \"파업 찬반 총투표 추진\"",
+     "link": "https://www.yna.co.kr/view/AKR20261217037800002",
+     "time": "2026-12-17 09:07"
     }
    ],
-   "id": "20261218-05"
+   "id": "20261219-07"
+  },
+  {
+   "title": "한은 총재, 지방 이전 움직임에 반발…\"대외신인도에 부정적\"(종합)",
+   "media_count": 5,
+   "media": [
+    "SBS",
+    "경향신문",
+    "매일경제",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-19 09:00",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "한은 직원들 연차 쓰고 청와대 집회···총재·부서장 이어 팀·부장까지 “지방 이전 추진 중단을”",
+     "link": "https://www.khan.co.kr/article/202612181057001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-19 09:00"
+    },
+    {
+     "source": "한겨레",
+     "title": "한은 총재·노조 이어 부서장들도 지방 이전 반발…“대외신인도 부정적 영향”",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292422.html",
+     "time": "2026-12-18 09:02"
+    },
+    {
+     "source": "SBS",
+     "title": "다음 주 '지방 이전' 발표…한은 총재 반발",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896759&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-17 06:28"
+    },
+    {
+     "source": "매일경제",
+     "title": "[속보] 한은 총재 “한은 지방 이전 시 대외신인도에 부정적” 공개 우려 표명",
+     "link": "https://www.mk.co.kr/news/economy/12235626",
+     "time": "2026-12-17 00:31"
+    },
+    {
+     "source": "SBS",
+     "title": "한은 총재 \"한은 지방 이전 시 대외신인도에 부정적\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896010&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-16 16:30"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "한은 총재, 지방 이전 움직임에 반발…\"대외신인도에 부정적\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261216138451002",
+     "time": "2026-12-16 15:48"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "한은 총재 \"한은 지방 이전 시 대외신인도에 부정적\"",
+     "link": "https://www.yna.co.kr/view/AKR20261216138400002",
+     "time": "2026-12-16 15:33"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "[속보] 한은 총재 \"한은 지방 이전 시 대외신인도에 부정적\"",
+     "link": "https://www.yna.co.kr/view/AKR20261216136400002",
+     "time": "2026-12-16 15:27"
+    }
+   ],
+   "id": "20261219-08"
+  },
+  {
+   "title": "주담대 금리 또 오른다…11월 코픽스 2년 11개월 만에 최고",
+   "media_count": 4,
+   "media": [
+    "SBS",
+    "경향신문",
+    "매일경제",
+    "한겨레"
+   ],
+   "latest": "2026-12-16 16:01",
+   "items": [
+    {
+     "source": "SBS",
+     "title": "주담대 금리 또 오른다…11월 코픽스 2년 11개월 만에 최고",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896115&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-16 16:01"
+    },
+    {
+     "source": "매일경제",
+     "title": "\"주담대 변동금리 오르겠네\" … 코픽스 3년만에 최고 수준",
+     "link": "https://www.mk.co.kr/news/economy/12234905",
+     "time": "2026-12-16 02:40"
+    },
+    {
+     "source": "한겨레",
+     "title": "주담대 금리 최고 6% 중반까지 또 오른다",
+     "link": "https://www.hani.co.kr/arti/economy/finance/1292106.html",
+     "time": "2026-12-16 00:10"
+    },
+    {
+     "source": "경향신문",
+     "title": "내일부터 주담대 변동금리 또 오른다···코픽스 2년 11개월만 최고",
+     "link": "https://www.khan.co.kr/article/202612151709011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-16 00:10"
+    }
+   ],
+   "id": "20261219-09"
   },
   {
    "title": "서울 20억 집, 10년 살고 팔면 세금 2억1000만원···해외 주요 도시 평균의 45%",
@@ -442,133 +536,7 @@
      "time": "2026-12-16 05:00"
     }
    ],
-   "id": "20261218-06"
-  },
-  {
-   "title": "은행 대출 연체율 0.65%…10월 기준 10년 만에 최고",
-   "media_count": 4,
-   "media": [
-    "경향신문",
-    "동아일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "latest": "2026-12-18 00:30",
-   "items": [
-    {
-     "source": "동아일보",
-     "title": "은행 대출 연체율 10년만에 최고… 中企 부실 증가",
-     "link": "https://www.donga.com/news/Economy/article/all/20261217/135221126/2",
-     "time": "2026-12-18 00:30"
-    },
-    {
-     "source": "한국경제",
-     "title": "고금리에 은행대출 연체율 10년來 최고",
-     "link": "https://www.hankyung.com/article/2026121771981",
-     "time": "2026-12-17 17:37"
-    },
-    {
-     "source": "경향신문",
-     "title": "은행 대출 연체율 0.65%…10월 기준 10년 만에 최고",
-     "link": "https://www.khan.co.kr/article/202612170746001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-17 10:39"
-    },
-    {
-     "source": "동아일보",
-     "title": "금리 상승기 경고등…은행 연체율 10월 기준 10년 만에 최고",
-     "link": "https://www.donga.com/news/Economy/article/all/20261217/135215999/1",
-     "time": "2026-12-17 09:09"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "은행 대출 연체율 0.65%…10월 기준 10년 만에 최고",
-     "link": "https://www.yna.co.kr/view/AKR20261216175900002",
-     "time": "2026-12-17 06:00"
-    }
-   ],
-   "id": "20261218-07"
-  },
-  {
-   "title": "\"색동 날개를 접습니다\"…아시아나, '통합 대한항공' 품으로",
-   "media_count": 4,
-   "media": [
-    "SBS",
-    "경향신문",
-    "동아일보",
-    "한국경제"
-   ],
-   "latest": "2026-12-18 06:30",
-   "items": [
-    {
-     "source": "SBS",
-     "title": "\"색동 날개를 접습니다\"…아시아나, '통합 대한항공' 품으로",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898460&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-18 06:30"
-    },
-    {
-     "source": "경향신문",
-     "title": "굿바이 아시아나, 38년 ‘색동 날개’ 역사 속으로···항공기 230대 ‘통합 대한항공’ 뜬다",
-     "link": "https://www.khan.co.kr/article/202612170600031/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-17 10:39"
-    },
-    {
-     "source": "동아일보",
-     "title": "‘통합 대한항공’ 공식 출범…아시아나 품고 퍼스트무버 항공사 도약",
-     "link": "https://www.donga.com/news/K-TECH Global Leaders/article/all/20261217/135215540/1",
-     "time": "2026-12-17 06:33"
-    },
-    {
-     "source": "한국경제",
-     "title": "\"OZ→KE\" 아시아나 품은 '통합 대한항공' 출범…조원태 \"韓 항공산업 새시대 첫걸음\"",
-     "link": "https://www.hankyung.com/article/202612164298g",
-     "time": "2026-12-17 06:00"
-    }
-   ],
-   "id": "20261218-08"
-  },
-  {
-   "title": "‘통합 대한항공’ 오늘 출범…국제선 여객 50% 차지, 소비자 부담 커지나",
-   "media_count": 4,
-   "media": [
-    "SBS",
-    "경향신문",
-    "매일경제",
-    "한겨레"
-   ],
-   "latest": "2026-12-18 09:02",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "‘통합 대한항공’ 오늘 출범…국제선 여객 50% 차지, 소비자 부담 커지나",
-     "link": "https://www.hani.co.kr/arti/economy/marketing/1292376.html",
-     "time": "2026-12-18 09:02"
-    },
-    {
-     "source": "경향신문",
-     "title": "[포토뉴스]‘더 넓은 세상을 향해’…통합 대한항공 출범",
-     "link": "https://www.khan.co.kr/article/202612172054005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-18 09:02"
-    },
-    {
-     "source": "경향신문",
-     "title": "아시아나항공 품은 ‘통합 대한항공’ 인천공항서 공식 출범",
-     "link": "https://www.khan.co.kr/article/202612171120001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-18 09:02"
-    },
-    {
-     "source": "매일경제",
-     "title": "[포토] 통합 대한항공 이륙 준비 끝",
-     "link": "https://www.mk.co.kr/news/economy/12237021",
-     "time": "2026-12-18 02:40"
-    },
-    {
-     "source": "SBS",
-     "title": "대한항공·아시아나 통합 출범…단일 항공사 체제로",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898198&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-17 16:35"
-    }
-   ],
-   "id": "20261218-09"
+   "id": "20261219-10"
   },
   {
    "title": "오픈AI, 내년 국내 ‘AI 사이버 보안’ 인재 1000명 키운다",
@@ -612,51 +580,45 @@
      "time": "2026-12-17 04:30"
     }
    ],
-   "id": "20261218-10"
+   "id": "20261219-11"
   },
   {
-   "title": "HD현대, 필리핀 조선소서 첫 선박 건조…해외 생산기지 확대",
+   "title": "인천 제물포구 산업위기 선제대응지역 지정…철강산업 위기 확산 방지",
    "media_count": 4,
    "media": [
-    "경향신문",
-    "동아일보",
-    "한겨레",
+    "뉴시스",
+    "매일경제",
+    "연합뉴스",
     "한국경제"
    ],
-   "latest": "2026-12-18 09:02",
+   "latest": "2026-12-19 02:54",
    "items": [
     {
-     "source": "한겨레",
-     "title": "HD현대, 필리핀 조선소서 첫 선박 건조…해외 생산기지 확대",
-     "link": "https://www.hani.co.kr/arti/economy/marketing/1292453.html",
-     "time": "2026-12-18 09:02"
-    },
-    {
-     "source": "경향신문",
-     "title": "HD현대, 필리핀서 첫 선박 건조",
-     "link": "https://www.khan.co.kr/article/202612172022035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-18 09:02"
-    },
-    {
-     "source": "경향신문",
-     "title": "HD현대, 필리핀 조선소 첫 선박 건조",
-     "link": "https://www.khan.co.kr/article/202612171445011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-18 09:02"
-    },
-    {
-     "source": "동아일보",
-     "title": "HD현대, 필리핀 조선소서 선박 첫 건조",
-     "link": "https://www.donga.com/news/Economy/article/all/20261217/135221467/2",
-     "time": "2026-12-18 00:30"
+     "source": "매일경제",
+     "title": "인천 제물포구 '산업위기 선제대응지역' 지정",
+     "link": "https://www.mk.co.kr/news/economy/12238039",
+     "time": "2026-12-19 02:54"
     },
     {
      "source": "한국경제",
-     "title": "HD현대, 필리핀 조선소서 첫 선박 건조",
-     "link": "https://www.hankyung.com/article/2026121772531",
-     "time": "2026-12-17 18:08"
+     "title": "위기의 철강산업…인천 제물포구 '산업위기선제대응지역' 지정",
+     "link": "https://www.hankyung.com/article/202612189536i",
+     "time": "2026-12-18 17:36"
+    },
+    {
+     "source": "뉴시스",
+     "title": "인천 제물포구 산업위기 선제대응지역 지정…철강산업 위기 확산 방지",
+     "link": "https://www.newsis.com/view/NISX20261218_0003915557",
+     "time": "2026-12-18 17:13"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "철강기업 밀집한 인천 제물포구, 산업위기 선제대응지역 지정",
+     "link": "https://www.yna.co.kr/view/AKR20261218141500065",
+     "time": "2026-12-18 16:39"
     }
    ],
-   "id": "20261218-11"
+   "id": "20261219-12"
   },
   {
    "title": "내년 자율주행 실증차량 3000대로 확대…전국 도시 5∼6곳 투입",
@@ -667,13 +629,13 @@
     "동아일보",
     "한국경제"
    ],
-   "latest": "2026-12-18 09:02",
+   "latest": "2026-12-19 09:00",
    "items": [
     {
      "source": "경향신문",
      "title": "자율주행 실증차량 전국 3000대로 확대",
      "link": "https://www.khan.co.kr/article/202612172027005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-18 09:02"
+     "time": "2026-12-19 09:00"
     },
     {
      "source": "경향신문",
@@ -700,217 +662,95 @@
      "time": "2026-12-17 16:30"
     }
    ],
-   "id": "20261218-12"
+   "id": "20261219-13"
   },
   {
-   "title": "[속보] 한은 총재 “소비자물가 상승률 2% 목표제 유지하기로”",
-   "media_count": 3,
-   "media": [
-    "SBS",
-    "매일경제",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-15 23:11",
-   "items": [
-    {
-     "source": "매일경제",
-     "title": "[속보] 한은 총재 “소비자물가 상승률 2% 목표제 유지하기로”",
-     "link": "https://www.mk.co.kr/news/economy/12234596",
-     "time": "2026-12-15 23:11"
-    },
-    {
-     "source": "SBS",
-     "title": "한은 총재 \"소비자물가 상승률 2% 목표제 유지하기로\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893866&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-15 15:01"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "한은 총재 \"소비자물가 상승률 2% 목표 유지하기로\"",
-     "link": "https://www.yna.co.kr/view/AKR20261215118400002",
-     "time": "2026-12-15 14:21"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "[속보] 한은 총재 \"소비자물가 상승률 2% 목표제 유지하기로\"",
-     "link": "https://www.yna.co.kr/view/AKR20261215114600002",
-     "time": "2026-12-15 14:07"
-    }
-   ],
-   "id": "20261218-13"
-  },
-  {
-   "title": "내년 단독주택 공시가격 2.83% 올라 5년 만에 최대…이명희 한남동 자택 327억원 1위",
-   "media_count": 3,
+   "title": "HD현대, 필리핀 조선소서 첫 선박 건조…해외 생산기지 확대",
+   "media_count": 4,
    "media": [
     "경향신문",
-    "뉴시스",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-16 00:10",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "내년 단독주택 공시가격 2.83% 올라 5년 만에 최대…이명희 한남동 자택 327억원 1위",
-     "link": "https://www.khan.co.kr/article/202612151533001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-16 00:10"
-    },
-    {
-     "source": "뉴시스",
-     "title": "이명희 한남동 자택, 표준주택 공시가 12년째 1위…보유세 48% 늘 듯(종합)",
-     "link": "https://www.newsis.com/view/NISX20261215_0003909894",
-     "time": "2026-12-15 15:39"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "이명희 한남동자택 327억원…초고가 단독주택 보유세 48%↑ 전망(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261215087751003",
-     "time": "2026-12-15 14:07"
-    },
-    {
-     "source": "뉴시스",
-     "title": "이명희 회장 한남동 자택 공시가 327억원…12년째 1위",
-     "link": "https://www.newsis.com/view/NISX20261215_0003909253",
-     "time": "2026-12-15 11:00"
-    },
-    {
-     "source": "뉴시스",
-     "title": "내년 표준 단독주택 공시가격 2.83% 상승…서울 5.45%↑",
-     "link": "https://www.newsis.com/view/NISX20261215_0003909070",
-     "time": "2026-12-15 11:00"
-    }
-   ],
-   "id": "20261218-14"
-  },
-  {
-   "title": "강호동 농협중앙회장, 한국협동조합협의회장 취임",
-   "media_count": 3,
-   "media": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-16 08:58",
-   "items": [
-    {
-     "source": "뉴시스",
-     "title": "강호동 농협중앙회장, 한국협동조합협의회장 취임",
-     "link": "https://www.newsis.com/view/NISX20261216_0003910750",
-     "time": "2026-12-16 08:58"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "강호동 농협중앙회장, 한국협동조합협의회장 취임",
-     "link": "https://www.yna.co.kr/view/AKR20261215181400030",
-     "time": "2026-12-15 20:48"
-    },
-    {
-     "source": "동아일보",
-     "title": "강호동 농협중앙회장, 한국협동조합협의회 신임 회장 취임",
-     "link": "https://www.donga.com/news/Economy/article/all/20261215/135206912/2",
-     "time": "2026-12-15 18:51"
-    }
-   ],
-   "id": "20261218-15"
-  },
-  {
-   "title": "서울 아파트 월세 170만원 돌파…1년 새 13% 뛰었다",
-   "media_count": 3,
-   "media": [
-    "SBS",
-    "뉴시스",
-    "동아일보"
-   ],
-   "latest": "2026-12-16 11:31",
-   "items": [
-    {
-     "source": "뉴시스",
-     "title": "서울 아파트 월세 170만원 돌파…1년 새 13% 뛰었다",
-     "link": "https://www.newsis.com/view/NISX20261216_0003911147",
-     "time": "2026-12-16 11:31"
-    },
-    {
-     "source": "SBS",
-     "title": "서울 월세 170만 원 돌파…세입자들 커지는 한숨",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894706&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-16 07:38"
-    },
-    {
-     "source": "동아일보",
-     "title": "서울 아파트 평균 월세 170만원 넘었다…대단지 위주로 상승",
-     "link": "https://www.donga.com/news/Economy/article/all/20261215/135204990/1",
-     "time": "2026-12-15 16:52"
-    }
-   ],
-   "id": "20261218-16"
-  },
-  {
-   "title": "인천공항 보안 자회사 랜섬웨어 감염…임직원 개인정보 유출 가능성",
-   "media_count": 3,
-   "media": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-16 12:14",
-   "items": [
-    {
-     "source": "뉴시스",
-     "title": "'랜섬웨어 감염' 인천국제공항보안 \"유출 정황 없고, 여객 개인정보와 무관\"",
-     "link": "https://www.newsis.com/view/NISX20261216_0003911324",
-     "time": "2026-12-16 12:14"
-    },
-    {
-     "source": "뉴시스",
-     "title": "인천공항 보안 자회사 랜섬웨어 감염…임직원 개인정보 유출 가능성",
-     "link": "https://www.newsis.com/view/NISX20261216_0003911071",
-     "time": "2026-12-16 10:35"
-    },
-    {
-     "source": "동아일보",
-     "title": "인천공항 보안 자회사 랜섬웨어 감염…임직원 개인정보 유출 가능성",
-     "link": "https://www.donga.com/news/Economy/article/all/20261215/135207627/1",
-     "time": "2026-12-15 22:04"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "인천공항 보안 자회사 랜섬웨어 감염…\"개인정보 유출 가능성\"",
-     "link": "https://www.yna.co.kr/view/AKR20261215184200065",
-     "time": "2026-12-15 20:44"
-    }
-   ],
-   "id": "20261218-17"
-  },
-  {
-   "title": "LG이노텍, 반도체 기판 3조 투자…“글로벌 고객에 중장기 물량 공급”",
-   "media_count": 3,
-   "media": [
     "동아일보",
     "한겨레",
     "한국경제"
    ],
-   "latest": "2026-12-16 18:23",
+   "latest": "2026-12-19 09:00",
    "items": [
     {
-     "source": "한겨레",
-     "title": "LG이노텍, 반도체 기판 3조 투자…“글로벌 고객에 중장기 물량 공급”",
-     "link": "https://www.hani.co.kr/arti/economy/marketing/1292162.html",
-     "time": "2026-12-16 18:23"
+     "source": "경향신문",
+     "title": "HD현대, 필리핀서 첫 선박 건조",
+     "link": "https://www.khan.co.kr/article/202612172022035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-19 09:00"
     },
     {
      "source": "동아일보",
-     "title": "AI 반도체 기판 시장 정조준…LG이노텍, 국내·베트남에 3조원 투자",
-     "link": "https://www.donga.com/news/Economy/article/all/20261215/135206609/1",
-     "time": "2026-12-15 18:21"
+     "title": "함선 뚫고 잠수함·상선까지…HD현대, 페루서 해외 조선·방산 공동 건조 새 역사",
+     "link": "https://www.donga.com/news/K-TECH Global Leaders/article/all/20261218/135227936/1",
+     "time": "2026-12-18 18:17"
+    },
+    {
+     "source": "한겨레",
+     "title": "HD현대, 필리핀 조선소서 첫 선박 건조…해외 생산기지 확대",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1292453.html",
+     "time": "2026-12-18 09:02"
+    },
+    {
+     "source": "경향신문",
+     "title": "HD현대, 필리핀 조선소 첫 선박 건조",
+     "link": "https://www.khan.co.kr/article/202612171445011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-18 09:02"
+    },
+    {
+     "source": "동아일보",
+     "title": "HD현대, 필리핀 조선소서 선박 첫 건조",
+     "link": "https://www.donga.com/news/Economy/article/all/20261217/135221467/2",
+     "time": "2026-12-18 00:30"
     },
     {
      "source": "한국경제",
-     "title": "LG이노텍, 반도체기판에 역대 최대 3조 투자",
-     "link": "https://www.hankyung.com/article/2026121519811",
-     "time": "2026-12-15 18:06"
+     "title": "HD현대, 필리핀 조선소서 첫 선박 건조",
+     "link": "https://www.hankyung.com/article/2026121772531",
+     "time": "2026-12-17 18:08"
     }
    ],
-   "id": "20261218-18"
+   "id": "20261219-14"
+  },
+  {
+   "title": "재경부 차관 “한은 파업 거론, 과해…법상 부여된 책무 다해야”",
+   "media_count": 4,
+   "media": [
+    "SBS",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2026-12-19 09:00",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "재경부 차관 “한은 파업 거론, 과해…법상 부여된 책무 다해야”",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292627.html",
+     "time": "2026-12-19 09:00"
+    },
+    {
+     "source": "한국경제",
+     "title": "\"한은, 결정된 것 없는데 파업 거론 과해\"",
+     "link": "https://www.hankyung.com/article/2026121894661",
+     "time": "2026-12-18 17:29"
+    },
+    {
+     "source": "SBS",
+     "title": "여당 이어 재경부도 한은 공개 비판…\"파업 거론 과해\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899618&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-18 14:33"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "재경차관, 한은 지방이전 반발에 \"파업 거론 과해\"",
+     "link": "https://www.yna.co.kr/view/AKR20261218085400002",
+     "time": "2026-12-18 14:00"
+    }
+   ],
+   "id": "20261219-15"
   },
   {
    "title": "美 연준 부의장 “AI 투자 붐, 증시 급락·신용경색 촉발할 수도”",
@@ -941,7 +781,7 @@
      "time": "2026-12-17 04:10"
     }
    ],
-   "id": "20261218-19"
+   "id": "20261219-16"
   },
   {
    "title": "[친절한 경제] 주말부부, 연말정산 달라진다…\"월세 공제 각자 가능\"",
@@ -978,7 +818,7 @@
      "time": "2026-12-16 18:03"
     }
    ],
-   "id": "20261218-20"
+   "id": "20261219-17"
   },
   {
    "title": "삼성전자 DX부문 임원 600명 전원 내년 연봉 동결…“실적 부진 책임 통감”",
@@ -1009,7 +849,7 @@
      "time": "2026-12-16 18:22"
     }
    ],
-   "id": "20261218-21"
+   "id": "20261219-18"
   },
   {
    "title": "LH·서울시, 공공 건설현장 안전관리 ‘매우 미흡’ 낙제점",
@@ -1040,7 +880,7 @@
      "time": "2026-12-16 11:00"
     }
    ],
-   "id": "20261218-22"
+   "id": "20261219-19"
   },
   {
    "title": "유럽 문 연 테슬라 FSD, 한국은?…거세지는 ‘허용’ 요구에 정부 검증은 ‘조용’",
@@ -1089,7 +929,7 @@
      "time": "2026-12-16 18:01"
     }
    ],
-   "id": "20261218-23"
+   "id": "20261219-20"
   },
   {
    "title": "이형일 \"2028년 G20, 새 성장의 길 열어야…의장국 착실히 준비\"",
@@ -1120,7 +960,44 @@
      "time": "2026-12-17 00:40"
     }
    ],
-   "id": "20261218-24"
+   "id": "20261219-21"
+  },
+  {
+   "title": "은행 대출 연체율 0.65%…10월 기준 10년 만에 최고",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-18 00:30",
+   "items": [
+    {
+     "source": "동아일보",
+     "title": "은행 대출 연체율 10년만에 최고… 中企 부실 증가",
+     "link": "https://www.donga.com/news/Economy/article/all/20261217/135221126/2",
+     "time": "2026-12-18 00:30"
+    },
+    {
+     "source": "경향신문",
+     "title": "은행 대출 연체율 0.65%…10월 기준 10년 만에 최고",
+     "link": "https://www.khan.co.kr/article/202612170746001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-17 10:39"
+    },
+    {
+     "source": "동아일보",
+     "title": "금리 상승기 경고등…은행 연체율 10월 기준 10년 만에 최고",
+     "link": "https://www.donga.com/news/Economy/article/all/20261217/135215999/1",
+     "time": "2026-12-17 09:09"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "은행 대출 연체율 0.65%…10월 기준 10년 만에 최고",
+     "link": "https://www.yna.co.kr/view/AKR20261216175900002",
+     "time": "2026-12-17 06:00"
+    }
+   ],
+   "id": "20261219-22"
   },
   {
    "title": "KB자산운용 대표에 이현경 미래운용 부사장",
@@ -1151,75 +1028,7 @@
      "time": "2026-12-17 17:14"
     }
    ],
-   "id": "20261218-25"
-  },
-  {
-   "title": "신세계 강남점, 국내 첫 연매출 ‘4조 백화점’…일 이세탄도 제쳐",
-   "media_count": 3,
-   "media": [
-    "SBS",
-    "경향신문",
-    "한겨레"
-   ],
-   "latest": "2026-12-18 09:02",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "신세계 강남점, 국내 첫 연매출 ‘4조 백화점’…일 이세탄도 제쳐",
-     "link": "https://www.hani.co.kr/arti/economy/consumer/1292486.html",
-     "time": "2026-12-18 09:02"
-    },
-    {
-     "source": "경향신문",
-     "title": "이세탄 신주쿠점 넘은 신세계 강남점, ‘세계 1위’와 어깨 나란히···국내 첫 4조 매출",
-     "link": "https://www.khan.co.kr/article/202612171519001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-18 09:02"
-    },
-    {
-     "source": "SBS",
-     "title": "신세계 강남점, 국내 최초 '연매출 4조' 달성…\"새 역사 썼다\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897671&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-17 12:56"
-    }
-   ],
-   "id": "20261218-26"
-  },
-  {
-   "title": "서울 아파트값 0.10% 하락…3주째 낙폭 확대",
-   "media_count": 3,
-   "media": [
-    "뉴시스",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "latest": "2026-12-18 09:02",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "서울 아파트값 0.10% 하락…3주째 낙폭 확대",
-     "link": "https://www.hani.co.kr/arti/economy/property/1292432.html",
-     "time": "2026-12-18 09:02"
-    },
-    {
-     "source": "뉴시스",
-     "title": "서울 아파트값, 민간 통계서도 하락 전환…96주 연속 상승 끝",
-     "link": "https://www.newsis.com/view/NISX20261217_0003913764",
-     "time": "2026-12-17 17:20"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "서울 아파트 매매가격 평균 0.10%↓…3주 연속 하락·낙폭 확대(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261217092651003",
-     "time": "2026-12-17 15:49"
-    },
-    {
-     "source": "뉴시스",
-     "title": "서울 아파트값 낙폭 2배 커졌다…중구·광진구도 하락 전환",
-     "link": "https://www.newsis.com/view/NISX20261217_0003913120",
-     "time": "2026-12-17 14:00"
-    }
-   ],
-   "id": "20261218-27"
+   "id": "20261219-23"
   },
   {
    "title": "작년 육아휴직자 28만명 역대 최다… 3명중 1명이 아빠, 1년새 56% 증가",
@@ -1250,106 +1059,38 @@
      "time": "2026-12-17 12:00"
     }
    ],
-   "id": "20261218-28"
+   "id": "20261219-24"
   },
   {
-   "title": "11월 외국인 국내 주식 20조원 순매도···3개월 연속 ‘팔자’",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-18 09:02",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "11월 외국인 국내 주식 20조원 순매도···3개월 연속 ‘팔자’",
-     "link": "https://www.khan.co.kr/article/202612180741001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-18 09:02"
-    },
-    {
-     "source": "동아일보",
-     "title": "외국인 석 달째 ‘셀 코리아’…지난달 국내 주식 20조 순매도",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135223257/1",
-     "time": "2026-12-18 07:29"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "외국인, 11월 국내 주식 20조원 가까이 팔았다…3개월째 순매도",
-     "link": "https://www.yna.co.kr/view/AKR20261217176200002",
-     "time": "2026-12-18 06:00"
-    }
-   ],
-   "id": "20261218-29"
-  },
-  {
-   "title": "뉴욕증시, 이틀째 상승…엔비디아 12% 급등에 나스닥 4.1%↑",
+   "title": "삼성전자, 미국 텍사스주 반도체 투자 180조원으로 확대…공장 3곳 더 짓는다",
    "media_count": 3,
    "media": [
     "경향신문",
     "뉴시스",
-    "동아일보"
+    "한국경제"
    ],
    "latest": "2026-12-18 09:02",
    "items": [
     {
      "source": "경향신문",
-     "title": "AI 투자 우려 완화에 나스닥 4.1% 상승···엔비디아 11.9%&#8593;",
-     "link": "https://www.khan.co.kr/article/202612180725021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "title": "삼성전자, 미국 텍사스주 반도체 투자 180조원으로 확대…공장 3곳 더 짓는다",
+     "link": "https://www.khan.co.kr/article/202612171656001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
      "time": "2026-12-18 09:02"
     },
     {
-     "source": "동아일보",
-     "title": "뉴욕증시, 이틀째 상승…엔비디아 12% 급등에 나스닥 4.1%↑",
-     "link": "https://www.donga.com/news/Inter/article/all/20261218/135223141/1",
-     "time": "2026-12-18 06:29"
+     "source": "한국경제",
+     "title": "삼성전자, 美에 180조 베팅…최첨단 팹 3곳 더 짓는다",
+     "link": "https://www.hankyung.com/article/2026121772721",
+     "time": "2026-12-17 17:53"
     },
     {
      "source": "뉴시스",
-     "title": "뉴욕증시, 이틀째 상승…엔비디아 12% 급등에 나스닥 4.1%↑",
-     "link": "https://www.newsis.com/view/NISX20261218_0003914160",
-     "time": "2026-12-18 06:22"
+     "title": "삼성전자, 美 텍사스 투자 최대 180조원…공장 3곳 추가-CNBC",
+     "link": "https://www.newsis.com/view/NISX20261217_0003912283",
+     "time": "2026-12-17 01:11"
     }
    ],
-   "id": "20261218-30"
-  },
-  {
-   "title": "수도권 집 세놓고 지방 가면 주택연금 받는다",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "뉴시스",
-    "동아일보"
-   ],
-   "latest": "2026-12-18 09:02",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "수도권 집 세놓고 지방 가면 ‘주택연금에 임대수익’ 1석2조",
-     "link": "https://www.khan.co.kr/article/202612172053005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-18 09:02"
-    },
-    {
-     "source": "경향신문",
-     "title": "수도권 집, 세주고 지방 가면 월 463만원 꼬박꼬박…내년 1월부터 주택연금 받으며 월세도 받는다",
-     "link": "https://www.khan.co.kr/article/202612171654021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-18 09:02"
-    },
-    {
-     "source": "동아일보",
-     "title": "수도권 집 세놓고 지방 가면 주택연금 받는다",
-     "link": "https://www.donga.com/news/Economy/article/all/20261217/135221487/2",
-     "time": "2026-12-18 00:30"
-    },
-    {
-     "source": "뉴시스",
-     "title": "수도권 집 '안심신탁' 맡기고 지방 가도 주택연금 받는다",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912583",
-     "time": "2026-12-17 11:00"
-    }
-   ],
-   "id": "20261218-31"
+   "id": "20261219-25"
   },
   {
    "title": "반도체 호황에 기업 순이익·R&amp;D 투자 역대 최대···건설업 매출은 2년째 뒷걸음",
@@ -1386,7 +1127,464 @@
      "time": "2026-12-16 12:00"
     }
    ],
-   "id": "20261218-32"
+   "id": "20261219-26"
+  },
+  {
+   "title": "[친절한 경제] 서울 아파트값 '뚝' 내리막 가속…민간 통계도 하락 전환",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "뉴시스",
+    "한겨레"
+   ],
+   "latest": "2026-12-18 09:14",
+   "items": [
+    {
+     "source": "SBS",
+     "title": "[친절한 경제] 서울 아파트값 '뚝' 내리막 가속…민간 통계도 하락 전환",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898691&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-18 09:14"
+    },
+    {
+     "source": "한겨레",
+     "title": "서울 아파트값 0.10% 하락…3주째 낙폭 확대",
+     "link": "https://www.hani.co.kr/arti/economy/property/1292432.html",
+     "time": "2026-12-18 09:02"
+    },
+    {
+     "source": "뉴시스",
+     "title": "서울 아파트값, 민간 통계서도 하락 전환…96주 연속 상승 끝",
+     "link": "https://www.newsis.com/view/NISX20261217_0003913764",
+     "time": "2026-12-17 17:20"
+    },
+    {
+     "source": "뉴시스",
+     "title": "서울 아파트값 낙폭 2배 커졌다…중구·광진구도 하락 전환",
+     "link": "https://www.newsis.com/view/NISX20261217_0003913120",
+     "time": "2026-12-17 14:00"
+    }
+   ],
+   "id": "20261219-27"
+  },
+  {
+   "title": "대우건설, 3조2천억원 규모 파푸아뉴기니 LNG 플랜트 수주",
+   "media_count": 3,
+   "media": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-18 15:06",
+   "items": [
+    {
+     "source": "동아일보",
+     "title": "대우건설, 파푸아뉴기니서 3.2조 원 규모 LNG 플랜트 단독 수주… 기본설계 4년 만에 본계약",
+     "link": "https://www.donga.com/news/Economy/article/all/20261218/135225936/1",
+     "time": "2026-12-18 15:06"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "대우건설, 3조2천억원 파푸아 LNG 프로젝트 단독 수주",
+     "link": "https://www.yna.co.kr/view/AKR20261218084100003",
+     "time": "2026-12-18 12:02"
+    },
+    {
+     "source": "뉴시스",
+     "title": "대우건설, 3조2천억원 규모 파푸아뉴기니 LNG 플랜트 수주",
+     "link": "https://www.newsis.com/view/NISX20261218_0003914854",
+     "time": "2026-12-18 11:39"
+    }
+   ],
+   "id": "20261219-28"
+  },
+  {
+   "title": "[영상] 한은 지방 이전 반발 확산…직원 절반 이상 거리로 나왔다",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "매일경제",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-18 17:13",
+   "items": [
+    {
+     "source": "연합뉴스",
+     "title": "[영상] 한은 지방 이전 반발 확산…직원 절반 이상 거리로 나왔다",
+     "link": "https://www.yna.co.kr/view/AKR20261218138500704",
+     "time": "2026-12-18 17:13"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "한은 직원 절반 이상 거리로 나왔다…29년 만의 장외집회",
+     "link": "https://www.yna.co.kr/view/AKR20261218138600002",
+     "time": "2026-12-18 16:42"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "한은 지방 이전 반발 확산…일반 직원들도 \"독립성 존중하라\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261218058051002",
+     "time": "2026-12-18 14:21"
+    },
+    {
+     "source": "SBS",
+     "title": "한은 지방 이전 반발 확산…팀·부장도 \"즉각 철회하라\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899256&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-18 10:58"
+    },
+    {
+     "source": "SBS",
+     "title": "한은 부서장들도 '지방 이전' 반발…\"논의 즉각 중단해야\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897573&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-17 12:25"
+    },
+    {
+     "source": "매일경제",
+     "title": "신현송 “한은 지방 이전, 대내외 신뢰 훼손”…노조도 “졸속 행정” 반발",
+     "link": "https://www.mk.co.kr/news/economy/12235693",
+     "time": "2026-12-17 01:16"
+    }
+   ],
+   "id": "20261219-29"
+  },
+  {
+   "title": "농기계 1위 기업 대동, 법원에 회생절차 신청",
+   "media_count": 3,
+   "media": [
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "latest": "2026-12-18 20:13",
+   "items": [
+    {
+     "source": "동아일보",
+     "title": "농기계 1위 기업 대동, 법원에 회생절차 신청",
+     "link": "https://www.donga.com/news/Economy/article/all/20261218/135227752/1",
+     "time": "2026-12-18 20:13"
+    },
+    {
+     "source": "한국경제",
+     "title": "농기계 1위 대동, 법정관리…'닥치고 AI'의 비극인가",
+     "link": "https://www.hankyung.com/article/2026121895641",
+     "time": "2026-12-18 17:44"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "대동, 법원에 회생절차 개시 신청…\"일부 기업과 M&A 논의 중\"(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261218098251030",
+     "time": "2026-12-18 14:55"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "대동, 법원에 회생절차 개시 신청…조만간 대표자 심문 전망(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261218098252030",
+     "time": "2026-12-18 14:54"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "[2보] 대동, 법원에 회생절차 개시 신청…자율구조조정지원도 요청",
+     "link": "https://www.yna.co.kr/view/AKR20261218098200030",
+     "time": "2026-12-18 14:05"
+    }
+   ],
+   "id": "20261219-30"
+  },
+  {
+   "title": "정부, 대미투자 1호 프로젝트에 76억 달러 추가송금 결정",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "뉴시스",
+    "매일경제"
+   ],
+   "latest": "2026-12-19 02:54",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "정부, 대미투자 1호 76억불 추가송금",
+     "link": "https://www.mk.co.kr/news/economy/12238041",
+     "time": "2026-12-19 02:54"
+    },
+    {
+     "source": "SBS",
+     "title": "정부, 대미투자 1호 프로젝트에 76억 달러 추가송금 결정",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899295&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-18 11:29"
+    },
+    {
+     "source": "뉴시스",
+     "title": "[속보] 정부, 대미투자 1호 프로젝트에 76억弗 추가송금 의결",
+     "link": "https://www.newsis.com/view/NISX20261218_0003914769",
+     "time": "2026-12-18 11:04"
+    }
+   ],
+   "id": "20261219-31"
+  },
+  {
+   "title": "삼성전자, 미 텍사스 투자 50조→180조…반도체 공장 3개 추가 건설",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2026-12-19 09:00",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "삼성전자, 한-미 정상회담 앞 텍사스에 180조로 투자 확대…첨단 팹 3개 증설",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1292508.html",
+     "time": "2026-12-19 09:00"
+    },
+    {
+     "source": "경향신문",
+     "title": "삼성전자, 텍사스 투자 180조원으로 확대…반도체 팹 3곳 신설",
+     "link": "https://www.khan.co.kr/article/202612172022015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-19 09:00"
+    },
+    {
+     "source": "한겨레",
+     "title": "삼성전자, 미 텍사스 투자 50조→180조…반도체 공장 3개 추가 건설",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1292393.html",
+     "time": "2026-12-18 09:02"
+    },
+    {
+     "source": "한국경제",
+     "title": "삼성전자, 텍사스 투자 181조원으로 확대…첨단 패키징 공장 3곳 추가 건설",
+     "link": "https://www.hankyung.com/article/202612175427i",
+     "time": "2026-12-17 09:46"
+    }
+   ],
+   "id": "20261219-32"
+  },
+  {
+   "title": "신세계 강남점, 국내 첫 연매출 ‘4조 백화점’…일 이세탄도 제쳐",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "경향신문",
+    "한겨레"
+   ],
+   "latest": "2026-12-19 09:00",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "신세계 강남점, 국내 첫 연매출 ‘4조 백화점’…일 이세탄도 제쳐",
+     "link": "https://www.hani.co.kr/arti/economy/consumer/1292486.html",
+     "time": "2026-12-19 09:00"
+    },
+    {
+     "source": "경향신문",
+     "title": "이세탄 신주쿠점 넘은 신세계 강남점, ‘세계 1위’와 어깨 나란히···국내 첫 4조 매출",
+     "link": "https://www.khan.co.kr/article/202612171519001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-18 09:02"
+    },
+    {
+     "source": "SBS",
+     "title": "신세계 강남점, 국내 최초 '연매출 4조' 달성…\"새 역사 썼다\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897671&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-17 12:56"
+    }
+   ],
+   "id": "20261219-33"
+  },
+  {
+   "title": "11월 외국인 국내 주식 20조원 순매도···3개월 연속 ‘팔자’",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-19 09:00",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "11월 외국인 국내 주식 20조원 순매도···3개월 연속 ‘팔자’",
+     "link": "https://www.khan.co.kr/article/202612180741001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-19 09:00"
+    },
+    {
+     "source": "동아일보",
+     "title": "외국인 석 달째 ‘셀 코리아’…지난달 국내 주식 20조 순매도",
+     "link": "https://www.donga.com/news/Economy/article/all/20261218/135223257/1",
+     "time": "2026-12-18 07:29"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "외국인, 11월 국내 주식 20조원 가까이 팔았다…3개월째 순매도",
+     "link": "https://www.yna.co.kr/view/AKR20261217176200002",
+     "time": "2026-12-18 06:00"
+    }
+   ],
+   "id": "20261219-34"
+  },
+  {
+   "title": "뉴욕증시, 이틀째 상승…엔비디아 12% 급등에 나스닥 4.1%↑",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "동아일보"
+   ],
+   "latest": "2026-12-19 09:00",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "AI 투자 우려 완화에 나스닥 4.1% 상승···엔비디아 11.9%&#8593;",
+     "link": "https://www.khan.co.kr/article/202612180725021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-19 09:00"
+    },
+    {
+     "source": "동아일보",
+     "title": "뉴욕증시, 이틀째 상승…엔비디아 12% 급등에 나스닥 4.1%↑",
+     "link": "https://www.donga.com/news/Inter/article/all/20261218/135223141/1",
+     "time": "2026-12-18 06:29"
+    },
+    {
+     "source": "뉴시스",
+     "title": "뉴욕증시, 이틀째 상승…엔비디아 12% 급등에 나스닥 4.1%↑",
+     "link": "https://www.newsis.com/view/NISX20261218_0003914160",
+     "time": "2026-12-18 06:22"
+    }
+   ],
+   "id": "20261219-35"
+  },
+  {
+   "title": "수도권 집 세놓고 지방 가면 주택연금 받는다",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "동아일보"
+   ],
+   "latest": "2026-12-19 09:00",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "수도권 집 세놓고 지방 가면 ‘주택연금에 임대수익’ 1석2조",
+     "link": "https://www.khan.co.kr/article/202612172053005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-19 09:00"
+    },
+    {
+     "source": "경향신문",
+     "title": "수도권 집, 세주고 지방 가면 월 463만원 꼬박꼬박…내년 1월부터 주택연금 받으며 월세도 받는다",
+     "link": "https://www.khan.co.kr/article/202612171654021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-18 09:02"
+    },
+    {
+     "source": "동아일보",
+     "title": "수도권 집 세놓고 지방 가면 주택연금 받는다",
+     "link": "https://www.donga.com/news/Economy/article/all/20261217/135221487/2",
+     "time": "2026-12-18 00:30"
+    },
+    {
+     "source": "뉴시스",
+     "title": "수도권 집 '안심신탁' 맡기고 지방 가도 주택연금 받는다",
+     "link": "https://www.newsis.com/view/NISX20261217_0003912583",
+     "time": "2026-12-17 11:00"
+    }
+   ],
+   "id": "20261219-36"
+  },
+  {
+   "title": "소비자물가 조사에 AI 구독료·마라탕 포함…USB·고사리는 빠져",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-19 09:00",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "소비자물가 조사에 AI 구독료·마라탕 포함…USB·고사리는 빠져",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292635.html",
+     "time": "2026-12-19 09:00"
+    },
+    {
+     "source": "SBS",
+     "title": "마라탕 넣고 고사리 빼고…소비자물가 품목 개편",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900146&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-18 22:13"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "소비자물가에 AI 구독료·마라탕 추가…전월세 가중치 확대",
+     "link": "https://www.yna.co.kr/view/AKR20261218059000002",
+     "time": "2026-12-18 12:00"
+    }
+   ],
+   "id": "20261219-37"
+  },
+  {
+   "title": "위례∼과천선·충청권 광역급행철도 본격 추진…8.5조원 규모(종합)",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-19 09:00",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "위례~과천선·충청권 CTX 본격 추진…일반국민도 투자 가능",
+     "link": "https://www.khan.co.kr/article/202612181700001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-19 09:00"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "위례∼과천선·충청권 광역급행철도 본격 추진…8.5조원 규모(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261218130251002",
+     "time": "2026-12-18 17:35"
+    },
+    {
+     "source": "동아일보",
+     "title": "위례~과천선·충청권 광역급행철도 민자사업으로 본격 추진",
+     "link": "https://www.donga.com/news/Economy/article/all/20261218/135226035/1",
+     "time": "2026-12-18 17:12"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "위례∼과천선·충청권 광역급행철도 본격 추진…8.5조원 규모",
+     "link": "https://www.yna.co.kr/view/AKR20261218130200002",
+     "time": "2026-12-18 17:00"
+    }
+   ],
+   "id": "20261219-38"
+  },
+  {
+   "title": "현대차그룹, 새만금 AI 데이터센터 사업비 10조원으로 늘린다",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "동아일보",
+    "한국경제"
+   ],
+   "latest": "2026-12-19 09:00",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "현대차그룹, 새만금 AI 데이터센터 사업비 10조원으로 늘린다",
+     "link": "https://www.khan.co.kr/article/202612181117001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-19 09:00"
+    },
+    {
+     "source": "동아일보",
+     "title": "새만금 AI 데이터센터 내년 3월 착공…자율주행·로봇 기술 거점으로 육성",
+     "link": "https://www.donga.com/news/Economy/article/all/20261218/135228267/1",
+     "time": "2026-12-18 20:14"
+    },
+    {
+     "source": "한국경제",
+     "title": "현대차그룹, 새만금 AIDC에 10조",
+     "link": "https://www.hankyung.com/article/2026121895611",
+     "time": "2026-12-18 17:49"
+    }
+   ],
+   "id": "20261219-39"
   }
  ]
 }
