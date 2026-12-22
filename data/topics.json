@@ -1,77 +1,7 @@
 {
- "made_at": "2026-12-21 00:02",
- "article_count": 1423,
+ "made_at": "2026-12-22 02:29",
+ "article_count": 1373,
  "topics": [
-  {
-   "title": "서울 전역·경기 12개 지역 토허구역 재지정…6개월 연장",
-   "media_count": 6,
-   "media": [
-    "SBS",
-    "경향신문",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "latest": "2026-12-21 09:02",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "서울·경기 토지거래허가구역 6개월 더 연장…규제지역도 유지",
-     "link": "https://www.hani.co.kr/arti/economy/property/1292640.html",
-     "time": "2026-12-21 09:02"
-    },
-    {
-     "source": "경향신문",
-     "title": "서울 전역 토지거래허가구역 ‘반년’ 연장…1년 아닌 6개월인 이유는?",
-     "link": "https://www.khan.co.kr/article/202612181406001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-20 08:39"
-    },
-    {
-     "source": "동아일보",
-     "title": "서울 전역-경기 12곳 토허구역 6개월 연장",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135228737/2",
-     "time": "2026-12-19 01:40"
-    },
-    {
-     "source": "SBS",
-     "title": "서울 전역·경기 12개 지역 토허구역 재지정…6개월 연장",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899574&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-18 17:27"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "서울 전역·경기 12개 지역 토허구역 재지정…6개월 연장(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261218107100003",
-     "time": "2026-12-18 14:27"
-    },
-    {
-     "source": "뉴시스",
-     "title": "서울 전역·경기 12개 지역 토지거래허가구역 6개월 연장",
-     "link": "https://www.newsis.com/view/NISX20261218_0003915084",
-     "time": "2026-12-18 14:17"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "[2보] 서울 전역·경기 12개 지역 토허구역 지정 6개월 연장",
-     "link": "https://www.yna.co.kr/view/AKR20261218101751003",
-     "time": "2026-12-18 14:07"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "[1보] 서울 전역·경기 12개 지역 토지거래허가구역 6개월 연장",
-     "link": "https://www.yna.co.kr/view/AKR20261218101700003",
-     "time": "2026-12-18 14:02"
-    },
-    {
-     "source": "뉴시스",
-     "title": "[속보]서울 전역·경기 12곳 토허제 6개월 연장…현행 유지",
-     "link": "https://www.newsis.com/view/NISX20261218_0003915057",
-     "time": "2026-12-18 14:02"
-    }
-   ],
-   "id": "20261221-01"
-  },
   {
    "title": "실업급여 수급자 3명 중 1명이 60세 이상…17년 새 7배 육박",
    "media_count": 6,
@@ -122,123 +52,148 @@
      "time": "2026-12-20 05:43"
     }
    ],
-   "id": "20261221-02"
+   "id": "20261222-01"
   },
   {
-   "title": "정부, 대미투자 1호에 76억달러 추가 송금",
+   "title": "고금리에 회사채 시장 위축…기업 60% “발행 여건 악화”",
    "media_count": 5,
    "media": [
-    "동아일보",
+    "경향신문",
     "매일경제",
     "연합뉴스",
     "한겨레",
     "한국경제"
    ],
-   "latest": "2026-12-20 08:39",
+   "latest": "2026-12-21 09:02",
    "items": [
     {
      "source": "한겨레",
-     "title": "정부, 텍사스주 대미투자 프로젝트에 76억달러 추가 송금",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292608.html",
-     "time": "2026-12-20 08:39"
-    },
-    {
-     "source": "동아일보",
-     "title": "정부, 대미투자 1호에 76억달러 더 보낸다",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135228863/2",
-     "time": "2026-12-19 01:40"
-    },
-    {
-     "source": "매일경제",
-     "title": "[속보] 정부, 대미투자 1호 프로젝트에 76억달러 추가송금 결정",
-     "link": "https://www.mk.co.kr/news/economy/12237636",
-     "time": "2026-12-18 20:05"
-    },
-    {
-     "source": "한국경제",
-     "title": "정부, 대미투자 1호에 76억달러 추가 송금",
-     "link": "https://www.hankyung.com/article/2026121895491",
-     "time": "2026-12-18 17:39"
-    },
-    {
-     "source": "동아일보",
-     "title": "정부, 대미투자 1호에 76억 달러 추가 송금…누적 100억 달러",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135225294/1",
-     "time": "2026-12-18 16:12"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "정부, 대미투자 1호에 76억달러 추가 송금…총 100억달러(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261218074151002",
-     "time": "2026-12-18 11:35"
-    }
-   ],
-   "id": "20261221-03"
-  },
-  {
-   "title": "한수원 해킹… 직원 1만7000명 정보 유출",
-   "media_count": 5,
-   "media": [
-    "SBS",
-    "경향신문",
-    "동아일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "latest": "2026-12-21 04:30",
-   "items": [
-    {
-     "source": "동아일보",
-     "title": "한수원 해킹… 직원 1만7000명 정보 유출",
-     "link": "https://www.donga.com/news/Society/article/all/20261220/135235253/2",
-     "time": "2026-12-21 04:30"
-    },
-    {
-     "source": "SBS",
-     "title": "한수원 직원 정보 유출…\"원전 제어망은 안 뚫려\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901698&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-20 23:18"
-    },
-    {
-     "source": "SBS",
-     "title": "상상인플러스저축은행 또 해킹…통장 비밀번호까지 유출",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899797&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-18 21:38"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "상상인플러스저축은행도 해킹…통장 비밀번호까지 유출",
-     "link": "https://www.yna.co.kr/view/AKR20261218119000002",
-     "time": "2026-12-18 15:15"
-    },
-    {
-     "source": "한겨레",
-     "title": "우리·SC제일은행도 뚫렸다…고객·직원 정보 1만4천건 유출",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1292459.html",
-     "time": "2026-12-18 09:02"
+     "title": "고금리에 회사채 발행도 양극화…A+ 이하 기업 67% “발행 여건 악화”",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292796.html",
+     "time": "2026-12-21 09:02"
     },
     {
      "source": "경향신문",
-     "title": "우리은행, 직원 등 1만4000건 정보 유출…SC제일은행도 해킹",
-     "link": "https://www.khan.co.kr/article/202612171416001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-18 09:02"
+     "title": "대한상의, “고금리에 회사채 시장 위축…기업 신용등급 따라 양극화 양상”",
+     "link": "https://www.khan.co.kr/article/202612201200031/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-21 09:02"
+    },
+    {
+     "source": "매일경제",
+     "title": "고금리에 회사채 시장 위축…기업 60% “발행 여건 악화”",
+     "link": "https://www.mk.co.kr/news/stock/12238504",
+     "time": "2026-12-20 21:00"
+    },
+    {
+     "source": "한국경제",
+     "title": "기업 60% \"회사채 발행 어려워졌다\"",
+     "link": "https://www.hankyung.com/article/2026122012971",
+     "time": "2026-12-20 18:27"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "고금리에 얼어붙은 회사채 시장…기업 60% \"발행여건 어려워져\"",
+     "link": "https://www.yna.co.kr/view/AKR20261220013400003",
+     "time": "2026-12-20 12:00"
+    }
+   ],
+   "id": "20261222-02"
+  },
+  {
+   "title": "통폐합 공공기관 직원, 2년간 480만원 특별수당 받는다",
+   "media_count": 5,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "동아일보",
+    "매일경제",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-22 11:29",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "통폐합 공공기관 직원, 2년간 480만원 특별수당 받는다",
+     "link": "https://www.khan.co.kr/article/202612211738001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-22 11:29"
     },
     {
      "source": "동아일보",
-     "title": "우리銀도 해킹에 1만3000명 정보 유출… 4대은행 다 뚫렸다",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135222655/2",
-     "time": "2026-12-18 04:30"
+     "title": "정부, 통폐합 공공기관 직원에 2년간 480만원 특별수당",
+     "link": "https://www.donga.com/news/Economy/article/all/20261221/135235929/1",
+     "time": "2026-12-21 08:41"
+    },
+    {
+     "source": "뉴시스",
+     "title": "정부, 통폐합 공공기관 직원에 2년간 480만원 특별수당",
+     "link": "https://www.newsis.com/view/NISX20261221_0003916786",
+     "time": "2026-12-21 08:30"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "정부 \"통폐합 공공기관 직원에 2년간 480만원 특별수당\"",
+     "link": "https://www.yna.co.kr/view/AKR20261221009800002",
+     "time": "2026-12-21 07:25"
+    },
+    {
+     "source": "매일경제",
+     "title": "공공기관 통폐합 지지부진에 '직원에 480만원 수당' 당근책",
+     "link": "https://www.mk.co.kr/news/economy/12238762",
+     "time": "2026-12-21 02:38"
+    },
+    {
+     "source": "매일경제",
+     "title": "[단독] “통폐합 협조하면 480만원”…정부, 공공기관 직원에 ‘현금 인센’",
+     "link": "https://www.mk.co.kr/news/economy/12238720",
+     "time": "2026-12-21 02:29"
     }
    ],
-   "id": "20261221-04"
+   "id": "20261222-03"
+  },
+  {
+   "title": "새해 은행 대출 숨통 트일 듯…규제 유지에도 한도 재설정",
+   "media_count": 4,
+   "media": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "latest": "2026-12-21 00:30",
+   "items": [
+    {
+     "source": "동아일보",
+     "title": "새해 은행 대출 숨통 트일 듯… 올해 한도 남고 내년 재설정",
+     "link": "https://www.donga.com/news/Economy/article/all/20261220/135234098/2",
+     "time": "2026-12-21 00:30"
+    },
+    {
+     "source": "SBS",
+     "title": "새해 은행 대출 숨통 트일 듯…규제 유지에도 한도 재설정",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901302&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-20 09:55"
+    },
+    {
+     "source": "한국경제",
+     "title": "은행 대출 빗장 풀리나…새해 대출 한도 리셋 실수요자 '숨통'",
+     "link": "https://www.hankyung.com/article/2026122006017",
+     "time": "2026-12-20 07:11"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "새해 은행 대출 숨통 트일 듯…규제 유지에도 한도 재설정",
+     "link": "https://www.yna.co.kr/view/AKR20261219058200002",
+     "time": "2026-12-20 06:33"
+    }
+   ],
+   "id": "20261222-04"
   },
   {
    "title": "한은 노조, 지방 이전 반대 집회…정부·여당에 ‘공개 토론’ 제안",
-   "media_count": 5,
+   "media_count": 4,
    "media": [
     "SBS",
     "경향신문",
-    "동아일보",
     "연합뉴스",
     "한겨레"
    ],
@@ -285,274 +240,9 @@
      "title": "한은 노조, 정부·여당에 \"지방 이전 공개 토론 촉구\"",
      "link": "https://www.yna.co.kr/view/AKR20261219050600002",
      "time": "2026-12-19 16:28"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "한은 대구경북본부에도 '졸속 이전 반대' 현수막·근조화환",
-     "link": "https://www.yna.co.kr/view/AKR20261218138700053",
-     "time": "2026-12-18 16:32"
-    },
-    {
-     "source": "한겨레",
-     "title": "한은 총재·노조 이어 부서장들도 지방 이전 반발…“대외신인도 부정적 영향”",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292422.html",
-     "time": "2026-12-18 09:02"
-    },
-    {
-     "source": "경향신문",
-     "title": "한은 노조, 지방 이전 가능성에 파업 찬반 투표 추진",
-     "link": "https://www.khan.co.kr/article/202612171329001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-18 09:02"
-    },
-    {
-     "source": "동아일보",
-     "title": "한은 노조 “지방 이전 중단하라” 파업 예고… 與 “전쟁 거론, 선 넘어”",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135222371/2",
-     "time": "2026-12-18 04:30"
     }
    ],
-   "id": "20261221-05"
-  },
-  {
-   "title": "고금리에 회사채 시장 위축…기업 60% “발행 여건 악화”",
-   "media_count": 5,
-   "media": [
-    "경향신문",
-    "매일경제",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "latest": "2026-12-21 09:02",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "고금리에 회사채 발행도 양극화…A+ 이하 기업 67% “발행 여건 악화”",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292796.html",
-     "time": "2026-12-21 09:02"
-    },
-    {
-     "source": "경향신문",
-     "title": "대한상의, “고금리에 회사채 시장 위축…기업 신용등급 따라 양극화 양상”",
-     "link": "https://www.khan.co.kr/article/202612201200031/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-21 09:02"
-    },
-    {
-     "source": "매일경제",
-     "title": "고금리에 회사채 시장 위축…기업 60% “발행 여건 악화”",
-     "link": "https://www.mk.co.kr/news/stock/12238504",
-     "time": "2026-12-20 21:00"
-    },
-    {
-     "source": "한국경제",
-     "title": "기업 60% \"회사채 발행 어려워졌다\"",
-     "link": "https://www.hankyung.com/article/2026122012971",
-     "time": "2026-12-20 18:27"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "고금리에 얼어붙은 회사채 시장…기업 60% \"발행여건 어려워져\"",
-     "link": "https://www.yna.co.kr/view/AKR20261220013400003",
-     "time": "2026-12-20 12:00"
-    }
-   ],
-   "id": "20261221-06"
-  },
-  {
-   "title": "인천 제물포구 산업위기 선제대응지역 지정…철강산업 위기 확산 방지",
-   "media_count": 4,
-   "media": [
-    "뉴시스",
-    "매일경제",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "latest": "2026-12-19 02:54",
-   "items": [
-    {
-     "source": "매일경제",
-     "title": "인천 제물포구 '산업위기 선제대응지역' 지정",
-     "link": "https://www.mk.co.kr/news/economy/12238039",
-     "time": "2026-12-19 02:54"
-    },
-    {
-     "source": "한국경제",
-     "title": "위기의 철강산업…인천 제물포구 '산업위기선제대응지역' 지정",
-     "link": "https://www.hankyung.com/article/202612189536i",
-     "time": "2026-12-18 17:36"
-    },
-    {
-     "source": "뉴시스",
-     "title": "인천 제물포구 산업위기 선제대응지역 지정…철강산업 위기 확산 방지",
-     "link": "https://www.newsis.com/view/NISX20261218_0003915557",
-     "time": "2026-12-18 17:13"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "철강기업 밀집한 인천 제물포구, 산업위기 선제대응지역 지정",
-     "link": "https://www.yna.co.kr/view/AKR20261218141500065",
-     "time": "2026-12-18 16:39"
-    }
-   ],
-   "id": "20261221-07"
-  },
-  {
-   "title": "재경부 차관 “한은 파업 거론, 과해…법상 부여된 책무 다해야”",
-   "media_count": 4,
-   "media": [
-    "SBS",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "latest": "2026-12-20 08:39",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "재경부 차관 “한은 파업 거론, 과해…법상 부여된 책무 다해야”",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292627.html",
-     "time": "2026-12-20 08:39"
-    },
-    {
-     "source": "한국경제",
-     "title": "\"한은, 결정된 것 없는데 파업 거론 과해\"",
-     "link": "https://www.hankyung.com/article/2026121894661",
-     "time": "2026-12-18 17:29"
-    },
-    {
-     "source": "SBS",
-     "title": "여당 이어 재경부도 한은 공개 비판…\"파업 거론 과해\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899618&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-18 14:33"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "재경차관, 한은 지방이전 반발에 \"파업 거론 과해\"",
-     "link": "https://www.yna.co.kr/view/AKR20261218085400002",
-     "time": "2026-12-18 14:00"
-    }
-   ],
-   "id": "20261221-08"
-  },
-  {
-   "title": "새해 은행 대출 숨통 트일 듯…규제 유지에도 한도 재설정",
-   "media_count": 4,
-   "media": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "latest": "2026-12-21 00:30",
-   "items": [
-    {
-     "source": "동아일보",
-     "title": "새해 은행 대출 숨통 트일 듯… 올해 한도 남고 내년 재설정",
-     "link": "https://www.donga.com/news/Economy/article/all/20261220/135234098/2",
-     "time": "2026-12-21 00:30"
-    },
-    {
-     "source": "SBS",
-     "title": "새해 은행 대출 숨통 트일 듯…규제 유지에도 한도 재설정",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901302&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-20 09:55"
-    },
-    {
-     "source": "한국경제",
-     "title": "은행 대출 빗장 풀리나…새해 대출 한도 리셋 실수요자 '숨통'",
-     "link": "https://www.hankyung.com/article/2026122006017",
-     "time": "2026-12-20 07:11"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "새해 은행 대출 숨통 트일 듯…규제 유지에도 한도 재설정",
-     "link": "https://www.yna.co.kr/view/AKR20261219058200002",
-     "time": "2026-12-20 06:33"
-    }
-   ],
-   "id": "20261221-09"
-  },
-  {
-   "title": "정부, 통폐합 공공기관 직원에 2년간 480만원 특별수당",
-   "media_count": 4,
-   "media": [
-    "뉴시스",
-    "동아일보",
-    "매일경제",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-21 08:41",
-   "items": [
-    {
-     "source": "동아일보",
-     "title": "정부, 통폐합 공공기관 직원에 2년간 480만원 특별수당",
-     "link": "https://www.donga.com/news/Economy/article/all/20261221/135235929/1",
-     "time": "2026-12-21 08:41"
-    },
-    {
-     "source": "뉴시스",
-     "title": "정부, 통폐합 공공기관 직원에 2년간 480만원 특별수당",
-     "link": "https://www.newsis.com/view/NISX20261221_0003916786",
-     "time": "2026-12-21 08:30"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "정부 \"통폐합 공공기관 직원에 2년간 480만원 특별수당\"",
-     "link": "https://www.yna.co.kr/view/AKR20261221009800002",
-     "time": "2026-12-21 07:25"
-    },
-    {
-     "source": "매일경제",
-     "title": "공공기관 통폐합 지지부진에 '직원에 480만원 수당' 당근책",
-     "link": "https://www.mk.co.kr/news/economy/12238762",
-     "time": "2026-12-21 02:38"
-    },
-    {
-     "source": "매일경제",
-     "title": "[단독] “통폐합 협조하면 480만원”…정부, 공공기관 직원에 ‘현금 인센’",
-     "link": "https://www.mk.co.kr/news/economy/12238720",
-     "time": "2026-12-21 02:29"
-    }
-   ],
-   "id": "20261221-10"
-  },
-  {
-   "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
-   "media_count": 4,
-   "media": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "latest": "2026-12-21 09:02",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "기름값 31주째 하락세…서울 휘발유 5주 연속 1800원대",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292739.html",
-     "time": "2026-12-21 09:02"
-    },
-    {
-     "source": "동아일보",
-     "title": "휘발유 가격 31주 연속 하락",
-     "link": "https://www.donga.com/news/Economy/article/all/20261220/135234096/2",
-     "time": "2026-12-21 00:30"
-    },
-    {
-     "source": "SBS",
-     "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900538&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-19 09:14"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
-     "link": "https://www.yna.co.kr/view/AKR20261218153700003",
-     "time": "2026-12-19 06:00"
-    }
-   ],
-   "id": "20261221-11"
+   "id": "20261222-05"
   },
   {
    "title": "내년에도 실손보험료 8∼9% 오른다…자동차보험도 인상 추진",
@@ -596,224 +286,51 @@
      "time": "2026-12-20 07:13"
     }
    ],
-   "id": "20261221-12"
+   "id": "20261222-06"
   },
   {
-   "title": "현대건설, 파푸아뉴기니서 2조원 규모 ‘LNG 플랜트’ 수주",
+   "title": "내년 1분기 전기요금 동결…연료비 조정단가 19분기째 ‘+5원’ 유지",
    "media_count": 4,
    "media": [
-    "경향신문",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-21 09:02",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "현대건설, 파푸아뉴기니서 2조원 규모 ‘LNG 플랜트’ 수주",
-     "link": "https://www.khan.co.kr/article/202612202106005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-21 09:02"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "현대건설, 파푸아뉴기니 LNG 프로젝트 수주…계약액 2.1조원(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261220019851003",
-     "time": "2026-12-20 11:28"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "현대건설, 파푸아뉴기니 LNG 프로젝트 수주…계약액 약 1조원",
-     "link": "https://www.yna.co.kr/view/AKR20261220019800003",
-     "time": "2026-12-20 10:25"
-    },
-    {
-     "source": "뉴시스",
-     "title": "현대건설, 파푸아뉴기니서 LNG 플랜트 수주…연 600만t 생산시설 건설",
-     "link": "https://www.newsis.com/view/NISX20261220_0003916225",
-     "time": "2026-12-20 10:22"
-    },
-    {
-     "source": "동아일보",
-     "title": "대우건설, 파푸아뉴기니서 3.2조 원 규모 LNG 플랜트 단독 수주… 기본설계 4년 만에 본계약",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135225936/1",
-     "time": "2026-12-18 15:06"
-    },
-    {
-     "source": "뉴시스",
-     "title": "대우건설, 3조2천억원 규모 파푸아뉴기니 LNG 플랜트 수주",
-     "link": "https://www.newsis.com/view/NISX20261218_0003914854",
-     "time": "2026-12-18 11:39"
-    }
-   ],
-   "id": "20261221-13"
-  },
-  {
-   "title": "정부, 대미투자 1호 프로젝트에 76억 달러 추가송금 결정",
-   "media_count": 3,
-   "media": [
     "SBS",
-    "뉴시스",
-    "매일경제"
-   ],
-   "latest": "2026-12-19 02:54",
-   "items": [
-    {
-     "source": "매일경제",
-     "title": "정부, 대미투자 1호 76억불 추가송금",
-     "link": "https://www.mk.co.kr/news/economy/12238041",
-     "time": "2026-12-19 02:54"
-    },
-    {
-     "source": "SBS",
-     "title": "정부, 대미투자 1호 프로젝트에 76억 달러 추가송금 결정",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899295&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-18 11:29"
-    },
-    {
-     "source": "뉴시스",
-     "title": "[속보] 정부, 대미투자 1호 프로젝트에 76억弗 추가송금 의결",
-     "link": "https://www.newsis.com/view/NISX20261218_0003914769",
-     "time": "2026-12-18 11:04"
-    }
-   ],
-   "id": "20261221-14"
-  },
-  {
-   "title": "HD현대, 필리핀 조선소서 첫 선박 건조…해외 생산기지 확대",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "동아일보",
-    "한겨레"
-   ],
-   "latest": "2026-12-19 09:00",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "HD현대, 필리핀서 첫 선박 건조",
-     "link": "https://www.khan.co.kr/article/202612172022035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-19 09:00"
-    },
-    {
-     "source": "동아일보",
-     "title": "함선 뚫고 잠수함·상선까지…HD현대, 페루서 해외 조선·방산 공동 건조 새 역사",
-     "link": "https://www.donga.com/news/K-TECH Global Leaders/article/all/20261218/135227936/1",
-     "time": "2026-12-18 18:17"
-    },
-    {
-     "source": "한겨레",
-     "title": "HD현대, 필리핀 조선소서 첫 선박 건조…해외 생산기지 확대",
-     "link": "https://www.hani.co.kr/arti/economy/marketing/1292453.html",
-     "time": "2026-12-18 09:02"
-    },
-    {
-     "source": "경향신문",
-     "title": "HD현대, 필리핀 조선소 첫 선박 건조",
-     "link": "https://www.khan.co.kr/article/202612171445011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-18 09:02"
-    },
-    {
-     "source": "동아일보",
-     "title": "HD현대, 필리핀 조선소서 선박 첫 건조",
-     "link": "https://www.donga.com/news/Economy/article/all/20261217/135221467/2",
-     "time": "2026-12-18 00:30"
-    }
-   ],
-   "id": "20261221-15"
-  },
-  {
-   "title": "11월 외국인 국내 주식 20조원 순매도···3개월 연속 ‘팔자’",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-20 08:39",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "11월 외국인 국내 주식 20조원 순매도···3개월 연속 ‘팔자’",
-     "link": "https://www.khan.co.kr/article/202612180741001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-20 08:39"
-    },
-    {
-     "source": "동아일보",
-     "title": "외국인 석 달째 ‘셀 코리아’…지난달 국내 주식 20조 순매도",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135223257/1",
-     "time": "2026-12-18 07:29"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "외국인, 11월 국내 주식 20조원 가까이 팔았다…3개월째 순매도",
-     "link": "https://www.yna.co.kr/view/AKR20261217176200002",
-     "time": "2026-12-18 06:00"
-    }
-   ],
-   "id": "20261221-16"
-  },
-  {
-   "title": "뉴욕증시, 이틀째 상승…엔비디아 12% 급등에 나스닥 4.1%↑",
-   "media_count": 3,
-   "media": [
     "경향신문",
     "뉴시스",
     "동아일보"
    ],
-   "latest": "2026-12-20 08:39",
+   "latest": "2026-12-22 11:29",
    "items": [
     {
      "source": "경향신문",
-     "title": "AI 투자 우려 완화에 나스닥 4.1% 상승···엔비디아 11.9%&#8593;",
-     "link": "https://www.khan.co.kr/article/202612180725021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-20 08:39"
+     "title": "내년 1분기 전기요금 사실상 동결…‘연료비 조정단가’ 인상 가능할까?",
+     "link": "https://www.khan.co.kr/article/202612211608001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-22 11:29"
+    },
+    {
+     "source": "SBS",
+     "title": "내년 1분기 전기요금…현재 수준으로 동결",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008904042&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-22 10:28"
+    },
+    {
+     "source": "SBS",
+     "title": "내년 1분기 전기요금 동결…연료비 조정단가 '+5원' 유지",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902022&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-21 08:47"
     },
     {
      "source": "동아일보",
-     "title": "뉴욕증시, 이틀째 상승…엔비디아 12% 급등에 나스닥 4.1%↑",
-     "link": "https://www.donga.com/news/Inter/article/all/20261218/135223141/1",
-     "time": "2026-12-18 06:29"
+     "title": "내년 1분기 전기요금 동결…연료비 조정단가 19분기째 ‘+5원’ 유지",
+     "link": "https://www.donga.com/news/Economy/article/all/20261221/135235832/1",
+     "time": "2026-12-21 08:16"
     },
     {
      "source": "뉴시스",
-     "title": "뉴욕증시, 이틀째 상승…엔비디아 12% 급등에 나스닥 4.1%↑",
-     "link": "https://www.newsis.com/view/NISX20261218_0003914160",
-     "time": "2026-12-18 06:22"
+     "title": "내년 1분기 전기요금 동결…연료비 조정단가 19분기째 '+5원' 유지",
+     "link": "https://www.newsis.com/view/NISX20261221_0003916747",
+     "time": "2026-12-21 08:10"
     }
    ],
-   "id": "20261221-17"
-  },
-  {
-   "title": "현대차그룹, 새만금 AI 데이터센터 사업비 10조원으로 늘린다",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "동아일보",
-    "한국경제"
-   ],
-   "latest": "2026-12-20 08:39",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "현대차그룹, 새만금 AI 데이터센터 사업비 10조원으로 늘린다",
-     "link": "https://www.khan.co.kr/article/202612181117001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-20 08:39"
-    },
-    {
-     "source": "동아일보",
-     "title": "새만금 AI 데이터센터 내년 3월 착공…자율주행·로봇 기술 거점으로 육성",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135228267/1",
-     "time": "2026-12-18 20:14"
-    },
-    {
-     "source": "한국경제",
-     "title": "현대차그룹, 새만금 AIDC에 10조",
-     "link": "https://www.hankyung.com/article/2026121895611",
-     "time": "2026-12-18 17:49"
-    }
-   ],
-   "id": "20261221-18"
+   "id": "20261222-07"
   },
   {
    "title": "사다리차 비용 대리점에 떠넘긴 일룸…공정위 시정명령",
@@ -844,41 +361,10 @@
      "time": "2026-12-20 12:00"
     }
    ],
-   "id": "20261221-19"
+   "id": "20261222-08"
   },
   {
-   "title": "내년 1분기 전기요금 동결…연료비 조정단가 19분기째 ‘+5원’ 유지",
-   "media_count": 3,
-   "media": [
-    "SBS",
-    "뉴시스",
-    "동아일보"
-   ],
-   "latest": "2026-12-21 08:47",
-   "items": [
-    {
-     "source": "SBS",
-     "title": "내년 1분기 전기요금 동결…연료비 조정단가 '+5원' 유지",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902022&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-21 08:47"
-    },
-    {
-     "source": "동아일보",
-     "title": "내년 1분기 전기요금 동결…연료비 조정단가 19분기째 ‘+5원’ 유지",
-     "link": "https://www.donga.com/news/Economy/article/all/20261221/135235832/1",
-     "time": "2026-12-21 08:16"
-    },
-    {
-     "source": "뉴시스",
-     "title": "내년 1분기 전기요금 동결…연료비 조정단가 19분기째 '+5원' 유지",
-     "link": "https://www.newsis.com/view/NISX20261221_0003916747",
-     "time": "2026-12-21 08:10"
-    }
-   ],
-   "id": "20261221-20"
-  },
-  {
-   "title": "소비자물가 조사에 AI 구독료·마라탕 포함…USB·고사리는 빠져",
+   "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
    "media_count": 3,
    "media": [
     "SBS",
@@ -889,92 +375,24 @@
    "items": [
     {
      "source": "한겨레",
-     "title": "소비자물가 조사에 AI 구독료·마라탕 포함…USB·고사리는 빠져",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292635.html",
+     "title": "기름값 31주째 하락세…서울 휘발유 5주 연속 1800원대",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292739.html",
      "time": "2026-12-21 09:02"
     },
     {
      "source": "SBS",
-     "title": "마라탕 넣고 고사리 빼고…소비자물가 품목 개편",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900146&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-18 22:13"
+     "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900538&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-19 09:14"
     },
     {
      "source": "연합뉴스",
-     "title": "소비자물가에 AI 구독료·마라탕 추가…전월세 가중치 확대",
-     "link": "https://www.yna.co.kr/view/AKR20261218059000002",
-     "time": "2026-12-18 12:00"
+     "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
+     "link": "https://www.yna.co.kr/view/AKR20261218153700003",
+     "time": "2026-12-19 06:00"
     }
    ],
-   "id": "20261221-21"
-  },
-  {
-   "title": "‘이전 논란’ 한국은행···세종시장 “한국은행 본점도 세종으로”",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "매일경제",
-    "한국경제"
-   ],
-   "latest": "2026-12-21 09:02",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "‘이전 논란’ 한국은행···세종시장 “한국은행 본점도 세종으로”",
-     "link": "https://www.khan.co.kr/article/202612181719001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-21 09:02"
-    },
-    {
-     "source": "매일경제",
-     "title": "‘한국은행 지방 이전 논란’에 입장 밝힌 BIS…“정치적 간섭 없어야”",
-     "link": "https://www.mk.co.kr/news/politics/12238380",
-     "time": "2026-12-20 00:46"
-    },
-    {
-     "source": "한국경제",
-     "title": "[포토] \"본점 지방 이전 결사반대\"…거리로 나선 한국은행 노조",
-     "link": "https://www.hankyung.com/article/202612189225i",
-     "time": "2026-12-18 16:06"
-    }
-   ],
-   "id": "20261221-22"
-  },
-  {
-   "title": "위례∼과천선·충청권 광역급행철도 본격 추진…8.5조원 규모(종합)",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-21 09:02",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "위례~과천선·충청권 CTX 본격 추진…일반국민도 투자 가능",
-     "link": "https://www.khan.co.kr/article/202612181700001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-21 09:02"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "위례∼과천선·충청권 광역급행철도 본격 추진…8.5조원 규모(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261218130251002",
-     "time": "2026-12-18 17:35"
-    },
-    {
-     "source": "동아일보",
-     "title": "위례~과천선·충청권 광역급행철도 민자사업으로 본격 추진",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135226035/1",
-     "time": "2026-12-18 17:12"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "위례∼과천선·충청권 광역급행철도 본격 추진…8.5조원 규모",
-     "link": "https://www.yna.co.kr/view/AKR20261218130200002",
-     "time": "2026-12-18 17:00"
-    }
-   ],
-   "id": "20261221-23"
+   "id": "20261222-09"
   },
   {
    "title": "현대차, 내년 승용 전 차종에 원격 진단 확대…정비 대기 줄인다",
@@ -1011,7 +429,7 @@
      "time": "2026-12-21 00:30"
     }
    ],
-   "id": "20261221-24"
+   "id": "20261222-10"
   },
   {
    "title": "금감원, 증권사 '포모' 자극에 제동…추종매매 방지",
@@ -1042,66 +460,159 @@
      "time": "2026-12-20 12:00"
     }
    ],
-   "id": "20261221-25"
+   "id": "20261222-11"
   },
   {
-   "title": "‘법정관리’ 농기계 1위 대동, 1조 규모 익스포저…“무리한 AI 도입” 부담",
-   "media_count": 3,
-   "media": [
-    "동아일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "latest": "2026-12-21 09:02",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "‘법정관리’ 농기계 1위 대동, 1조 규모 익스포저…“무리한 AI 도입” 부담",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1292782.html",
-     "time": "2026-12-21 09:02"
-    },
-    {
-     "source": "동아일보",
-     "title": "농기계 1위 기업 대동, 법원에 회생절차 신청",
-     "link": "https://www.donga.com/news/Economy/article/all/20261218/135227752/1",
-     "time": "2026-12-18 20:13"
-    },
-    {
-     "source": "한국경제",
-     "title": "농기계 1위 대동, 법정관리…'닥치고 AI'의 비극인가",
-     "link": "https://www.hankyung.com/article/2026121895641",
-     "time": "2026-12-18 17:44"
-    }
-   ],
-   "id": "20261221-26"
-  },
-  {
-   "title": "양양공항 국제선 3년 7개월 만에 재개…파라타항공, 상하이 주 2회 운항",
+   "title": "현대건설, 파푸아뉴기니 LNG 프로젝트 수주…계약액 2.1조원(종합)",
    "media_count": 3,
    "media": [
     "경향신문",
     "뉴시스",
-    "동아일보"
+    "연합뉴스"
    ],
    "latest": "2026-12-21 09:02",
    "items": [
+    {
+     "source": "경향신문",
+     "title": "현대건설, 파푸아뉴기니서 2조원 규모 ‘LNG 플랜트’ 수주",
+     "link": "https://www.khan.co.kr/article/202612202106005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-21 09:02"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "현대건설, 파푸아뉴기니 LNG 프로젝트 수주…계약액 2.1조원(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261220019851003",
+     "time": "2026-12-20 11:28"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "현대건설, 파푸아뉴기니 LNG 프로젝트 수주…계약액 약 1조원",
+     "link": "https://www.yna.co.kr/view/AKR20261220019800003",
+     "time": "2026-12-20 10:25"
+    },
+    {
+     "source": "뉴시스",
+     "title": "현대건설, 파푸아뉴기니서 LNG 플랜트 수주…연 600만t 생산시설 건설",
+     "link": "https://www.newsis.com/view/NISX20261220_0003916225",
+     "time": "2026-12-20 10:22"
+    }
+   ],
+   "id": "20261222-12"
+  },
+  {
+   "title": "11월 서울 아파트 매매 26.7%↓…전·월세도 감소",
+   "media_count": 3,
+   "media": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-22 06:10",
+   "items": [
+    {
+     "source": "동아일보",
+     "title": "11월 서울 아파트 매매 26.7%↓…전·월세도 감소",
+     "link": "https://www.donga.com/news/Economy/article/all/20261222/135243425/1",
+     "time": "2026-12-22 06:10"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "11월 서울 아파트 거래 27% 급감…강남 상승세 둔화·동북권 강세",
+     "link": "https://www.yna.co.kr/view/AKR20261221165100004",
+     "time": "2026-12-22 06:00"
+    },
+    {
+     "source": "뉴시스",
+     "title": "11월 서울 아파트 매매 26.7%↓…전·월세도 감소",
+     "link": "https://www.newsis.com/view/NISX20261221_0003918250",
+     "time": "2026-12-22 06:00"
+    }
+   ],
+   "id": "20261222-13"
+  },
+  {
+   "title": "수출입은행, LS전선 희토류 기반 부품 생산에 1500억 지원",
+   "media_count": 3,
+   "media": [
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "latest": "2026-12-22 10:33",
+   "items": [
+    {
+     "source": "동아일보",
+     "title": "수출입은행, LS전선 희토류 기반 부품 생산에 1500억 지원",
+     "link": "https://www.donga.com/news/Economy/article/all/20261222/135244979/1",
+     "time": "2026-12-22 10:33"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "수은, LS전선 희토류 기반 부품 생산에 1천500억원 지원",
+     "link": "https://www.yna.co.kr/view/AKR20261222034200002",
+     "time": "2026-12-22 08:55"
+    },
+    {
+     "source": "한국경제",
+     "title": "LS전선, 美 희토류 영구자석 공장 내년 착공",
+     "link": "https://www.hankyung.com/article/2026122136831",
+     "time": "2026-12-21 17:58"
+    }
+   ],
+   "id": "20261222-14"
+  },
+  {
+   "title": "GS건설·포스코이앤씨, 5719억 규모 필리핀 라구나호 도로공사 수주",
+   "media_count": 3,
+   "media": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-22 10:41",
+   "items": [
+    {
+     "source": "뉴시스",
+     "title": "GS건설·포스코이앤씨, 5719억 규모 필리핀 라구나호 도로공사 수주",
+     "link": "https://www.newsis.com/view/NISX20261222_0003918883",
+     "time": "2026-12-22 10:41"
+    },
+    {
+     "source": "동아일보",
+     "title": "“中 건설사 선점한 필리핀 국책사업 뚫었다”… GS건설·포스코이앤씨 5719억 원 수주",
+     "link": "https://www.donga.com/news/Economy/article/all/20261222/135244517/1",
+     "time": "2026-12-22 09:50"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "GS건설·포스코이앤씨, 필리핀 라구나호 도로 건설 공동 수주",
+     "link": "https://www.yna.co.kr/view/AKR20261222046200003",
+     "time": "2026-12-22 09:31"
+    }
+   ],
+   "id": "20261222-15"
+  },
+  {
+   "title": "국제선 개점 휴업 양양공항…3년7개월 만에 파라타 상하이 정기노선 띄운다",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "한겨레"
+   ],
+   "latest": "2026-12-22 11:29",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "국제선 개점 휴업 양양공항…3년7개월 만에 파라타 상하이 정기노선 띄운다",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1293098.html",
+     "time": "2026-12-22 11:29"
+    },
     {
      "source": "경향신문",
      "title": "양양공항, 3년7개월 만에 국제선 뜬다",
      "link": "https://www.khan.co.kr/article/202612202110005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
      "time": "2026-12-21 09:02"
-    },
-    {
-     "source": "경향신문",
-     "title": "양양공항 국제선 3년여만에 다시 열려···주 2회 상하이 노선 개통",
-     "link": "https://www.khan.co.kr/article/202612201347001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-21 09:02"
-    },
-    {
-     "source": "동아일보",
-     "title": "양양공항 3년만에 정기 국제선… 오늘부터 상하이로 週 2회 운항",
-     "link": "https://www.donga.com/news/Economy/article/all/20261220/135234882/2",
-     "time": "2026-12-21 04:30"
     },
     {
      "source": "뉴시스",
@@ -1110,7 +621,297 @@
      "time": "2026-12-20 11:00"
     }
    ],
-   "id": "20261221-27"
+   "id": "20261222-16"
+  },
+  {
+   "title": "‘일자리·서민금융·주거’에 50조 투입…3.9% 성장 전망에도 양극화 심화",
+   "media_count": 3,
+   "media": [
+    "뉴시스",
+    "동아일보",
+    "한겨레"
+   ],
+   "latest": "2026-12-22 11:29",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "‘일자리·서민금융·주거’에 50조 투입…3.9% 성장 전망에도 양극화 심화",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293087.html",
+     "time": "2026-12-22 11:29"
+    },
+    {
+     "source": "동아일보",
+     "title": "정부, 내년 3.9% 성장 전망…일자리·금융·주거에 50조원 투입",
+     "link": "https://www.donga.com/news/Economy/article/all/20261222/135245233/1",
+     "time": "2026-12-22 11:19"
+    },
+    {
+     "source": "뉴시스",
+     "title": "정부 \"내년 초 양극화 대응 청사진 공개…3.9%+α 성장 추진\"[일문일답]",
+     "link": "https://www.newsis.com/view/NISX20261222_0003918703",
+     "time": "2026-12-22 10:40"
+    },
+    {
+     "source": "뉴시스",
+     "title": "700만명에 일자리·금융·주거 지원…'3대 민생프로젝트' 50조 투입 [2027경제정책]",
+     "link": "https://www.newsis.com/view/NISX20261222_0003918421",
+     "time": "2026-12-22 10:30"
+    },
+    {
+     "source": "뉴시스",
+     "title": "[속보]정부, 내년 일자리·서민금융·주거에 50조 투입…700만명 혜택",
+     "link": "https://www.newsis.com/view/NISX20261222_0003918749",
+     "time": "2026-12-22 10:28"
+    }
+   ],
+   "id": "20261222-17"
+  },
+  {
+   "title": "코오롱그룹 회장에 이규호…4세 경영 체제로",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2026-12-22 11:29",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "코오롱그룹, ‘총수일가 4세’ 체제로…40대 이규호 회장 취임",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1293013.html",
+     "time": "2026-12-22 11:29"
+    },
+    {
+     "source": "경향신문",
+     "title": "코오롱그룹 회장에 이규호…4세 경영 체제로",
+     "link": "https://www.khan.co.kr/article/202612212027025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-22 11:29"
+    },
+    {
+     "source": "경향신문",
+     "title": "코오롱그룹, 총수 일가 4세 이규호 회장 체제 출범",
+     "link": "https://www.khan.co.kr/article/202612211553001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-22 11:29"
+    },
+    {
+     "source": "한국경제",
+     "title": "이규호 코오롱 회장, '오너 4세 경영' 개막",
+     "link": "https://www.hankyung.com/article/2026122136811",
+     "time": "2026-12-21 18:00"
+    }
+   ],
+   "id": "20261222-18"
+  },
+  {
+   "title": "기아, CES서 새 물류 로봇 공개…아틀라스도 제조업 넘어 물류로",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2026-12-22 11:29",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "기아, CES서 새 물류 로봇 공개…아틀라스도 제조업 넘어 물류로",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292924.html",
+     "time": "2026-12-22 11:29"
+    },
+    {
+     "source": "SBS",
+     "title": "기아, CES서 새 로봇 첫선…아틀라스 물류산업 진출 전략 공개",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903354&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-21 18:00"
+    },
+    {
+     "source": "한국경제",
+     "title": "현대차그룹, CES서 신형 물류 로봇 내놓는다",
+     "link": "https://www.hankyung.com/article/2026122136861",
+     "time": "2026-12-21 17:59"
+    }
+   ],
+   "id": "20261222-19"
+  },
+  {
+   "title": "구광모 “AI 시대, 반드시 잡아야 할 기회”…계열사·빅테크 협력 강조",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2026-12-22 11:29",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "구광모 “AI 시대, 반드시 잡아야 할 기회”…계열사·빅테크 협력 강조",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1292916.html",
+     "time": "2026-12-22 11:29"
+    },
+    {
+     "source": "경향신문",
+     "title": "구광모 LG 회장 “AI 시대는 우리가 준비해온 시간, 반드시 잡아야”",
+     "link": "https://www.khan.co.kr/article/202612212024035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-22 11:29"
+    },
+    {
+     "source": "한국경제",
+     "title": "구광모 \"AI는 반드시 잡아야 할 기회\"",
+     "link": "https://www.hankyung.com/article/2026122136871",
+     "time": "2026-12-21 18:00"
+    }
+   ],
+   "id": "20261222-20"
+  },
+  {
+   "title": "우리은행, 기업 대출 실행 10거래일서 6거래일로…AI 에이전트로 ‘업무 대전환’",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "매일경제",
+    "한국경제"
+   ],
+   "latest": "2026-12-22 11:29",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "우리은행, 기업 대출 실행 10거래일서 6거래일로…AI 에이전트로 ‘업무 대전환’",
+     "link": "https://www.khan.co.kr/article/202612212025005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-22 11:29"
+    },
+    {
+     "source": "경향신문",
+     "title": "우리은행, “기업 대출 실행 10거래일&#8594;6거래일로···인공지능 네이티브 은행으로”",
+     "link": "https://www.khan.co.kr/article/202612211639001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-22 11:29"
+    },
+    {
+     "source": "매일경제",
+     "title": "우리은행 AI 대전환 추진 … 업무 생산성 30% 향상 목표",
+     "link": "https://www.mk.co.kr/news/economy/12239556",
+     "time": "2026-12-22 02:39"
+    },
+    {
+     "source": "한국경제",
+     "title": "우리은행, AI 에이전트 250여개 도입한다",
+     "link": "https://www.hankyung.com/article/2026122138131",
+     "time": "2026-12-21 19:35"
+    },
+    {
+     "source": "한국경제",
+     "title": "우리은행 AI 에이전트 250개 도입한다…대출 심사기간 40% 단축",
+     "link": "https://www.hankyung.com/article/202612213623i",
+     "time": "2026-12-21 17:50"
+    }
+   ],
+   "id": "20261222-21"
+  },
+  {
+   "title": "美 의회, 대중 AI 반도체 수출통제 강화…中 빅테크·외국계 기업 영향은",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-22 11:29",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "미 대중 ‘반도체 규제 강화 5종’ 상원 통과···“동맹국도 이행 의무화” 한국 기업 불확실성 커지나",
+     "link": "https://www.khan.co.kr/article/202612211600021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-22 11:29"
+    },
+    {
+     "source": "뉴시스",
+     "title": "美 의회, 대중 AI 반도체 수출통제 강화…中 빅테크·외국계 기업 영향은",
+     "link": "https://www.newsis.com/view/NISX20261222_0003918715",
+     "time": "2026-12-22 10:39"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "[마켓뷰] 美 대중 반도체 수출규제 강화…국내증시 영향은",
+     "link": "https://www.yna.co.kr/view/AKR20261222024300008",
+     "time": "2026-12-22 08:12"
+    },
+    {
+     "source": "뉴시스",
+     "title": "美의회, 반도체 中수출통제 강화법안 처리…동맹국도 규제",
+     "link": "https://www.newsis.com/view/NISX20261222_0003918446",
+     "time": "2026-12-22 07:07"
+    }
+   ],
+   "id": "20261222-22"
+  },
+  {
+   "title": "농축산물·공산품 가격 하락에 생산자물가 4개월 만에 내려",
+   "media_count": 3,
+   "media": [
+    "동아일보",
+    "매일경제",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-22 16:21",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "농축산물·공산품 가격 하락에 생산자물가 4개월 만에 내려",
+     "link": "https://www.mk.co.kr/news/economy/12239913",
+     "time": "2026-12-22 16:21"
+    },
+    {
+     "source": "동아일보",
+     "title": "11월 생산자물가 0.4%↓…4개월 만에 하락 전환",
+     "link": "https://www.donga.com/news/Economy/article/all/20261222/135243431/1",
+     "time": "2026-12-22 06:10"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "생산자물가 4개월 만에 하락…한은 \"물가 상승 압력 여전\"",
+     "link": "https://www.yna.co.kr/view/AKR20261221149700002",
+     "time": "2026-12-22 06:00"
+    },
+    {
+     "source": "동아일보",
+     "title": "휘발유 가격 31주 연속 하락",
+     "link": "https://www.donga.com/news/Economy/article/all/20261220/135234096/2",
+     "time": "2026-12-21 00:30"
+    }
+   ],
+   "id": "20261222-23"
+  },
+  {
+   "title": "정부, 올해 3.8%·내년 3.9% 성장 제시…민생 회복에 50조원 투입",
+   "media_count": 3,
+   "media": [
+    "매일경제",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "latest": "2026-12-22 20:01",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "정부, 올해 3.8%·내년 3.9% 성장 제시…민생 회복에 50조원 투입",
+     "link": "https://www.mk.co.kr/news/economy/12240100",
+     "time": "2026-12-22 20:01"
+    },
+    {
+     "source": "한국경제",
+     "title": "정부, 민생 회복에 50조 투입…일자리 50만개 늘린다",
+     "link": "https://www.hankyung.com/article/2026122248417",
+     "time": "2026-12-22 10:47"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "정부, 내년 3.9% 성장 전망…민생 회복에 50조원 투입",
+     "link": "https://www.yna.co.kr/view/AKR20261222039100002",
+     "time": "2026-12-22 10:28"
+    }
+   ],
+   "id": "20261222-24"
   }
  ]
 }
