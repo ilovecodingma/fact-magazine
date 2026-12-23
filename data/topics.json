@@ -1,6 +1,6 @@
 {
- "made_at": "2026-12-22 02:29",
- "article_count": 1373,
+ "made_at": "2026-12-23 00:53",
+ "article_count": 1749,
  "topics": [
   {
    "title": "실업급여 수급자 3명 중 1명이 60세 이상…17년 새 7배 육박",
@@ -52,7 +52,7 @@
      "time": "2026-12-20 05:43"
     }
    ],
-   "id": "20261222-01"
+   "id": "20261223-01"
   },
   {
    "title": "고금리에 회사채 시장 위축…기업 60% “발행 여건 악화”",
@@ -97,7 +97,7 @@
      "time": "2026-12-20 12:00"
     }
    ],
-   "id": "20261222-02"
+   "id": "20261223-02"
   },
   {
    "title": "통폐합 공공기관 직원, 2년간 480만원 특별수당 받는다",
@@ -148,7 +148,289 @@
      "time": "2026-12-21 02:29"
     }
    ],
-   "id": "20261222-03"
+   "id": "20261223-03"
+  },
+  {
+   "title": "한은 노조, 지방 이전 반대 집회…정부·여당에 ‘공개 토론’ 제안",
+   "media_count": 5,
+   "media": [
+    "SBS",
+    "경향신문",
+    "뉴시스",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-23 09:32",
+   "items": [
+    {
+     "source": "연합뉴스",
+     "title": "한은 노조, 지방 이전에 반발…\"끝까지 투쟁\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223040800002",
+     "time": "2026-12-23 09:32"
+    },
+    {
+     "source": "SBS",
+     "title": "'지방 이전' 내일 발표…한은 둘러싼 3대 쟁점",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905360&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-23 08:09"
+    },
+    {
+     "source": "SBS",
+     "title": "'지방 이전' 오늘 발표…한은 \"포함되면 파업\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905645&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-23 06:20"
+    },
+    {
+     "source": "SBS",
+     "title": "'지방 이전' 오늘 발표…한은 둘러싼 3대 쟁점",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905545&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-23 05:07"
+    },
+    {
+     "source": "뉴시스",
+     "title": "재경부 \"한은 이익금 활용, 지방 이전과 무관…반대한 적도 없어\"",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919692",
+     "time": "2026-12-22 16:04"
+    },
+    {
+     "source": "경향신문",
+     "title": "‘한은 이익금, 서민금융 출연’ 타진한 정부…지방 이전 갈등 맞물려 독립성 논란 키워",
+     "link": "https://www.khan.co.kr/article/202612212026005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-22 11:29"
+    },
+    {
+     "source": "한겨레",
+     "title": "한은 노조, 지방 이전 반대 집회…정부·여당에 ‘공개 토론’ 제안",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292748.html",
+     "time": "2026-12-21 09:02"
+    },
+    {
+     "source": "경향신문",
+     "title": "한은 노조 “지방 이전 기습 발표하려 했나···정부·여당, 공개 토론하자”",
+     "link": "https://www.khan.co.kr/article/202612191635001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-21 09:02"
+    },
+    {
+     "source": "경향신문",
+     "title": "한은 지방 이전 놓고 찬반 논리 팽팽…핵심은 ‘효율성·독립성’ 여부",
+     "link": "https://www.khan.co.kr/article/202612210600061/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-21 09:02"
+    },
+    {
+     "source": "경향신문",
+     "title": "한은 이전 논란, 충분한 협의 없는 속도전이 반발 키웠다",
+     "link": "https://www.khan.co.kr/article/202612201703011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-21 09:02"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "'지방 이전 반대' 기업은행 노조, 내일 파업 결의대회 취소",
+     "link": "https://www.yna.co.kr/view/AKR20261220027400002",
+     "time": "2026-12-20 12:21"
+    },
+    {
+     "source": "경향신문",
+     "title": "재경부 제1차관도 “한은 지방 이전 공식 발표도 전에 파업 얘기···과하다”",
+     "link": "https://www.khan.co.kr/article/202612181400021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-20 08:39"
+    },
+    {
+     "source": "경향신문",
+     "title": "한은 직원들 연차 쓰고 청와대 집회···총재·부서장 이어 팀·부장까지 “지방 이전 추진 중단을”",
+     "link": "https://www.khan.co.kr/article/202612181057001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-20 08:39"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "[글로컬] 한은의 지방 이전 반발, 특권의식 표출 아닌지",
+     "link": "https://www.yna.co.kr/view/AKR20261219058600546",
+     "time": "2026-12-20 08:08"
+    }
+   ],
+   "id": "20261223-04"
+  },
+  {
+   "title": "‘일자리·서민금융·주거’에 50조 투입…3.9% 성장 전망에도 양극화 심화",
+   "media_count": 5,
+   "media": [
+    "뉴시스",
+    "동아일보",
+    "매일경제",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2026-12-23 09:53",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "‘일자리·서민금융·주거’에 50조 투입…3.9% 성장 전망에도 양극화 심화",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293087.html",
+     "time": "2026-12-23 09:53"
+    },
+    {
+     "source": "매일경제",
+     "title": "반도체로 번 돈, 50조 풀어 양극화 해소",
+     "link": "https://www.mk.co.kr/news/economy/12240627",
+     "time": "2026-12-23 02:45"
+    },
+    {
+     "source": "동아일보",
+     "title": "정부, 내년 3.9% 성장 전망…일자리·금융·주거에 50조원 투입",
+     "link": "https://www.donga.com/news/Economy/article/all/20261222/135245233/1",
+     "time": "2026-12-22 11:19"
+    },
+    {
+     "source": "한국경제",
+     "title": "정부, 민생 회복에 50조 투입…일자리 50만개 늘린다",
+     "link": "https://www.hankyung.com/article/2026122248417",
+     "time": "2026-12-22 10:47"
+    },
+    {
+     "source": "뉴시스",
+     "title": "정부 \"내년 초 양극화 대응 청사진 공개…3.9%+α 성장 추진\"[일문일답]",
+     "link": "https://www.newsis.com/view/NISX20261222_0003918703",
+     "time": "2026-12-22 10:40"
+    },
+    {
+     "source": "뉴시스",
+     "title": "700만명에 일자리·금융·주거 지원…'3대 민생프로젝트' 50조 투입 [2027경제정책]",
+     "link": "https://www.newsis.com/view/NISX20261222_0003918421",
+     "time": "2026-12-22 10:30"
+    },
+    {
+     "source": "뉴시스",
+     "title": "[속보]정부, 내년 일자리·서민금융·주거에 50조 투입…700만명 혜택",
+     "link": "https://www.newsis.com/view/NISX20261222_0003918749",
+     "time": "2026-12-22 10:28"
+    }
+   ],
+   "id": "20261223-05"
+  },
+  {
+   "title": "서울역~금천구청역, 온수역~인천역 등 전국 12개 구간 철도 지하화",
+   "media_count": 5,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "매일경제",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-23 09:53",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "서울역~금천구청역, 온수역~인천역 등 전국 12개 구간 철도 지하화",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293221.html",
+     "time": "2026-12-23 09:53"
+    },
+    {
+     "source": "경향신문",
+     "title": "서울역~금천구청역 등 12개 철도 지하화",
+     "link": "https://www.khan.co.kr/article/202612222014005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-23 09:53"
+    },
+    {
+     "source": "경향신문",
+     "title": "서울역~금천구청역, 온수역~인천역 등 전국 12개 철도 지하화 추진",
+     "link": "https://www.khan.co.kr/article/202612221652001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-23 09:53"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "경인전철 인천역∼온수역 지하화 국토부 종합계획에 반영",
+     "link": "https://www.yna.co.kr/view/AKR20261223028000065",
+     "time": "2026-12-23 09:00"
+    },
+    {
+     "source": "매일경제",
+     "title": "서울역 ~ 금천구청역 철도 지하화",
+     "link": "https://www.mk.co.kr/news/economy/12240567",
+     "time": "2026-12-23 02:38"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "서울역∼금천구청·온수∼인천 등 전국 12곳 철도 지하화 추진",
+     "link": "https://www.yna.co.kr/view/AKR20261222053500003",
+     "time": "2026-12-22 11:00"
+    },
+    {
+     "source": "뉴시스",
+     "title": "서울역~금천구청·경인선 등 전국 12곳 철도 지하화…53.6조 규모",
+     "link": "https://www.newsis.com/view/NISX20261222_0003918720",
+     "time": "2026-12-22 11:00"
+    }
+   ],
+   "id": "20261223-06"
+  },
+  {
+   "title": "“중국과 기술 격차 길어야 1년” ···‘AI 베끼기’ 차단 나선 앤트로픽",
+   "media_count": 5,
+   "media": [
+    "SBS",
+    "경향신문",
+    "뉴시스",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-23 09:53",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "남 연구는 막고…AI 신모델 낸 앤트로픽",
+     "link": "https://www.khan.co.kr/article/202612222008015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-23 09:53"
+    },
+    {
+     "source": "경향신문",
+     "title": "클로드 연구 차단 비판에도 새 모델 공개…미국 기업들의 ‘AI 장벽’ 세우기",
+     "link": "https://www.khan.co.kr/article/202612221638001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-23 09:53"
+    },
+    {
+     "source": "SBS",
+     "title": "앤트로픽 \"AI 개발 속도조절 법제화해야…안전 검증 시간 필요\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905102&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-22 16:20"
+    },
+    {
+     "source": "뉴시스",
+     "title": "AI가 스스로 AI 개발하는 시대 오나…앤트로픽, 내년 여름 전망",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919427",
+     "time": "2026-12-22 15:57"
+    },
+    {
+     "source": "뉴시스",
+     "title": "돈 내면 먼저 쓴다…오픈AI·앤트로픽, 최첨단 AI 문턱 높이나",
+     "link": "https://www.newsis.com/view/NISX20261222_0003918632",
+     "time": "2026-12-22 10:58"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "카카오페이·포스텍, 금융 AI 공동 연구·인재 양성 맞손",
+     "link": "https://www.yna.co.kr/view/AKR20261222049200017",
+     "time": "2026-12-22 09:52"
+    },
+    {
+     "source": "한겨레",
+     "title": "앤트로픽, 클로드 활용한 타사 AI 개발 제동…사다리 걷어차나",
+     "link": "https://www.hani.co.kr/arti/economy/it/1292797.html",
+     "time": "2026-12-21 09:02"
+    },
+    {
+     "source": "경향신문",
+     "title": "“중국과 기술 격차 길어야 1년” …‘AI 베끼기’ 막아선 앤트로픽",
+     "link": "https://www.khan.co.kr/article/202612202106045/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-21 09:02"
+    },
+    {
+     "source": "경향신문",
+     "title": "“중국과 기술 격차 길어야 1년” ···‘AI 베끼기’ 차단 나선 앤트로픽",
+     "link": "https://www.khan.co.kr/article/202612201629001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-21 09:02"
+    }
+   ],
+   "id": "20261223-07"
   },
   {
    "title": "새해 은행 대출 숨통 트일 듯…규제 유지에도 한도 재설정",
@@ -186,92 +468,30 @@
      "time": "2026-12-20 06:33"
     }
    ],
-   "id": "20261222-04"
+   "id": "20261223-08"
   },
   {
-   "title": "한은 노조, 지방 이전 반대 집회…정부·여당에 ‘공개 토론’ 제안",
-   "media_count": 4,
-   "media": [
-    "SBS",
-    "경향신문",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "latest": "2026-12-21 09:02",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "한은 노조, 지방 이전 반대 집회…정부·여당에 ‘공개 토론’ 제안",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292748.html",
-     "time": "2026-12-21 09:02"
-    },
-    {
-     "source": "경향신문",
-     "title": "한은 노조 “지방 이전 기습 발표하려 했나···정부·여당, 공개 토론하자”",
-     "link": "https://www.khan.co.kr/article/202612191635001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-21 09:02"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "'지방 이전 반대' 기업은행 노조, 내일 파업 결의대회 취소",
-     "link": "https://www.yna.co.kr/view/AKR20261220027400002",
-     "time": "2026-12-20 12:21"
-    },
-    {
-     "source": "경향신문",
-     "title": "[포토뉴스]수장부터 사원들까지 “한은 이전 반대”",
-     "link": "https://www.khan.co.kr/article/202612172116005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-20 08:39"
-    },
-    {
-     "source": "경향신문",
-     "title": "한은 직원들 연차 쓰고 청와대 집회···총재·부서장 이어 팀·부장까지 “지방 이전 추진 중단을”",
-     "link": "https://www.khan.co.kr/article/202612181057001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-20 08:39"
-    },
-    {
-     "source": "SBS",
-     "title": "한은 노조, 정부·여당에 \"지방 이전 공개 토론 촉구\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900852&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-19 16:54"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "한은 노조, 정부·여당에 \"지방 이전 공개 토론 촉구\"",
-     "link": "https://www.yna.co.kr/view/AKR20261219050600002",
-     "time": "2026-12-19 16:28"
-    }
-   ],
-   "id": "20261222-05"
-  },
-  {
-   "title": "내년에도 실손보험료 8∼9% 오른다…자동차보험도 인상 추진",
+   "title": "내년 실손보험료 8~9% 오를 듯…자동차보험료 인상도 검토",
    "media_count": 4,
    "media": [
     "경향신문",
+    "매일경제",
     "연합뉴스",
-    "한겨레",
     "한국경제"
    ],
    "latest": "2026-12-21 09:02",
    "items": [
     {
-     "source": "한겨레",
-     "title": "내년에도 실손보험료 8∼9% 오른다…자동차보험도 인상 추진",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1292798.html",
-     "time": "2026-12-21 09:02"
-    },
-    {
-     "source": "경향신문",
-     "title": "실손보험료 내년에도 오른다…8∼9% 인상 전망",
-     "link": "https://www.khan.co.kr/article/202612202110025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-21 09:02"
-    },
-    {
      "source": "경향신문",
      "title": "내년 실손보험료 8~9% 오를 듯…자동차보험료 인상도 검토",
      "link": "https://www.khan.co.kr/article/202612201431001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
      "time": "2026-12-21 09:02"
+    },
+    {
+     "source": "매일경제",
+     "title": "5년간 적자 10조 … 내년 실손보험료 8~9% 오를 듯",
+     "link": "https://www.mk.co.kr/news/economy/12238744",
+     "time": "2026-12-21 02:30"
     },
     {
      "source": "한국경제",
@@ -286,7 +506,7 @@
      "time": "2026-12-20 07:13"
     }
    ],
-   "id": "20261222-06"
+   "id": "20261223-09"
   },
   {
    "title": "내년 1분기 전기요금 동결…연료비 조정단가 19분기째 ‘+5원’ 유지",
@@ -330,7 +550,127 @@
      "time": "2026-12-21 08:10"
     }
    ],
-   "id": "20261222-07"
+   "id": "20261223-10"
+  },
+  {
+   "title": "‘月 1만원 상환’ 저소득층 100만원 대출 신설",
+   "media_count": 4,
+   "media": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "latest": "2026-12-23 04:30",
+   "items": [
+    {
+     "source": "동아일보",
+     "title": "‘月 1만원 상환’ 저소득층 100만원 대출 신설",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135251224/2",
+     "time": "2026-12-23 04:30"
+    },
+    {
+     "source": "한국경제",
+     "title": "저신용자 '月 1만원 갚는 대출' 나온다",
+     "link": "https://www.hankyung.com/article/2026122261831",
+     "time": "2026-12-22 18:06"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "[2027 경제정책] 저신용·저소득층에 100만원 대출…연 4.5%로 10년 상환",
+     "link": "https://www.yna.co.kr/view/AKR20261221169800002",
+     "time": "2026-12-22 10:32"
+    },
+    {
+     "source": "뉴시스",
+     "title": "[속보]100만원 빌리면 10년간 월 1만원 상환…민생지킴크레딧 신설",
+     "link": "https://www.newsis.com/view/NISX20261222_0003918771",
+     "time": "2026-12-22 10:29"
+    }
+   ],
+   "id": "20261223-11"
+  },
+  {
+   "title": "공정위, 다우·CJ컨소시엄 중앙일보 경영권 인수 최종 승인",
+   "media_count": 4,
+   "media": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-23 09:53",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "공정위, 다우·CJ컨소시엄 중앙일보 경영권 인수 최종 승인",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293178.html",
+     "time": "2026-12-23 09:53"
+    },
+    {
+     "source": "동아일보",
+     "title": "공정위, 다우-CJ 컨소시엄의 중앙일보 인수 승인",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135251008/2",
+     "time": "2026-12-23 04:30"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "공정위, 다우·CJ컨소시엄의 중앙일보 인수 승인",
+     "link": "https://www.yna.co.kr/view/AKR20261222147200002",
+     "time": "2026-12-22 16:10"
+    },
+    {
+     "source": "뉴시스",
+     "title": "공정위, 다우키움·CJ의 중앙일보 인수 승인…\"경쟁제한성 없어\"",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919712",
+     "time": "2026-12-22 16:06"
+    }
+   ],
+   "id": "20261223-12"
+  },
+  {
+   "title": "내년부터 산업용 전기료 지역 차등…남부권 최대 16.4원 인하",
+   "media_count": 4,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "매일경제",
+    "한국경제"
+   ],
+   "latest": "2026-12-23 09:53",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "내년부터 산업용 전기료 지역 차등…남부권 최대 16.4원 인하",
+     "link": "https://www.khan.co.kr/article/202612222102035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-23 09:53"
+    },
+    {
+     "source": "경향신문",
+     "title": "서울은 그대로, 남부권은 최대 16.4원 인하…내년 4월 산업용 지역 전기요금제 도입",
+     "link": "https://www.khan.co.kr/article/202612221614001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-23 09:53"
+    },
+    {
+     "source": "매일경제",
+     "title": "[속보] 내년 4월 산업용 전기요금 지역별 차등…남부권 kWh당 최대 16.4원↓",
+     "link": "https://www.mk.co.kr/news/economy/12240196",
+     "time": "2026-12-22 21:33"
+    },
+    {
+     "source": "한국경제",
+     "title": "내년 4월 산업 전기료 차등…남부권 최대 17.4원 내린다",
+     "link": "https://www.hankyung.com/article/2026122262211",
+     "time": "2026-12-22 18:14"
+    },
+    {
+     "source": "뉴시스",
+     "title": "산업용 전기료 내년 4월부터 지역별 차등…지방 최대 17.4원 인하",
+     "link": "https://www.newsis.com/view/NISX20261222_0003918859",
+     "time": "2026-12-22 12:15"
+    }
+   ],
+   "id": "20261223-13"
   },
   {
    "title": "사다리차 비용 대리점에 떠넘긴 일룸…공정위 시정명령",
@@ -361,38 +701,7 @@
      "time": "2026-12-20 12:00"
     }
    ],
-   "id": "20261222-08"
-  },
-  {
-   "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
-   "media_count": 3,
-   "media": [
-    "SBS",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "latest": "2026-12-21 09:02",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "기름값 31주째 하락세…서울 휘발유 5주 연속 1800원대",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1292739.html",
-     "time": "2026-12-21 09:02"
-    },
-    {
-     "source": "SBS",
-     "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900538&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-19 09:14"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
-     "link": "https://www.yna.co.kr/view/AKR20261218153700003",
-     "time": "2026-12-19 06:00"
-    }
-   ],
-   "id": "20261222-09"
+   "id": "20261223-14"
   },
   {
    "title": "현대차, 내년 승용 전 차종에 원격 진단 확대…정비 대기 줄인다",
@@ -429,7 +738,7 @@
      "time": "2026-12-21 00:30"
     }
    ],
-   "id": "20261222-10"
+   "id": "20261223-15"
   },
   {
    "title": "금감원, 증권사 '포모' 자극에 제동…추종매매 방지",
@@ -460,7 +769,7 @@
      "time": "2026-12-20 12:00"
     }
    ],
-   "id": "20261222-11"
+   "id": "20261223-16"
   },
   {
    "title": "현대건설, 파푸아뉴기니 LNG 프로젝트 수주…계약액 2.1조원(종합)",
@@ -497,7 +806,7 @@
      "time": "2026-12-20 10:22"
     }
    ],
-   "id": "20261222-12"
+   "id": "20261223-17"
   },
   {
    "title": "11월 서울 아파트 매매 26.7%↓…전·월세도 감소",
@@ -528,7 +837,7 @@
      "time": "2026-12-22 06:00"
     }
    ],
-   "id": "20261222-13"
+   "id": "20261223-18"
   },
   {
    "title": "수출입은행, LS전선 희토류 기반 부품 생산에 1500억 지원",
@@ -559,7 +868,7 @@
      "time": "2026-12-21 17:58"
     }
    ],
-   "id": "20261222-14"
+   "id": "20261223-19"
   },
   {
    "title": "GS건설·포스코이앤씨, 5719억 규모 필리핀 라구나호 도로공사 수주",
@@ -590,81 +899,7 @@
      "time": "2026-12-22 09:31"
     }
    ],
-   "id": "20261222-15"
-  },
-  {
-   "title": "국제선 개점 휴업 양양공항…3년7개월 만에 파라타 상하이 정기노선 띄운다",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "뉴시스",
-    "한겨레"
-   ],
-   "latest": "2026-12-22 11:29",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "국제선 개점 휴업 양양공항…3년7개월 만에 파라타 상하이 정기노선 띄운다",
-     "link": "https://www.hani.co.kr/arti/economy/marketing/1293098.html",
-     "time": "2026-12-22 11:29"
-    },
-    {
-     "source": "경향신문",
-     "title": "양양공항, 3년7개월 만에 국제선 뜬다",
-     "link": "https://www.khan.co.kr/article/202612202110005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-21 09:02"
-    },
-    {
-     "source": "뉴시스",
-     "title": "양양공항 국제선 3년 7개월 만에 재개…파라타항공, 상하이 주 2회 운항",
-     "link": "https://www.newsis.com/view/NISX20261220_0003916170",
-     "time": "2026-12-20 11:00"
-    }
-   ],
-   "id": "20261222-16"
-  },
-  {
-   "title": "‘일자리·서민금융·주거’에 50조 투입…3.9% 성장 전망에도 양극화 심화",
-   "media_count": 3,
-   "media": [
-    "뉴시스",
-    "동아일보",
-    "한겨레"
-   ],
-   "latest": "2026-12-22 11:29",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "‘일자리·서민금융·주거’에 50조 투입…3.9% 성장 전망에도 양극화 심화",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293087.html",
-     "time": "2026-12-22 11:29"
-    },
-    {
-     "source": "동아일보",
-     "title": "정부, 내년 3.9% 성장 전망…일자리·금융·주거에 50조원 투입",
-     "link": "https://www.donga.com/news/Economy/article/all/20261222/135245233/1",
-     "time": "2026-12-22 11:19"
-    },
-    {
-     "source": "뉴시스",
-     "title": "정부 \"내년 초 양극화 대응 청사진 공개…3.9%+α 성장 추진\"[일문일답]",
-     "link": "https://www.newsis.com/view/NISX20261222_0003918703",
-     "time": "2026-12-22 10:40"
-    },
-    {
-     "source": "뉴시스",
-     "title": "700만명에 일자리·금융·주거 지원…'3대 민생프로젝트' 50조 투입 [2027경제정책]",
-     "link": "https://www.newsis.com/view/NISX20261222_0003918421",
-     "time": "2026-12-22 10:30"
-    },
-    {
-     "source": "뉴시스",
-     "title": "[속보]정부, 내년 일자리·서민금융·주거에 50조 투입…700만명 혜택",
-     "link": "https://www.newsis.com/view/NISX20261222_0003918749",
-     "time": "2026-12-22 10:28"
-    }
-   ],
-   "id": "20261222-17"
+   "id": "20261223-20"
   },
   {
    "title": "코오롱그룹 회장에 이규호…4세 경영 체제로",
@@ -701,7 +936,7 @@
      "time": "2026-12-21 18:00"
     }
    ],
-   "id": "20261222-18"
+   "id": "20261223-21"
   },
   {
    "title": "기아, CES서 새 물류 로봇 공개…아틀라스도 제조업 넘어 물류로",
@@ -732,7 +967,7 @@
      "time": "2026-12-21 17:59"
     }
    ],
-   "id": "20261222-19"
+   "id": "20261223-22"
   },
   {
    "title": "구광모 “AI 시대, 반드시 잡아야 할 기회”…계열사·빅테크 협력 강조",
@@ -763,7 +998,7 @@
      "time": "2026-12-21 18:00"
     }
    ],
-   "id": "20261222-20"
+   "id": "20261223-23"
   },
   {
    "title": "우리은행, 기업 대출 실행 10거래일서 6거래일로…AI 에이전트로 ‘업무 대전환’",
@@ -806,44 +1041,7 @@
      "time": "2026-12-21 17:50"
     }
    ],
-   "id": "20261222-21"
-  },
-  {
-   "title": "美 의회, 대중 AI 반도체 수출통제 강화…中 빅테크·외국계 기업 영향은",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "뉴시스",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-22 11:29",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "미 대중 ‘반도체 규제 강화 5종’ 상원 통과···“동맹국도 이행 의무화” 한국 기업 불확실성 커지나",
-     "link": "https://www.khan.co.kr/article/202612211600021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-22 11:29"
-    },
-    {
-     "source": "뉴시스",
-     "title": "美 의회, 대중 AI 반도체 수출통제 강화…中 빅테크·외국계 기업 영향은",
-     "link": "https://www.newsis.com/view/NISX20261222_0003918715",
-     "time": "2026-12-22 10:39"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "[마켓뷰] 美 대중 반도체 수출규제 강화…국내증시 영향은",
-     "link": "https://www.yna.co.kr/view/AKR20261222024300008",
-     "time": "2026-12-22 08:12"
-    },
-    {
-     "source": "뉴시스",
-     "title": "美의회, 반도체 中수출통제 강화법안 처리…동맹국도 규제",
-     "link": "https://www.newsis.com/view/NISX20261222_0003918446",
-     "time": "2026-12-22 07:07"
-    }
-   ],
-   "id": "20261222-22"
+   "id": "20261223-24"
   },
   {
    "title": "농축산물·공산품 가격 하락에 생산자물가 4개월 만에 내려",
@@ -880,15 +1078,15 @@
      "time": "2026-12-21 00:30"
     }
    ],
-   "id": "20261222-23"
+   "id": "20261223-25"
   },
   {
    "title": "정부, 올해 3.8%·내년 3.9% 성장 제시…민생 회복에 50조원 투입",
    "media_count": 3,
    "media": [
+    "SBS",
     "매일경제",
-    "연합뉴스",
-    "한국경제"
+    "연합뉴스"
    ],
    "latest": "2026-12-22 20:01",
    "items": [
@@ -899,10 +1097,10 @@
      "time": "2026-12-22 20:01"
     },
     {
-     "source": "한국경제",
-     "title": "정부, 민생 회복에 50조 투입…일자리 50만개 늘린다",
-     "link": "https://www.hankyung.com/article/2026122248417",
-     "time": "2026-12-22 10:47"
+     "source": "SBS",
+     "title": "내년 경제성장률 3.9% 전망…민생 회복에 50조 투입",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008904485&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-22 12:12"
     },
     {
      "source": "연합뉴스",
@@ -911,7 +1109,292 @@
      "time": "2026-12-22 10:28"
     }
    ],
-   "id": "20261222-24"
+   "id": "20261223-26"
+  },
+  {
+   "title": "LG디스플레이, CES서 밝기 140% 높인 97인치 TV 패널 공개",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "latest": "2026-12-23 01:13",
+   "items": [
+    {
+     "source": "한국경제",
+     "title": "[포토] 더 밝아진 초대형 OLED 패널…LG디스플레이, CES서 공개",
+     "link": "https://www.hankyung.com/article/2026122261561",
+     "time": "2026-12-23 01:13"
+    },
+    {
+     "source": "SBS",
+     "title": "LG디스플레이, CES서 밝기 140% 높인 97인치 TV 패널 공개",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008904217&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-22 10:36"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "LG디스플레이, CES서 밝기 140% 높인 97인치 TV패널 공개",
+     "link": "https://www.yna.co.kr/view/AKR20261222046300003",
+     "time": "2026-12-22 10:00"
+    }
+   ],
+   "id": "20261223-27"
+  },
+  {
+   "title": "아산-서산-당진 토지거래허가구역 지정",
+   "media_count": 3,
+   "media": [
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "latest": "2026-12-23 04:30",
+   "items": [
+    {
+     "source": "동아일보",
+     "title": "아산-서산-당진 토지거래허가구역 지정",
+     "link": "https://www.donga.com/news/Society/article/all/20261222/135249791/2",
+     "time": "2026-12-23 04:30"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "충남도, 경제자유구역 3개 지구 토지거래허가구역 지정",
+     "link": "https://www.yna.co.kr/view/AKR20261222032300063",
+     "time": "2026-12-22 08:43"
+    },
+    {
+     "source": "한국경제",
+     "title": "천안·아산·서산·당진 일대, 충남경제자유구역으로 지정",
+     "link": "https://www.hankyung.com/article/2026122136261",
+     "time": "2026-12-21 17:54"
+    }
+   ],
+   "id": "20261223-28"
+  },
+  {
+   "title": "3년7개월 만에 양양공항 정기 국제노선…파라타항공, 상하이 취항",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "한겨레"
+   ],
+   "latest": "2026-12-23 09:53",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "3년7개월 만에 양양공항 정기 국제노선…파라타항공, 상하이 취항",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1293098.html",
+     "time": "2026-12-23 09:53"
+    },
+    {
+     "source": "경향신문",
+     "title": "양양공항, 3년7개월 만에 국제선 뜬다",
+     "link": "https://www.khan.co.kr/article/202612202110005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-21 09:02"
+    },
+    {
+     "source": "뉴시스",
+     "title": "양양공항 국제선 3년 7개월 만에 재개…파라타항공, 상하이 주 2회 운항",
+     "link": "https://www.newsis.com/view/NISX20261220_0003916170",
+     "time": "2026-12-20 11:00"
+    }
+   ],
+   "id": "20261223-29"
+  },
+  {
+   "title": "LG, 연말 이웃사랑성금 120억원 기탁…계열사도 나눔 동참",
+   "media_count": 3,
+   "media": [
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2026-12-23 09:53",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "LG, 연말 이웃사랑성금 120억원 기탁…계열사도 나눔 동참",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293092.html",
+     "time": "2026-12-23 09:53"
+    },
+    {
+     "source": "한국경제",
+     "title": "LG, 사회복지공동모금회에 성금 기탁",
+     "link": "https://www.hankyung.com/article/2026122262061",
+     "time": "2026-12-22 18:01"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "LG, 연말 이웃사랑성금 120억원 기탁…누적성금 2천600억원 넘어",
+     "link": "https://www.yna.co.kr/view/AKR20261222050700003",
+     "time": "2026-12-22 10:00"
+    }
+   ],
+   "id": "20261223-30"
+  },
+  {
+   "title": "내년 공공·민간 일자리 239만명에 기회…전국민 교육 크레딧 지급도",
+   "media_count": 3,
+   "media": [
+    "뉴시스",
+    "매일경제",
+    "한겨레"
+   ],
+   "latest": "2026-12-23 09:53",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "내년 공공·민간 일자리 239만명에 기회…전국민 교육 크레딧 지급도",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293230.html",
+     "time": "2026-12-23 09:53"
+    },
+    {
+     "source": "매일경제",
+     "title": "공공기관 청년채용 확대하고 ‘역량개발 크레딧’ 5년마다 지급…239만명 일자리 대책 [2027년 경제정책방향]",
+     "link": "https://www.mk.co.kr/news/economy/12240072",
+     "time": "2026-12-22 19:33"
+    },
+    {
+     "source": "뉴시스",
+     "title": "[속보]정부, 내년 239만명에 공공·민간 일자리·훈련기회 제공",
+     "link": "https://www.newsis.com/view/NISX20261222_0003918764",
+     "time": "2026-12-22 10:29"
+    }
+   ],
+   "id": "20261223-31"
+  },
+  {
+   "title": "박민우 현대차그룹 사장·정대진 KAMA 회장, ‘2026 자동차인’ 수상",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-23 09:53",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "‘2026 자동차인’에 박민우·정대진·양일영·정찬희",
+     "link": "https://www.hani.co.kr/arti/economy/car/1293229.html",
+     "time": "2026-12-23 09:53"
+    },
+    {
+     "source": "경향신문",
+     "title": "박민우 현대차그룹 사장·정대진 KAMA 회장, ‘2026 자동차인’ 수상",
+     "link": "https://www.khan.co.kr/article/202612221900001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-23 09:53"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "2026 자동차인 혁신상에 현대차그룹 박민우 사장",
+     "link": "https://www.yna.co.kr/view/AKR20261222149400003",
+     "time": "2026-12-22 19:00"
+    }
+   ],
+   "id": "20261223-32"
+  },
+  {
+   "title": "회삿돈으로 주택 매수…외국인 ‘부동산거래 위법 의심’ 543건 적발",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-23 09:53",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "회삿돈으로 주택 매수…외국인 ‘부동산거래 위법 의심’ 543건 적발",
+     "link": "https://www.hani.co.kr/arti/economy/property/1293170.html",
+     "time": "2026-12-23 09:53"
+    },
+    {
+     "source": "SBS",
+     "title": "외국인 부동산 '위법 의심' 543건…절반이 서울",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905368&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-23 08:09"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "부친에 18.7억 빌려 집 매수…외국인 부동산위법의심 543건 적발",
+     "link": "https://www.yna.co.kr/view/AKR20261222122800001",
+     "time": "2026-12-22 16:00"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "해외자금 불법반입해 아파트 매수…외국인 위법 의심 543건 적발",
+     "link": "https://www.yna.co.kr/view/AKR20261222130800003",
+     "time": "2026-12-22 16:00"
+    }
+   ],
+   "id": "20261223-33"
+  },
+  {
+   "title": "가수 이범학·롯데 투수 스트레일리 등 고액·상습체납자 명단에",
+   "media_count": 3,
+   "media": [
+    "뉴시스",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-23 09:53",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "가수 이범학·롯데 투수 스트레일리 등 고액·상습체납자 명단에",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293151.html",
+     "time": "2026-12-23 09:53"
+    },
+    {
+     "source": "뉴시스",
+     "title": "가수 이범학·롯데 스트레일리도 고액 체납자…1만1640명 명단공개(종합)",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919608",
+     "time": "2026-12-22 15:28"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "가수 이범학·전 롯데 투수 스트레일리, 고액·상습 체납 명단에(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261222078251002",
+     "time": "2026-12-22 14:19"
+    }
+   ],
+   "id": "20261223-34"
+  },
+  {
+   "title": "‘3대 민생’ 50조 투입…‘공적주택 21만호’에 30조5000억",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "동아일보"
+   ],
+   "latest": "2026-12-23 09:53",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "‘3대 민생’ 50조 투입…‘공적주택 21만호’에 30조5000억",
+     "link": "https://www.khan.co.kr/article/202612222102015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-23 09:53"
+    },
+    {
+     "source": "동아일보",
+     "title": "돈 풀어 양극화 해소… ‘3대 민생’ 50조 투입",
+     "link": "https://www.donga.com/news/Economy/article/all/20261223/135251375/2",
+     "time": "2026-12-23 04:30"
+    },
+    {
+     "source": "뉴시스",
+     "title": "'민생 대전환'에 50조 투입…전문가들, 방향엔 공감·실효성엔 물음표[2027경제정책]",
+     "link": "https://www.newsis.com/view/NISX20261222_0003918451",
+     "time": "2026-12-22 10:44"
+    }
+   ],
+   "id": "20261223-35"
   }
  ]
 }
