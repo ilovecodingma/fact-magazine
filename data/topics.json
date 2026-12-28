@@ -1,269 +1,7 @@
 {
- "made_at": "2026-12-27 00:15",
- "article_count": 1434,
+ "made_at": "2026-12-28 00:26",
+ "article_count": 1177,
  "topics": [
-  {
-   "title": "은행연합회도 해킹…대출모집인 5만9천명 정보 유출",
-   "media_count": 7,
-   "media": [
-    "SBS",
-    "경향신문",
-    "동아일보",
-    "매일경제",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "latest": "2026-12-27 09:15",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "은행연합회도 해킹…대출모집인 5만9천명 정보 유출",
-     "link": "https://www.khan.co.kr/article/202612242030005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-27 09:15"
-    },
-    {
-     "source": "한겨레",
-     "title": "네이버클라우드 공공기관용 서비스 해킹…일부 관리자 정보 유출",
-     "link": "https://www.hani.co.kr/arti/economy/it/1293728.html",
-     "time": "2026-12-27 09:15"
-    },
-    {
-     "source": "동아일보",
-     "title": "관세청, 세관 신고 웹사이트 해킹…여행객 약 86만 명 개인 정보 유출",
-     "link": "https://www.donga.com/news/Economy/article/all/20261225/135266522/1",
-     "time": "2026-12-25 16:49"
-    },
-    {
-     "source": "동아일보",
-     "title": "은행연합회 시스템도 털려… 대출모집인 개인정보 유출",
-     "link": "https://www.donga.com/news/Economy/article/all/20261224/135264945/2",
-     "time": "2026-12-25 01:40"
-    },
-    {
-     "source": "매일경제",
-     "title": "은행연합회 해킹사고…대출모집인 5만9000명 정보 유출",
-     "link": "https://www.mk.co.kr/news/economy/12242068",
-     "time": "2026-12-24 20:21"
-    },
-    {
-     "source": "매일경제",
-     "title": "은행연합회도 뚫렸다…대출모집인 5만9000명 개인정보 유출",
-     "link": "https://www.mk.co.kr/news/economy/12242066",
-     "time": "2026-12-24 20:20"
-    },
-    {
-     "source": "한국경제",
-     "title": "대출모집인 조회 시스템 해킹…5만9000명 주민번호 등 유출",
-     "link": "https://www.hankyung.com/article/2026122413401",
-     "time": "2026-12-24 17:38"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "은행연합회 해킹에 5만9천명 정보 유출…주민번호 포함(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261224070551002",
-     "time": "2026-12-24 11:30"
-    },
-    {
-     "source": "SBS",
-     "title": "은행연합회 해킹사고…대출모집인 5만 9천 명 정보 유출",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908314&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-24 11:28"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "은행연합회 해킹사고…대출모집인 5만9천명 정보 유출",
-     "link": "https://www.yna.co.kr/view/AKR20261224070500002",
-     "time": "2026-12-24 11:11"
-    }
-   ],
-   "id": "20261227-01"
-  },
-  {
-   "title": "개인사업자 대출 3년째 줄었지만…연체율 1% 넘겨 역대 최고",
-   "media_count": 6,
-   "media": [
-    "SBS",
-    "경향신문",
-    "뉴시스",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "latest": "2026-12-27 09:15",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "개인사업자 대출 3년째 줄었지만…연체율 1% 넘겨 역대 최고",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293512.html",
-     "time": "2026-12-27 09:15"
-    },
-    {
-     "source": "경향신문",
-     "title": "내수 부진에…개인사업자 연체율 ‘역대 최고’",
-     "link": "https://www.khan.co.kr/article/202612242030025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-27 09:15"
-    },
-    {
-     "source": "경향신문",
-     "title": "개인사업자 연체율 역대 최고…영세사업자 상환 여력 악화",
-     "link": "https://www.khan.co.kr/article/202612241606001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-27 09:15"
-    },
-    {
-     "source": "한국경제",
-     "title": "\"1000만원 갚기도 버거워\"…개인사업자 연체율 '역대 최고'",
-     "link": "https://www.hankyung.com/article/2026122414211",
-     "time": "2026-12-24 18:01"
-    },
-    {
-     "source": "SBS",
-     "title": "고금리·불경기에…개인사업자 대출 연체율 첫 1% 돌파",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908454&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-24 13:10"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "고금리·불경기에…개인사업자 대출 연체율 첫 1% 돌파",
-     "link": "https://www.yna.co.kr/view/AKR20261224060100002",
-     "time": "2026-12-24 12:00"
-    },
-    {
-     "source": "뉴시스",
-     "title": "개인사업자 대출 연체율 역대 최고…영세업자 빚 절반은 비은행권",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922720",
-     "time": "2026-12-24 12:00"
-    }
-   ],
-   "id": "20261227-02"
-  },
-  {
-   "title": "강태영 NH농협은행장 1년 연임…역대 2번째 연임",
-   "media_count": 6,
-   "media": [
-    "SBS",
-    "경향신문",
-    "동아일보",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "latest": "2026-12-27 09:15",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "강태영 NH농협은행장 연임 성공",
-     "link": "https://www.khan.co.kr/article/202612242025005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-27 09:15"
-    },
-    {
-     "source": "경향신문",
-     "title": "강태영 NH농협은행장 1년 연임",
-     "link": "https://www.khan.co.kr/article/202612241500001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-27 09:15"
-    },
-    {
-     "source": "한겨레",
-     "title": "강태영 NH농협은행장, 임기 1년 연장…역대 두번째 연임",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1293495.html",
-     "time": "2026-12-26 09:45"
-    },
-    {
-     "source": "동아일보",
-     "title": "강태영 농협은행장 연임",
-     "link": "https://www.donga.com/news/Economy/article/all/20261224/135264967/2",
-     "time": "2026-12-25 01:40"
-    },
-    {
-     "source": "SBS",
-     "title": "강태영 NH농협은행장 1년 연임…역대 2번째 연임",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908009&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-24 09:46"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "강태영 NH농협은행장 1년 연임…역대 2번째 연임",
-     "link": "https://www.yna.co.kr/view/AKR20261224039151002",
-     "time": "2026-12-24 09:37"
-    },
-    {
-     "source": "한국경제",
-     "title": "[속보] 강태영 NH농협은행장 1년 연임",
-     "link": "https://www.hankyung.com/article/2026122498807",
-     "time": "2026-12-24 09:29"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "[속보] 강태영 NH농협은행장 1년 연임",
-     "link": "https://www.yna.co.kr/view/AKR20261224039100002",
-     "time": "2026-12-24 09:26"
-    }
-   ],
-   "id": "20261227-03"
-  },
-  {
-   "title": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자",
-   "media_count": 5,
-   "media": [
-    "경향신문",
-    "동아일보",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "latest": "2026-12-27 09:15",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "AI 펀드에 100억달러 SK하닉 ‘통 큰 베팅’",
-     "link": "https://www.khan.co.kr/article/202612242033005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-27 09:15"
-    },
-    {
-     "source": "한겨레",
-     "title": "SK하이닉스, 반도체로 번 돈 AI에 투자…13.4조 펀드 출자",
-     "link": "https://www.hani.co.kr/arti/economy/marketing/1293492.html",
-     "time": "2026-12-25 09:58"
-    },
-    {
-     "source": "경향신문",
-     "title": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자",
-     "link": "https://www.khan.co.kr/article/202612241034001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-25 09:58"
-    },
-    {
-     "source": "동아일보",
-     "title": "하이닉스 “AI-반도체 펀드 100억달러 출자”… 분산투자 목적 펀드 조성 자금운용은 처음",
-     "link": "https://www.donga.com/news/Economy/article/all/20261224/135264947/2",
-     "time": "2026-12-25 01:40"
-    },
-    {
-     "source": "동아일보",
-     "title": "SK하이닉스, AI·반도체 펀드에 내년 100억 달러 출자",
-     "link": "https://www.donga.com/news/Economy/article/all/20261224/135262707/1",
-     "time": "2026-12-24 16:43"
-    },
-    {
-     "source": "동아일보",
-     "title": "SK하이닉스, AI 투자 보폭 넓힌다…13.4조원 펀드 출자",
-     "link": "https://www.donga.com/news/Economy/article/all/20261224/135260125/1",
-     "time": "2026-12-24 09:12"
-    },
-    {
-     "source": "한국경제",
-     "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조4000억원 출자 결정",
-     "link": "https://www.hankyung.com/article/2026122494857",
-     "time": "2026-12-24 07:59"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조4천억 출자 결정",
-     "link": "https://www.yna.co.kr/view/AKR20261224018000003",
-     "time": "2026-12-24 07:44"
-    }
-   ],
-   "id": "20261227-04"
-  },
   {
    "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정",
    "media_count": 5,
@@ -274,13 +12,13 @@
     "연합뉴스",
     "한겨레"
    ],
-   "latest": "2026-12-27 09:15",
+   "latest": "2026-12-28 09:26",
    "items": [
     {
      "source": "한겨레",
      "title": "관세청 “세관신고 웹 AI 해킹…86만명 개인정보 유출 추정”",
      "link": "https://www.hani.co.kr/arti/economy/economy_general/1293689.html",
-     "time": "2026-12-27 09:15"
+     "time": "2026-12-28 09:26"
     },
     {
      "source": "경향신문",
@@ -335,65 +73,229 @@
      "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
      "link": "https://www.yna.co.kr/view/AKR20261225038000002",
      "time": "2026-12-25 14:43"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹",
-     "link": "https://www.yna.co.kr/view/AKR20261224170700002",
-     "time": "2026-12-24 20:15"
     }
    ],
-   "id": "20261227-05"
+   "id": "20261228-01"
   },
   {
-   "title": "농협금융 차기 회장에 이세훈 금감원 수석부원장 내정",
-   "media_count": 4,
+   "title": "KB금융, 올해 11월까지 생산적 금융 25조원 공급",
+   "media_count": 5,
    "media": [
     "경향신문",
+    "동아일보",
     "매일경제",
-    "한겨레",
+    "연합뉴스",
     "한국경제"
    ],
-   "latest": "2026-12-25 09:58",
+   "latest": "2026-12-28 09:26",
    "items": [
     {
-     "source": "한겨레",
-     "title": "이세훈 금감원 수석부원장, 농협지주 회장에 내정…이해상충 논란",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1293436.html",
-     "time": "2026-12-25 09:58"
-    },
-    {
      "source": "경향신문",
-     "title": "현직 ‘금감원 2인자’가…이세훈 농협금융 차기 회장 내정 ‘논란’",
-     "link": "https://www.khan.co.kr/article/202612232022005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-24 10:00"
-    },
-    {
-     "source": "경향신문",
-     "title": "농협금융 차기 회장에 이세훈 금감원 수석부원장 내정",
-     "link": "https://www.khan.co.kr/article/202612232000001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-24 10:00"
+     "title": "KB금융, 올해 11월까지 생산적 금융 25조원 공급",
+     "link": "https://www.khan.co.kr/article/202612271942025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-28 09:26"
     },
     {
      "source": "매일경제",
-     "title": "이세훈 금감원 수석부원장 NH농협금융 차기회장 내정",
-     "link": "https://www.mk.co.kr/news/economy/12241685",
-     "time": "2026-12-24 05:09"
+     "title": "KB금융 \"올해 생산적 금융 1.5배 달성\"",
+     "link": "https://www.mk.co.kr/news/economy/12243734",
+     "time": "2026-12-28 02:17"
+    },
+    {
+     "source": "동아일보",
+     "title": "[단신]KB금융 11월까지 생산적 금융 25조원 공급 外",
+     "link": "https://www.donga.com/news/Economy/article/all/20261227/135272738/2",
+     "time": "2026-12-28 00:30"
     },
     {
      "source": "한국경제",
-     "title": "농협금융 차기 회장에 이세훈 금감원 부원장",
-     "link": "https://www.hankyung.com/article/2026122391831",
-     "time": "2026-12-24 01:21"
+     "title": "KB금융, 생산적 금융에 올들어 총 25조원 공급",
+     "link": "https://www.hankyung.com/article/2026122740921",
+     "time": "2026-12-27 17:28"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "KB금융, 11월까지 생산적금융 25조원 공급…연간목표 153% 달성",
+     "link": "https://www.yna.co.kr/view/AKR20261226044700002",
+     "time": "2026-12-27 09:00"
     }
    ],
-   "id": "20261227-06"
+   "id": "20261228-02"
   },
   {
-   "title": "뉴욕증시, 미중 무역 휴전 연장에 상승 마감…‘산타랠리’ 기대감",
+   "title": "SK하이닉스, 차세대 메모리 ‘HBM4E’ 8단 양산 개시",
    "media_count": 4,
    "media": [
     "SBS",
+    "경향신문",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2026-12-28 09:26",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "SK하이닉스, 차세대 메모리 ‘HBM4E’ 8단 양산 개시",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1293787.html",
+     "time": "2026-12-28 09:26"
+    },
+    {
+     "source": "경향신문",
+     "title": "하이닉스, 차세대 ‘HBM4E’ 업계 첫 양산",
+     "link": "https://www.khan.co.kr/article/202612271949035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-28 09:26"
+    },
+    {
+     "source": "경향신문",
+     "title": "SK하이닉스 ‘HBM4E 8단’ 업계 첫 양산 시작…차세대 메모리 경쟁 고조",
+     "link": "https://www.khan.co.kr/article/202612271008001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-28 09:26"
+    },
+    {
+     "source": "한국경제",
+     "title": "SK하이닉스, HBM4E 8단 조기 양산",
+     "link": "https://www.hankyung.com/article/2026122741891",
+     "time": "2026-12-27 17:01"
+    },
+    {
+     "source": "SBS",
+     "title": "SK하이닉스, 7세대 HBM4E 8단 개발 완료…양산 돌입",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911131&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-27 12:47"
+    },
+    {
+     "source": "SBS",
+     "title": "SK하이닉스, 7세대 고대역폭메모리 HBM4E 개발 완료…양산 개시",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910944&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-27 09:12"
+    }
+   ],
+   "id": "20261228-03"
+  },
+  {
+   "title": "내년 1분기 제조업 경기전망↓…10곳 중 7곳 \"수비·비상 경영\"",
+   "media_count": 4,
+   "media": [
+    "SBS",
+    "경향신문",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-28 09:26",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "반도체에만 머무는 ‘온기’…제조업 62%가 “수비 경영”",
+     "link": "https://www.khan.co.kr/article/202612271949005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-28 09:26"
+    },
+    {
+     "source": "동아일보",
+     "title": "내년 1분기 반도체 뺀 제조업 먹구름… 기업 10곳중 7곳이 “수비-비상 경영”",
+     "link": "https://www.donga.com/news/Economy/article/all/20261227/135272772/2",
+     "time": "2026-12-28 00:30"
+    },
+    {
+     "source": "SBS",
+     "title": "내년 1분기 제조업 경기전망↓…10곳 중 7곳 \"수비·비상 경영\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911240&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-27 15:00"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "내년 1분기 제조업 경기전망↓…10곳 중 7곳 \"수비·비상 경영\"",
+     "link": "https://www.yna.co.kr/view/AKR20261227024900003",
+     "time": "2026-12-27 12:00"
+    }
+   ],
+   "id": "20261228-04"
+  },
+  {
+   "title": "사회초년생에 종신보험 팔고 대출까지 권유…금감원 경고",
+   "media_count": 4,
+   "media": [
+    "SBS",
+    "경향신문",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-28 09:26",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "사회초년생 대상 종신보험 불완전판매 속출",
+     "link": "https://www.khan.co.kr/article/202612271942015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-28 09:26"
+    },
+    {
+     "source": "경향신문",
+     "title": "“적금보다 수익률 높은 저축상품”이라더니…사회초년생 울린 종신보험 불완전판매",
+     "link": "https://www.khan.co.kr/article/202612271200041/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-28 09:26"
+    },
+    {
+     "source": "동아일보",
+     "title": "“적금보다 고수익” 속여 사회초년생에 종신보험 판매",
+     "link": "https://www.donga.com/news/Economy/article/all/20261227/135272744/2",
+     "time": "2026-12-28 00:30"
+    },
+    {
+     "source": "SBS",
+     "title": "사회초년생에 종신보험 팔고 대출까지 권유…금감원 경고",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911236&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-27 14:42"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "사회초년생에 종신보험 팔고 대출까지 권유…금감원 경고",
+     "link": "https://www.yna.co.kr/view/AKR20261226027700002",
+     "time": "2026-12-27 12:00"
+    }
+   ],
+   "id": "20261228-05"
+  },
+  {
+   "title": "부동산 상위 1%는 34억 vs 중간은 1억7000만원…1년새 격차 ‘무려 20배로’",
+   "media_count": 4,
+   "media": [
+    "경향신문",
+    "동아일보",
+    "매일경제",
+    "한국경제"
+   ],
+   "latest": "2026-12-28 09:26",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "부동산 상위 1% 컷은 34억, 중위가격은 1.7억···갈수록 심화하는 부동산 양극화",
+     "link": "https://www.khan.co.kr/article/202612271054001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-28 09:26"
+    },
+    {
+     "source": "매일경제",
+     "title": "부동산 상위 1%는 34억 vs 중간은 1억7000만원…1년새 격차 ‘무려 20배로’",
+     "link": "https://www.mk.co.kr/news/economy/12243809",
+     "time": "2026-12-28 07:17"
+    },
+    {
+     "source": "한국경제",
+     "title": "부동산 '상위 1%' 34억…1년새 4억 높아졌다",
+     "link": "https://www.hankyung.com/article/2026122742861",
+     "time": "2026-12-27 20:35"
+    },
+    {
+     "source": "동아일보",
+     "title": "부동산 34억 있어야 상위 1%…중위값과 격차 16.7→20배로",
+     "link": "https://www.donga.com/news/Economy/article/all/20261227/135270945/1",
+     "time": "2026-12-27 14:26"
+    }
+   ],
+   "id": "20261228-06"
+  },
+  {
+   "title": "뉴욕증시, 미중 무역 휴전 연장에 상승 마감…‘산타랠리’ 기대감",
+   "media_count": 3,
+   "media": [
     "경향신문",
     "뉴시스",
     "동아일보"
@@ -423,281 +325,9 @@
      "title": "[속보]뉴욕증시, 미중 무역 휴전 연장에 상승 마감…다우 0.79%↑",
      "link": "https://www.newsis.com/view/NISX20261225_0003923833",
      "time": "2026-12-25 03:08"
-    },
-    {
-     "source": "뉴시스",
-     "title": "뉴욕증시, 산타랠리·미중 무역 휴전 연장 기대감에 상승 출발",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923827",
-     "time": "2026-12-24 23:55"
-    },
-    {
-     "source": "SBS",
-     "title": "미중 무역휴전 연장 소식에…코스피 이틀 연속 상승",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908925&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-24 16:42"
     }
    ],
-   "id": "20261227-07"
-  },
-  {
-   "title": "‘불금에 심야 소집 갑질 논란’ 이해욱 DL 회장, 25일 만에 이사회서 사과",
-   "media_count": 4,
-   "media": [
-    "경향신문",
-    "뉴시스",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "latest": "2026-12-27 09:15",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "‘심야 갑질’ 이해욱 DL 회장, 이사회서 사과…노조, 경찰 고소 예정",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293607.html",
-     "time": "2026-12-27 09:15"
-    },
-    {
-     "source": "경향신문",
-     "title": "‘불금에 심야 소집 갑질 논란’ 이해욱 DL 회장, 25일 만에 이사회서 사과",
-     "link": "https://www.khan.co.kr/article/202612241444001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-26 09:45"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "'갑질' 이해욱 DL 회장, 이사회서 사과…노조, 경찰 고소 예정(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261224115251003",
-     "time": "2026-12-24 19:15"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "갑질 논란 이해욱 DL그룹 회장, 이사회서 사과…조치 수용키로",
-     "link": "https://www.yna.co.kr/view/AKR20261224115200003",
-     "time": "2026-12-24 15:13"
-    },
-    {
-     "source": "뉴시스",
-     "title": "이해욱 DL 회장, '심야 소집' 25일 만에 이사회서 사과",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922993",
-     "time": "2026-12-24 13:56"
-    }
-   ],
-   "id": "20261227-08"
-  },
-  {
-   "title": "금융위 신임 금융정책국장에 이동훈 대변인",
-   "media_count": 3,
-   "media": [
-    "SBS",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "latest": "2026-12-24 19:40",
-   "items": [
-    {
-     "source": "연합뉴스",
-     "title": "금융위 금융정책국장에 '막내' 이동훈 발탁…성과중심 인사(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261224142951002",
-     "time": "2026-12-24 19:40"
-    },
-    {
-     "source": "SBS",
-     "title": "금융위 신임 금융정책국장에 이동훈 대변인",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908968&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-24 16:59"
-    },
-    {
-     "source": "한국경제",
-     "title": "금융위 금융정책국장에 이동훈 대변인",
-     "link": "https://www.hankyung.com/article/202612241108i",
-     "time": "2026-12-24 16:56"
-    },
-    {
-     "source": "한국경제",
-     "title": "금융위 금융정책국장에 이동훈 대변인",
-     "link": "https://www.hankyung.com/article/2026122411856",
-     "time": "2026-12-24 16:55"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "금융위 신임 금융정책국장에 이동훈 대변인",
-     "link": "https://www.yna.co.kr/view/AKR20261224142900002",
-     "time": "2026-12-24 16:44"
-    }
-   ],
-   "id": "20261227-09"
-  },
-  {
-   "title": "SK그룹, 이웃사랑 성금 400억… 28년째 기탁",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "동아일보",
-    "한국경제"
-   ],
-   "latest": "2026-12-25 01:40",
-   "items": [
-    {
-     "source": "동아일보",
-     "title": "SK그룹, 이웃사랑 성금 400억… 28년째 기탁",
-     "link": "https://www.donga.com/news/People/article/all/20261224/135264897/2",
-     "time": "2026-12-25 01:40"
-    },
-    {
-     "source": "한국경제",
-     "title": "SK그룹, 이웃사랑 성금 400억 기탁",
-     "link": "https://www.hankyung.com/article/2026122414081",
-     "time": "2026-12-24 17:50"
-    },
-    {
-     "source": "동아일보",
-     "title": "SK그룹, 이웃사랑 성금 400억원…지난해의 2배",
-     "link": "https://www.donga.com/news/Economy/article/all/20261224/135262768/1",
-     "time": "2026-12-24 16:32"
-    },
-    {
-     "source": "경향신문",
-     "title": "현대차그룹, 이웃사랑 성금 250억원 기탁",
-     "link": "https://www.khan.co.kr/article/202612232007025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-24 10:00"
-    },
-    {
-     "source": "경향신문",
-     "title": "현대차그룹, 연말 이웃사랑 성금 250억원 기탁",
-     "link": "https://www.khan.co.kr/article/202612231015001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-24 10:00"
-    }
-   ],
-   "id": "20261227-10"
-  },
-  {
-   "title": "소비심리 석 달째 후퇴, 일자리 전망 20개월만에 최저···집값 상승 기대는 9개월만에 최대폭 하락",
-   "media_count": 3,
-   "media": [
-    "SBS",
-    "경향신문",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-25 09:58",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "소비심리 석 달째 후퇴, 일자리 전망 20개월만에 최저···집값 상승 기대는 9개월만에 최대폭 하락",
-     "link": "https://www.khan.co.kr/article/202612240814001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-25 09:58"
-    },
-    {
-     "source": "SBS",
-     "title": "소비심리 석 달째 후퇴…집값 상승 기대 9개월 만에 최대폭 하락",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908010&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-24 09:45"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "소비심리 석달째 후퇴…집값 상승 기대 9개월만에 최대폭 하락",
-     "link": "https://www.yna.co.kr/view/AKR20261223156900002",
-     "time": "2026-12-24 06:00"
-    }
-   ],
-   "id": "20261227-11"
-  },
-  {
-   "title": "지난해 ‘매출 0원’ 사업자 36만명 육박···4명 중 3명은 월평균 사업소득 100만원 미만",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "매일경제",
-    "한국경제"
-   ],
-   "latest": "2026-12-25 09:58",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "지난해 ‘매출 0원’ 사업자 36만명 육박···4명 중 3명은 월평균 사업소득 100만원 미만",
-     "link": "https://www.khan.co.kr/article/202612240710001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-25 09:58"
-    },
-    {
-     "source": "한국경제",
-     "title": "\"월 100만원도 못 번다\"…사장님 4명 중 3명 눈물",
-     "link": "https://www.hankyung.com/article/2026122416297",
-     "time": "2026-12-24 22:35"
-    },
-    {
-     "source": "매일경제",
-     "title": "“어쩐지 사표 던질 때 다들 말리더라”…‘매출 0원’ 사업자 36만명 육박",
-     "link": "https://www.mk.co.kr/news/economy/12241943",
-     "time": "2026-12-24 18:19"
-    }
-   ],
-   "id": "20261227-12"
-  },
-  {
-   "title": "피치, 한국 신용등급 'AA-' 유지…전망 '안정적'",
-   "media_count": 3,
-   "media": [
-    "SBS",
-    "경향신문",
-    "매일경제"
-   ],
-   "latest": "2026-12-25 09:58",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "피치, 한국 국가신용등급 ‘AA-’ 유지",
-     "link": "https://www.khan.co.kr/article/202612232111001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-25 09:58"
-    },
-    {
-     "source": "매일경제",
-     "title": "피치, 반도체 호황에도 韓신용등급 'AA-' 유지",
-     "link": "https://www.mk.co.kr/news/economy/12241777",
-     "time": "2026-12-24 08:07"
-    },
-    {
-     "source": "SBS",
-     "title": "피치, 한국 신용등급 'AA-' 유지…전망 '안정적'",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907630&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-24 06:23"
-    },
-    {
-     "source": "매일경제",
-     "title": "피치 “한국신용등급 ‘AA-’ 유지…2028년 성장률은 2.5% 전망”",
-     "link": "https://www.mk.co.kr/news/economy/12241696",
-     "time": "2026-12-24 05:17"
-    }
-   ],
-   "id": "20261227-13"
-  },
-  {
-   "title": "신한은행, 배우 장나라와 연말 '유기동물 사랑 나눔' 행사",
-   "media_count": 3,
-   "media": [
-    "매일경제",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "latest": "2026-12-25 18:13",
-   "items": [
-    {
-     "source": "한국경제",
-     "title": "[포토] 신한은행, ﻿유기동물 사랑 나눔 행사",
-     "link": "https://www.hankyung.com/article/2026122523661",
-     "time": "2026-12-25 18:13"
-    },
-    {
-     "source": "매일경제",
-     "title": "[포토] 신한은행, 장나라와 '유기동물 사랑 나눔'",
-     "link": "https://www.mk.co.kr/news/economy/12242512",
-     "time": "2026-12-25 02:42"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "신한은행, 배우 장나라와 연말 '유기동물 사랑 나눔' 행사",
-     "link": "https://www.yna.co.kr/view/AKR20261224048200002",
-     "time": "2026-12-24 09:51"
-    }
-   ],
-   "id": "20261227-14"
+   "id": "20261228-07"
   },
   {
    "title": "“공공기관 아니”라며 지방 이전 버티기…법적 근거 따져보니",
@@ -728,81 +358,81 @@
      "time": "2026-12-25 01:40"
     }
    ],
-   "id": "20261227-15"
+   "id": "20261228-08"
   },
   {
-   "title": "한은 노조, 세종 이전 추진 과정 국정조사 요구",
+   "title": "SK하이닉스, 반도체로 번 돈 AI에 투자…13.4조 펀드 출자",
    "media_count": 3,
    "media": [
     "경향신문",
-    "연합뉴스",
+    "동아일보",
     "한겨레"
    ],
    "latest": "2026-12-27 09:15",
    "items": [
     {
-     "source": "한겨레",
-     "title": "한은 이전, ‘사상 첫 파업’ 채비-‘세종 사무소 명시’ 입법 공방으로 확전",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293522.html",
+     "source": "경향신문",
+     "title": "AI 펀드에 100억달러 SK하닉 ‘통 큰 베팅’",
+     "link": "https://www.khan.co.kr/article/202612242033005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
      "time": "2026-12-27 09:15"
+    },
+    {
+     "source": "한겨레",
+     "title": "SK하이닉스, 반도체로 번 돈 AI에 투자…13.4조 펀드 출자",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1293492.html",
+     "time": "2026-12-25 09:58"
     },
     {
      "source": "경향신문",
-     "title": "한은 노조, 세종 이전 추진 과정 국정조사 요구",
-     "link": "https://www.khan.co.kr/article/202612241520011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-27 09:15"
+     "title": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자",
+     "link": "https://www.khan.co.kr/article/202612241034001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-25 09:58"
     },
     {
-     "source": "연합뉴스",
-     "title": "한은 노조, 세종 이전 추진 과정 국정조사 요구",
-     "link": "https://www.yna.co.kr/view/AKR20261224088100002",
-     "time": "2026-12-24 13:57"
-    },
-    {
-     "source": "한겨레",
-     "title": "한은 노조, 세종 이전 정부 발표에 “전면전”…사상 첫 파업 나서나",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293302.html",
-     "time": "2026-12-24 10:00"
+     "source": "동아일보",
+     "title": "하이닉스 “AI-반도체 펀드 100억달러 출자”… 분산투자 목적 펀드 조성 자금운용은 처음",
+     "link": "https://www.donga.com/news/Economy/article/all/20261224/135264947/2",
+     "time": "2026-12-25 01:40"
     }
    ],
-   "id": "20261227-16"
+   "id": "20261228-09"
   },
   {
-   "title": "새도약기금, 대부업체 연체채권 매입 가격 높이기로···대부업 참여확대 목적",
+   "title": "강태영 NH농협은행장 1년 연임",
    "media_count": 3,
    "media": [
     "경향신문",
-    "연합뉴스",
-    "한국경제"
+    "동아일보",
+    "한겨레"
    ],
    "latest": "2026-12-27 09:15",
    "items": [
     {
      "source": "경향신문",
-     "title": "새도약기금, 대부업체 연체채권 매입가격 올린다",
-     "link": "https://www.khan.co.kr/article/202612242030015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "title": "강태영 NH농협은행장 연임 성공",
+     "link": "https://www.khan.co.kr/article/202612242025005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
      "time": "2026-12-27 09:15"
     },
     {
      "source": "경향신문",
-     "title": "새도약기금, 대부업체 연체채권 매입 가격 높이기로···대부업 참여확대 목적",
-     "link": "https://www.khan.co.kr/article/202612241631001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "title": "강태영 NH농협은행장 1년 연임",
+     "link": "https://www.khan.co.kr/article/202612241500001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
      "time": "2026-12-27 09:15"
     },
     {
-     "source": "한국경제",
-     "title": "새도약기금, 대부업 연체채권 1조원어치 더 산다",
-     "link": "https://www.hankyung.com/article/2026122413371",
-     "time": "2026-12-24 17:38"
+     "source": "한겨레",
+     "title": "강태영 NH농협은행장, 임기 1년 연장…역대 두번째 연임",
+     "link": "https://www.hani.co.kr/arti/economy/finance/1293495.html",
+     "time": "2026-12-26 09:45"
     },
     {
-     "source": "연합뉴스",
-     "title": "새도약기금, 대부업체 연체채권 더 비싸게 산다…참여 확대",
-     "link": "https://www.yna.co.kr/view/AKR20261224082900002",
-     "time": "2026-12-24 14:00"
+     "source": "동아일보",
+     "title": "강태영 농협은행장 연임",
+     "link": "https://www.donga.com/news/Economy/article/all/20261224/135264967/2",
+     "time": "2026-12-25 01:40"
     }
    ],
-   "id": "20261227-17"
+   "id": "20261228-10"
   },
   {
    "title": "잇단 해킹에 기업들 사이버보험 가입 증가",
@@ -833,7 +463,310 @@
      "time": "2026-12-25 08:05"
     }
    ],
-   "id": "20261227-18"
+   "id": "20261228-11"
+  },
+  {
+   "title": "하도급업체 도면 무단으로 타사에 건넨 다원시스…공정위 고발",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-27 14:59",
+   "items": [
+    {
+     "source": "SBS",
+     "title": "하도급업체 도면 무단으로 타사에 건넨 다원시스…공정위 고발",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911235&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-27 14:59"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "하도급업체 도면 무단으로 타사에 건넨 다원시스…공정위 고발",
+     "link": "https://www.yna.co.kr/view/AKR20261224174400002",
+     "time": "2026-12-27 12:00"
+    },
+    {
+     "source": "뉴시스",
+     "title": "중소기업 도면 베껴 타업체에 넘긴 다원시스…공정위 고발",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923633",
+     "time": "2026-12-27 12:00"
+    }
+   ],
+   "id": "20261228-12"
+  },
+  {
+   "title": "서울 아파트 상승폭 4개월 연속 축소…하락 전망 확대",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "경향신문",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-27 16:56",
+   "items": [
+    {
+     "source": "SBS",
+     "title": "서울 아파트 상승폭 4개월 연속 축소…하락 전망 확대",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911339&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-27 16:56"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "서울 아파트 상승폭 4개월 연속 축소…집값 하락 전망 큰폭↑",
+     "link": "https://www.yna.co.kr/view/AKR20261227031600003",
+     "time": "2026-12-27 13:40"
+    },
+    {
+     "source": "경향신문",
+     "title": "서울 아파트값 4주 연속 하락···3년8개월 만에 최대 낙폭",
+     "link": "https://www.khan.co.kr/article/202612241516001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-27 09:15"
+    }
+   ],
+   "id": "20261228-13"
+  },
+  {
+   "title": "무협 \"내년 1분기도 수출 개선 전망…올 4분기보다는 둔화\"",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "latest": "2026-12-27 17:36",
+   "items": [
+    {
+     "source": "한국경제",
+     "title": "무협 \"내년 1분기도 수출 호조 이어질 것\"",
+     "link": "https://www.hankyung.com/article/2026122741211",
+     "time": "2026-12-27 17:36"
+    },
+    {
+     "source": "SBS",
+     "title": "무협 \"내년 1분기도 수출 개선 전망…올 4분기보다는 둔화\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911227&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-27 14:48"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "무협 \"내년 1분기도 수출 개선 전망…올 4분기보다는 둔화\"",
+     "link": "https://www.yna.co.kr/view/AKR20261227017500003",
+     "time": "2026-12-27 11:00"
+    }
+   ],
+   "id": "20261228-14"
+  },
+  {
+   "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "매일경제",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-28 02:17",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "한은 \"내년 물가 상당기간 2% 웃돌것\"",
+     "link": "https://www.mk.co.kr/news/economy/12243735",
+     "time": "2026-12-28 02:17"
+    },
+    {
+     "source": "SBS",
+     "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911237&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-27 14:43"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
+     "link": "https://www.yna.co.kr/view/AKR20261226048700002",
+     "time": "2026-12-27 12:00"
+    }
+   ],
+   "id": "20261228-15"
+  },
+  {
+   "title": "네이버클라우드 공공기관용 서비스 해킹…일부 관리자 정보 유출",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "동아일보",
+    "한겨레"
+   ],
+   "latest": "2026-12-28 09:26",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "네이버클라우드 공공기관용 서비스 해킹…일부 관리자 정보 유출",
+     "link": "https://www.hani.co.kr/arti/economy/it/1293728.html",
+     "time": "2026-12-28 09:26"
+    },
+    {
+     "source": "동아일보",
+     "title": "네이버클라우드 해킹, 공공기관 200곳 영향권",
+     "link": "https://www.donga.com/news/Economy/article/all/20261227/135273271/2",
+     "time": "2026-12-28 04:30"
+    },
+    {
+     "source": "경향신문",
+     "title": "은행연합회도 해킹…대출모집인 5만9천명 정보 유출",
+     "link": "https://www.khan.co.kr/article/202612242030005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-27 09:15"
+    },
+    {
+     "source": "경향신문",
+     "title": "네이버클라우드도 사이버 공격…고객사 관리자 정보 일부 유출",
+     "link": "https://www.khan.co.kr/article/202612252113001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-27 09:15"
+    },
+    {
+     "source": "동아일보",
+     "title": "네이버클라우드도 해킹 당해…공공기관용 서비스 관리자 정보 유출",
+     "link": "https://www.donga.com/news/Economy/article/all/20261225/135268278/1",
+     "time": "2026-12-25 21:05"
+    }
+   ],
+   "id": "20261228-16"
+  },
+  {
+   "title": "3년간 보험료 반값…1·2세대 실손, 5세대로 갈아타기 늘었다",
+   "media_count": 3,
+   "media": [
+    "동아일보",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-28 09:26",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "‘3년간 보험료 반값’…5세대 실손으로 갈아탄 1·2세대 23% 증가",
+     "link": "https://www.hani.co.kr/arti/economy/finance/1293798.html",
+     "time": "2026-12-28 09:26"
+    },
+    {
+     "source": "동아일보",
+     "title": "실손 반값 보험료에 5세대로 갈아타기 늘어",
+     "link": "https://www.donga.com/news/Economy/article/all/20261227/135272742/2",
+     "time": "2026-12-28 00:30"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "3년간 보험료 반값…1·2세대 실손, 5세대로 갈아타기 늘었다",
+     "link": "https://www.yna.co.kr/view/AKR20261226024500002",
+     "time": "2026-12-27 06:45"
+    }
+   ],
+   "id": "20261228-17"
+  },
+  {
+   "title": "오리온 협력사 포털·내부 시스템 해킹…개인정보 2천440건 유출",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2026-12-28 09:26",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "오리온 협력사 포털 등 해킹…이름·주민번호 포함 2440건 유출",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293790.html",
+     "time": "2026-12-28 09:26"
+    },
+    {
+     "source": "SBS",
+     "title": "오리온 협력사 포털·내부 시스템 해킹…개인정보 2천440건 유출",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911220&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-27 14:28"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "오리온 협력사 포털·내부 시스템 해킹…개인정보 2천440건 유출",
+     "link": "https://www.yna.co.kr/view/AKR20261227016300030",
+     "time": "2026-12-27 09:31"
+    }
+   ],
+   "id": "20261228-18"
+  },
+  {
+   "title": "투썸플레이스 전·현직 임직원 정보 유출…주민번호·급여 포함",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-28 09:26",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "투썸플레이스 전·현직 임직원 정보 유출…주민번호·급여 포함",
+     "link": "https://www.khan.co.kr/article/202612280908001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-28 09:26"
+    },
+    {
+     "source": "경향신문",
+     "title": "투썸플레이스 전·현직 임직원 정보 유출···주민번호·급여 포함",
+     "link": "https://www.khan.co.kr/article/202612280842011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-28 09:26"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "투썸플레이스 전·현직 임직원 정보 유출…주민번호·급여 포함",
+     "link": "https://www.yna.co.kr/view/AKR20261228022700030",
+     "time": "2026-12-28 08:34"
+    },
+    {
+     "source": "동아일보",
+     "title": "투썸플레이스, 전·현직 임직원 개인정보 유출…주민번호·급여 등 포함",
+     "link": "https://www.donga.com/news/Society/article/all/20261228/135273581/1",
+     "time": "2026-12-28 00:19"
+    }
+   ],
+   "id": "20261228-19"
+  },
+  {
+   "title": "백화점 설 선물세트 사전예약 “최대 60% 할인”",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "경향신문",
+    "동아일보"
+   ],
+   "latest": "2026-12-28 09:26",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "백화점업계, 28일부터 설 선물세트 사전예약 판매",
+     "link": "https://www.khan.co.kr/article/202612271047011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-28 09:26"
+    },
+    {
+     "source": "SBS",
+     "title": "백화점 3사, 설 선물세트 예약 판매…최대 60% 할인",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911586&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-28 07:36"
+    },
+    {
+     "source": "동아일보",
+     "title": "백화점 설 선물세트 사전예약 “최대 60% 할인”",
+     "link": "https://www.donga.com/news/Economy/article/all/20261227/135272754/2",
+     "time": "2026-12-28 00:30"
+    },
+    {
+     "source": "SBS",
+     "title": "백화점업계, 내일부터 설 선물 사전예약…\"최대 60% 할인\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910962&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-27 09:38"
+    }
+   ],
+   "id": "20261228-20"
   }
  ]
 }
