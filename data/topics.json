@@ -1,9 +1,9 @@
 {
- "made_at": "2026-12-28 00:26",
- "article_count": 1177,
+ "made_at": "2026-12-29 03:19",
+ "article_count": 1405,
  "topics": [
   {
-   "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정",
+   "title": "토스 계열사·제휴업체 임직원 개인정보 유출…외부 보안업체 해킹 여파",
    "media_count": 5,
    "media": [
     "SBS",
@@ -12,8 +12,20 @@
     "연합뉴스",
     "한겨레"
    ],
-   "latest": "2026-12-28 09:26",
+   "latest": "2026-12-29 11:59",
    "items": [
+    {
+     "source": "연합뉴스",
+     "title": "학술연구정보서비스도 해킹 피해…회원 개인정보 유출",
+     "link": "https://www.yna.co.kr/view/AKR20261229090900530",
+     "time": "2026-12-29 11:59"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "오뚜기 고객 개인정보 1천621건 유출…콜센터 협력사 서버 해킹",
+     "link": "https://www.yna.co.kr/view/AKR20261229088200030",
+     "time": "2026-12-29 11:39"
+    },
     {
      "source": "한겨레",
      "title": "관세청 “세관신고 웹 AI 해킹…86만명 개인정보 유출 추정”",
@@ -21,106 +33,37 @@
      "time": "2026-12-28 09:26"
     },
     {
+     "source": "한겨레",
+     "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293821.html",
+     "time": "2026-12-28 09:26"
+    },
+    {
      "source": "경향신문",
-     "title": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정”",
-     "link": "https://www.khan.co.kr/article/202612251455001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-27 09:15"
+     "title": "토스 계열사·제휴업체 임직원 개인정보 유출…외부 보안업체 해킹 여파",
+     "link": "https://www.khan.co.kr/article/202612272050001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-28 09:26"
+    },
+    {
+     "source": "경향신문",
+     "title": "삼성전자, 협력사 해킹에 개인정보 1600여건 유출···개보위 조사 착수",
+     "link": "https://www.khan.co.kr/article/202612271749001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-28 09:26"
+    },
+    {
+     "source": "SBS",
+     "title": "토스도 해킹 피해…계열사·제휴업체 임직원 개인정보 유출",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911472&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-27 19:14"
     },
     {
      "source": "동아일보",
      "title": "일본골프협회 해킹 당해…선수 1만2400명 개인정보 유출",
      "link": "https://www.donga.com/news/Sports/article/all/20261226/135268894/1",
      "time": "2026-12-26 11:06"
-    },
-    {
-     "source": "동아일보",
-     "title": "관세청 세관신고 사이트 해킹…입국자 86만명 개인정보 유출",
-     "link": "https://www.donga.com/news/Economy/article/all/20261226/135268343/2",
-     "time": "2026-12-26 01:40"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261225038052002",
-     "time": "2026-12-25 15:24"
-    },
-    {
-     "source": "SBS",
-     "title": "관세청 여행자 세관신고 웹 해킹…86만 명 개인정보 유출 추정",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909795&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-25 15:17"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정",
-     "link": "https://www.yna.co.kr/view/AKR20261225038051002",
-     "time": "2026-12-25 14:54"
-    },
-    {
-     "source": "동아일보",
-     "title": "관세청도 AI 해킹에 당했다…86만명 세관신고 정보 등 유출",
-     "link": "https://www.donga.com/news/Economy/article/all/20261225/135266490/1",
-     "time": "2026-12-25 14:52"
-    },
-    {
-     "source": "동아일보",
-     "title": "[속보]관세청도 AI 해킹에 당했다…86만명 세관신고 정보 등 유출",
-     "link": "https://www.donga.com/news/Economy/article/all/20261225/135266474/1",
-     "time": "2026-12-25 14:47"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
-     "link": "https://www.yna.co.kr/view/AKR20261225038000002",
-     "time": "2026-12-25 14:43"
     }
    ],
-   "id": "20261228-01"
-  },
-  {
-   "title": "KB금융, 올해 11월까지 생산적 금융 25조원 공급",
-   "media_count": 5,
-   "media": [
-    "경향신문",
-    "동아일보",
-    "매일경제",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "latest": "2026-12-28 09:26",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "KB금융, 올해 11월까지 생산적 금융 25조원 공급",
-     "link": "https://www.khan.co.kr/article/202612271942025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-28 09:26"
-    },
-    {
-     "source": "매일경제",
-     "title": "KB금융 \"올해 생산적 금융 1.5배 달성\"",
-     "link": "https://www.mk.co.kr/news/economy/12243734",
-     "time": "2026-12-28 02:17"
-    },
-    {
-     "source": "동아일보",
-     "title": "[단신]KB금융 11월까지 생산적 금융 25조원 공급 外",
-     "link": "https://www.donga.com/news/Economy/article/all/20261227/135272738/2",
-     "time": "2026-12-28 00:30"
-    },
-    {
-     "source": "한국경제",
-     "title": "KB금융, 생산적 금융에 올들어 총 25조원 공급",
-     "link": "https://www.hankyung.com/article/2026122740921",
-     "time": "2026-12-27 17:28"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "KB금융, 11월까지 생산적금융 25조원 공급…연간목표 153% 달성",
-     "link": "https://www.yna.co.kr/view/AKR20261226044700002",
-     "time": "2026-12-27 09:00"
-    }
-   ],
-   "id": "20261228-02"
+   "id": "20261229-01"
   },
   {
    "title": "SK하이닉스, 차세대 메모리 ‘HBM4E’ 8단 양산 개시",
@@ -170,7 +113,7 @@
      "time": "2026-12-27 09:12"
     }
    ],
-   "id": "20261228-03"
+   "id": "20261229-02"
   },
   {
    "title": "내년 1분기 제조업 경기전망↓…10곳 중 7곳 \"수비·비상 경영\"",
@@ -208,7 +151,45 @@
      "time": "2026-12-27 12:00"
     }
    ],
-   "id": "20261228-04"
+   "id": "20261229-03"
+  },
+  {
+   "title": "KB금융, 올해 11월까지 생산적 금융 25조원 공급",
+   "media_count": 4,
+   "media": [
+    "경향신문",
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "latest": "2026-12-28 09:26",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "KB금융, 올해 11월까지 생산적 금융 25조원 공급",
+     "link": "https://www.khan.co.kr/article/202612271942025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-28 09:26"
+    },
+    {
+     "source": "동아일보",
+     "title": "[단신]KB금융 11월까지 생산적 금융 25조원 공급 外",
+     "link": "https://www.donga.com/news/Economy/article/all/20261227/135272738/2",
+     "time": "2026-12-28 00:30"
+    },
+    {
+     "source": "한국경제",
+     "title": "KB금융, 생산적 금융에 올들어 총 25조원 공급",
+     "link": "https://www.hankyung.com/article/2026122740921",
+     "time": "2026-12-27 17:28"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "KB금융, 11월까지 생산적금융 25조원 공급…연간목표 153% 달성",
+     "link": "https://www.yna.co.kr/view/AKR20261226044700002",
+     "time": "2026-12-27 09:00"
+    }
+   ],
+   "id": "20261229-04"
   },
   {
    "title": "사회초년생에 종신보험 팔고 대출까지 권유…금감원 경고",
@@ -252,7 +233,7 @@
      "time": "2026-12-27 12:00"
     }
    ],
-   "id": "20261228-05"
+   "id": "20261229-05"
   },
   {
    "title": "부동산 상위 1%는 34억 vs 중간은 1억7000만원…1년새 격차 ‘무려 20배로’",
@@ -290,180 +271,133 @@
      "time": "2026-12-27 14:26"
     }
    ],
-   "id": "20261228-06"
+   "id": "20261229-06"
   },
   {
-   "title": "뉴욕증시, 미중 무역 휴전 연장에 상승 마감…‘산타랠리’ 기대감",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "뉴시스",
-    "동아일보"
-   ],
-   "latest": "2026-12-25 09:58",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "크리스마스 이브에 산타 왔나…코스피, 미중 휴전 연장에 1%대 상승 출발",
-     "link": "https://www.khan.co.kr/article/202612241001001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-25 09:58"
-    },
-    {
-     "source": "동아일보",
-     "title": "뉴욕증시, 미중 무역 휴전 연장에 상승 마감…‘산타랠리’ 기대감",
-     "link": "https://www.donga.com/news/Inter/article/all/20261225/135265458/1",
-     "time": "2026-12-25 04:08"
-    },
-    {
-     "source": "뉴시스",
-     "title": "뉴욕증시, 미중 무역 휴전 연장에 상승 마감…'산타랠리' 기대감",
-     "link": "https://www.newsis.com/view/NISX20261225_0003923834",
-     "time": "2026-12-25 03:56"
-    },
-    {
-     "source": "뉴시스",
-     "title": "[속보]뉴욕증시, 미중 무역 휴전 연장에 상승 마감…다우 0.79%↑",
-     "link": "https://www.newsis.com/view/NISX20261225_0003923833",
-     "time": "2026-12-25 03:08"
-    }
-   ],
-   "id": "20261228-07"
-  },
-  {
-   "title": "“공공기관 아니”라며 지방 이전 버티기…법적 근거 따져보니",
-   "media_count": 3,
+   "title": "투썸플레이스 전·현직 임직원 정보 유출…주민번호·급여 포함",
+   "media_count": 4,
    "media": [
     "SBS",
-    "동아일보",
-    "한겨레"
-   ],
-   "latest": "2026-12-27 09:15",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "“공공기관 아니”라며 지방 이전 버티기…법적 근거 따져보니",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293555.html",
-     "time": "2026-12-27 09:15"
-    },
-    {
-     "source": "SBS",
-     "title": "예보 노조, 공공기관 지방 이전 관련 공개토론회 요청",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910570&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-26 18:01"
-    },
-    {
-     "source": "동아일보",
-     "title": "공공기관 이전 반발에… 李 “책임있게 동참해야”",
-     "link": "https://www.donga.com/news/Economy/article/all/20261225/135265135/2",
-     "time": "2026-12-25 01:40"
-    }
-   ],
-   "id": "20261228-08"
-  },
-  {
-   "title": "SK하이닉스, 반도체로 번 돈 AI에 투자…13.4조 펀드 출자",
-   "media_count": 3,
-   "media": [
     "경향신문",
     "동아일보",
-    "한겨레"
-   ],
-   "latest": "2026-12-27 09:15",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "AI 펀드에 100억달러 SK하닉 ‘통 큰 베팅’",
-     "link": "https://www.khan.co.kr/article/202612242033005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-27 09:15"
-    },
-    {
-     "source": "한겨레",
-     "title": "SK하이닉스, 반도체로 번 돈 AI에 투자…13.4조 펀드 출자",
-     "link": "https://www.hani.co.kr/arti/economy/marketing/1293492.html",
-     "time": "2026-12-25 09:58"
-    },
-    {
-     "source": "경향신문",
-     "title": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자",
-     "link": "https://www.khan.co.kr/article/202612241034001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-25 09:58"
-    },
-    {
-     "source": "동아일보",
-     "title": "하이닉스 “AI-반도체 펀드 100억달러 출자”… 분산투자 목적 펀드 조성 자금운용은 처음",
-     "link": "https://www.donga.com/news/Economy/article/all/20261224/135264947/2",
-     "time": "2026-12-25 01:40"
-    }
-   ],
-   "id": "20261228-09"
-  },
-  {
-   "title": "강태영 NH농협은행장 1년 연임",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "동아일보",
-    "한겨레"
-   ],
-   "latest": "2026-12-27 09:15",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "강태영 NH농협은행장 연임 성공",
-     "link": "https://www.khan.co.kr/article/202612242025005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-27 09:15"
-    },
-    {
-     "source": "경향신문",
-     "title": "강태영 NH농협은행장 1년 연임",
-     "link": "https://www.khan.co.kr/article/202612241500001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-27 09:15"
-    },
-    {
-     "source": "한겨레",
-     "title": "강태영 NH농협은행장, 임기 1년 연장…역대 두번째 연임",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1293495.html",
-     "time": "2026-12-26 09:45"
-    },
-    {
-     "source": "동아일보",
-     "title": "강태영 농협은행장 연임",
-     "link": "https://www.donga.com/news/Economy/article/all/20261224/135264967/2",
-     "time": "2026-12-25 01:40"
-    }
-   ],
-   "id": "20261228-10"
-  },
-  {
-   "title": "잇단 해킹에 기업들 사이버보험 가입 증가",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "매일경제",
     "연합뉴스"
    ],
-   "latest": "2026-12-27 09:15",
+   "latest": "2026-12-28 10:08",
    "items": [
     {
-     "source": "경향신문",
-     "title": "잇단 해킹에 기업들 사이버보험 가입 증가",
-     "link": "https://www.khan.co.kr/article/202612251425001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-27 09:15"
+     "source": "SBS",
+     "title": "투썸플레이스 전·현직 임직원 정보 유출…생년월일, 국적 등 포함",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912067&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-28 10:08"
     },
     {
-     "source": "매일경제",
-     "title": "AI 해킹에 잇단 정보유출 … 사이버보험 찾는 기업 급증",
-     "link": "https://www.mk.co.kr/news/economy/12242998",
-     "time": "2026-12-26 02:15"
+     "source": "경향신문",
+     "title": "투썸플레이스 전·현직 임직원 정보 유출…주민번호·급여 포함",
+     "link": "https://www.khan.co.kr/article/202612280908001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-28 09:26"
+    },
+    {
+     "source": "경향신문",
+     "title": "투썸플레이스 전·현직 임직원 정보 유출···주민번호·급여 포함",
+     "link": "https://www.khan.co.kr/article/202612280842011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-28 09:26"
     },
     {
      "source": "연합뉴스",
-     "title": "잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월",
-     "link": "https://www.yna.co.kr/view/AKR20261224157700002",
-     "time": "2026-12-25 08:05"
+     "title": "투썸플레이스 전·현직 임직원 정보 유출…주민번호·급여 포함",
+     "link": "https://www.yna.co.kr/view/AKR20261228022700030",
+     "time": "2026-12-28 08:34"
+    },
+    {
+     "source": "동아일보",
+     "title": "투썸플레이스, 전·현직 임직원 개인정보 유출…주민번호·급여 등 포함",
+     "link": "https://www.donga.com/news/Society/article/all/20261228/135273581/1",
+     "time": "2026-12-28 00:19"
     }
    ],
-   "id": "20261228-11"
+   "id": "20261229-07"
+  },
+  {
+   "title": "DL이앤씨 노조, 갑질 논란 이해욱 회장 고발…직접 사과 요구",
+   "media_count": 4,
+   "media": [
+    "SBS",
+    "경향신문",
+    "뉴시스",
+    "한겨레"
+   ],
+   "latest": "2026-12-28 19:36",
+   "items": [
+    {
+     "source": "SBS",
+     "title": "DL이앤씨 노조, 갑질 논란 이해욱 회장 고발…직접 사과 요구",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912777&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-28 19:36"
+    },
+    {
+     "source": "뉴시스",
+     "title": "DL이앤씨 노조, 이해욱 경찰 고발…\"직원에 직접 사과하라\"(종합)",
+     "link": "https://www.newsis.com/view/NISX20261228_0003926187",
+     "time": "2026-12-28 16:07"
+    },
+    {
+     "source": "한겨레",
+     "title": "‘심야 갑질’ 이해욱 DL 회장, 이사회서 사과…노조, 경찰 고소 예정",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293607.html",
+     "time": "2026-12-27 09:15"
+    },
+    {
+     "source": "경향신문",
+     "title": "‘불금에 심야 소집 갑질 논란’ 이해욱 DL 회장, 25일 만에 이사회서 사과",
+     "link": "https://www.khan.co.kr/article/202612241444001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-26 09:45"
+    }
+   ],
+   "id": "20261229-08"
+  },
+  {
+   "title": "국토부 “한은 ‘발권력 동원’ 거부해서 ‘세종 보복 이전’? 사실 아냐”",
+   "media_count": 4,
+   "media": [
+    "SBS",
+    "경향신문",
+    "뉴시스",
+    "한겨레"
+   ],
+   "latest": "2026-12-29 12:19",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "국토부 “한은 ‘발권력 동원’ 거부해서 ‘세종 보복 이전’? 사실 아냐”",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293956.html",
+     "time": "2026-12-29 12:19"
+    },
+    {
+     "source": "SBS",
+     "title": "한은 이전은 보복 조치?…정부 '강력 대응' 경고",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913538&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-29 07:28"
+    },
+    {
+     "source": "뉴시스",
+     "title": "정부, 한은 세종 이전 의혹 5가지 반박…\"발권력 동원 요구 없었다\"",
+     "link": "https://www.newsis.com/view/NISX20261228_0003925974",
+     "time": "2026-12-28 14:35"
+    },
+    {
+     "source": "SBS",
+     "title": "국토부 \"한국은행 이전, 대통령실 압력 행사설 사실 아냐\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912517&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-28 13:23"
+    },
+    {
+     "source": "경향신문",
+     "title": "한은 노조, 세종 이전 추진 과정 국정조사 요구",
+     "link": "https://www.khan.co.kr/article/202612241520011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-27 09:15"
+    }
+   ],
+   "id": "20261229-09"
   },
   {
    "title": "하도급업체 도면 무단으로 타사에 건넨 다원시스…공정위 고발",
@@ -494,7 +428,7 @@
      "time": "2026-12-27 12:00"
     }
    ],
-   "id": "20261228-12"
+   "id": "20261229-10"
   },
   {
    "title": "서울 아파트 상승폭 4개월 연속 축소…하락 전망 확대",
@@ -525,7 +459,7 @@
      "time": "2026-12-27 09:15"
     }
    ],
-   "id": "20261228-13"
+   "id": "20261229-11"
   },
   {
    "title": "무협 \"내년 1분기도 수출 개선 전망…올 4분기보다는 둔화\"",
@@ -556,7 +490,7 @@
      "time": "2026-12-27 11:00"
     }
    ],
-   "id": "20261228-14"
+   "id": "20261229-12"
   },
   {
    "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
@@ -587,7 +521,7 @@
      "time": "2026-12-27 12:00"
     }
    ],
-   "id": "20261228-15"
+   "id": "20261229-13"
   },
   {
    "title": "네이버클라우드 공공기관용 서비스 해킹…일부 관리자 정보 유출",
@@ -622,15 +556,9 @@
      "title": "네이버클라우드도 사이버 공격…고객사 관리자 정보 일부 유출",
      "link": "https://www.khan.co.kr/article/202612252113001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
      "time": "2026-12-27 09:15"
-    },
-    {
-     "source": "동아일보",
-     "title": "네이버클라우드도 해킹 당해…공공기관용 서비스 관리자 정보 유출",
-     "link": "https://www.donga.com/news/Economy/article/all/20261225/135268278/1",
-     "time": "2026-12-25 21:05"
     }
    ],
-   "id": "20261228-16"
+   "id": "20261229-14"
   },
   {
    "title": "3년간 보험료 반값…1·2세대 실손, 5세대로 갈아타기 늘었다",
@@ -661,7 +589,7 @@
      "time": "2026-12-27 06:45"
     }
    ],
-   "id": "20261228-17"
+   "id": "20261229-15"
   },
   {
    "title": "오리온 협력사 포털·내부 시스템 해킹…개인정보 2천440건 유출",
@@ -692,44 +620,7 @@
      "time": "2026-12-27 09:31"
     }
    ],
-   "id": "20261228-18"
-  },
-  {
-   "title": "투썸플레이스 전·현직 임직원 정보 유출…주민번호·급여 포함",
-   "media_count": 3,
-   "media": [
-    "경향신문",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-28 09:26",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "투썸플레이스 전·현직 임직원 정보 유출…주민번호·급여 포함",
-     "link": "https://www.khan.co.kr/article/202612280908001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-28 09:26"
-    },
-    {
-     "source": "경향신문",
-     "title": "투썸플레이스 전·현직 임직원 정보 유출···주민번호·급여 포함",
-     "link": "https://www.khan.co.kr/article/202612280842011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-28 09:26"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "투썸플레이스 전·현직 임직원 정보 유출…주민번호·급여 포함",
-     "link": "https://www.yna.co.kr/view/AKR20261228022700030",
-     "time": "2026-12-28 08:34"
-    },
-    {
-     "source": "동아일보",
-     "title": "투썸플레이스, 전·현직 임직원 개인정보 유출…주민번호·급여 등 포함",
-     "link": "https://www.donga.com/news/Society/article/all/20261228/135273581/1",
-     "time": "2026-12-28 00:19"
-    }
-   ],
-   "id": "20261228-19"
+   "id": "20261229-16"
   },
   {
    "title": "백화점 설 선물세트 사전예약 “최대 60% 할인”",
@@ -766,7 +657,137 @@
      "time": "2026-12-27 09:38"
     }
    ],
-   "id": "20261228-20"
+   "id": "20261229-17"
+  },
+  {
+   "title": "외환당국-국민연금, 외환스와프 650억달러 계약 1년 연장",
+   "media_count": 3,
+   "media": [
+    "뉴시스",
+    "매일경제",
+    "한겨레"
+   ],
+   "latest": "2026-12-29 12:19",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "외환당국-국민연금, 외환스와프 650억달러 계약 1년 연장",
+     "link": "https://www.hani.co.kr/arti/economy/finance/1293963.html",
+     "time": "2026-12-29 12:19"
+    },
+    {
+     "source": "매일경제",
+     "title": "외환당국·국민연금 외환스왑 1년 연장",
+     "link": "https://www.mk.co.kr/news/economy/12244427",
+     "time": "2026-12-29 02:42"
+    },
+    {
+     "source": "뉴시스",
+     "title": "외환당국·국민연금, 외환스와프 내년 말까지 연장",
+     "link": "https://www.newsis.com/view/NISX20261228_0003925971",
+     "time": "2026-12-28 14:18"
+    }
+   ],
+   "id": "20261229-18"
+  },
+  {
+   "title": "한국, 세계 4번째 ‘특허 300만호’",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "한국경제"
+   ],
+   "latest": "2026-12-29 12:19",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "한국, 세계 4번째 ‘특허 300만호’",
+     "link": "https://www.khan.co.kr/article/202612282102025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-29 12:19"
+    },
+    {
+     "source": "경향신문",
+     "title": "염료 제조법에서 AI 반도체까지···한국, 세계 4번째 ‘특허 300만호’ 달성",
+     "link": "https://www.khan.co.kr/article/202612281342001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-29 12:19"
+    },
+    {
+     "source": "뉴시스",
+     "title": "국토지리정보원, 최신 세계·한국 지도 교육 현장에 보급",
+     "link": "https://www.newsis.com/view/NISX20261227_0003924650",
+     "time": "2026-12-27 11:00"
+    },
+    {
+     "source": "한국경제",
+     "title": "\"일본 대신 한국 간다\"…韓·中 하늘길 30% 늘어 세계 1위",
+     "link": "https://www.hankyung.com/article/202612251894i",
+     "time": "2026-12-27 08:00"
+    }
+   ],
+   "id": "20261229-19"
+  },
+  {
+   "title": "금감원, 4대 금융지주 은행장 인선 집중점검…농협금융은 제외",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "경향신문",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-29 12:19",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "금감원, 4대 금융지주 은행장 선임절차 점검…농협금융은 제외",
+     "link": "https://www.khan.co.kr/article/202612281620011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-29 12:19"
+    },
+    {
+     "source": "SBS",
+     "title": "금감원, 4대 금융지주 은행장 인선 집중점검…농협금융은 제외",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912077&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-28 10:00"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "금감원, 4대 금융지주 은행장 인선 집중점검…농협금융은 제외",
+     "link": "https://www.yna.co.kr/view/AKR20261227034100002",
+     "time": "2026-12-28 06:13"
+    }
+   ],
+   "id": "20261229-20"
+  },
+  {
+   "title": "‘신한 슈퍼SOL’ 월간 활성 이용자, 1300만 명 돌파…“경계 허문 결과”",
+   "media_count": 3,
+   "media": [
+    "동아일보",
+    "매일경제",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-29 19:43",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "신한 슈퍼SOL 이용자 1300만명 돌파…금융지주 ‘슈퍼앱’ 경쟁 가열",
+     "link": "https://www.mk.co.kr/news/economy/12244898",
+     "time": "2026-12-29 19:43"
+    },
+    {
+     "source": "동아일보",
+     "title": "‘신한 슈퍼SOL’ 월간 활성 이용자, 1300만 명 돌파…“경계 허문 결과”",
+     "link": "https://www.donga.com/news/Economy/article/all/20261229/135282453/1",
+     "time": "2026-12-29 11:04"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "신한 슈퍼쏠 월간 활성 이용자 1천300만명 돌파",
+     "link": "https://www.yna.co.kr/view/AKR20261229065000002",
+     "time": "2026-12-29 10:41"
+    }
+   ],
+   "id": "20261229-21"
   }
  ]
 }
