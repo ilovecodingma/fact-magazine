@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-29 03:19",
+ "collected_at": "2026-12-30 01:44",
  "log": [
   {
    "source": "연합뉴스",
@@ -61,6 +61,3446 @@
    "source": "매일경제",
    "section": "경제",
    "kind": "경제지",
+   "title": "‘중고차는 현기차’ 국룰 올해도 통했다…아들은 아반떼, 아빠는 그랜저",
+   "link": "https://www.mk.co.kr/news/economy/12245824",
+   "time": "2026-12-30 19:07"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "가계 예대금리차 석 달 만에 다시 확대",
+   "link": "https://www.mk.co.kr/news/economy/12245823",
+   "time": "2026-12-30 19:06"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "현대모비스, 중국 사업 탄력받는다…한국씨티은행과 ‘묶인 자금’ 활용길 열어",
+   "link": "https://www.mk.co.kr/news/economy/12245820",
+   "time": "2026-12-30 19:02"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "푸본현대생명, 양성종양부터 항암치료까지 보장 ‘100세까지 암케어보험’ 선봬",
+   "link": "https://www.mk.co.kr/news/economy/12245727",
+   "time": "2026-12-30 18:07"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "[속보] 11월 생산 0.6% 증가·소매판매 1.8% 감소…투자도 1.3%↓",
+   "link": "https://www.mk.co.kr/news/economy/12245690",
+   "time": "2026-12-30 17:03"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "구글 뚫렸다…해커에 차세대 AI ‘제미나이4’ 코드 도난",
+   "link": "https://www.mk.co.kr/news/it/12245656",
+   "time": "2026-12-30 15:58"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "‘건설업 쇼크’ 직격탄…수도권·비수도권 성장 격차 2020년 이후 최대",
+   "link": "https://www.hani.co.kr/arti/economy/economy_general/1294139.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "최태원 신년사 “수출 성과, 기술·사람에 재투자…규제 체계 개선해야”",
+   "link": "https://www.hani.co.kr/arti/economy/marketing/1294137.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "가계대출 금리 5.11%, 3년9개월 만에 ‘최고’…주담대는 7개월 만에 하락",
+   "link": "https://www.hani.co.kr/arti/economy/economy_general/1294136.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "부동산 본PF 연체율 4% 넘었다…4개 분기 연속 상승",
+   "link": "https://www.hani.co.kr/arti/economy/finance/1294135.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "윤진식 무역협회장 신년사 “정부와 긴밀 협력…민간 통상외교 강화”",
+   "link": "https://www.hani.co.kr/arti/economy/marketing/1294134.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "방송 협찬 규제 풀고, 온라인 폐차 중개 허용…‘경쟁제한 규제’ 20건 개선",
+   "link": "https://www.hani.co.kr/arti/economy/economy_general/1294131.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "영풍·MBK, 고려아연 ‘독립적 감사위원 후보’ 공개모집한다",
+   "link": "https://www.hani.co.kr/arti/economy/economy_general/1294127.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "카카오클라우드도 해킹…관리계정 탈취에 비밀번호 일부 해독 정황",
+   "link": "https://www.hani.co.kr/arti/economy/it/1294124.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "코스닥 IPO 시장, 10년 전보다도 ‘위축’…16개사 상장 연기",
+   "link": "https://www.hani.co.kr/arti/economy/finance/1294121.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "연말 기업심리 ‘찬바람’…새해 전망은 더 싸늘해졌다",
+   "link": "https://www.hani.co.kr/arti/economy/economy_general/1294083.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "국내 생산, 한달 만에 증가로 전환…소비·설비투자는 감소",
+   "link": "https://www.hani.co.kr/arti/economy/economy_general/1294266.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "6개월 더 묶인 서울·경기 ‘토허구역’…내년 하반기엔 풀릴까",
+   "link": "https://www.hani.co.kr/arti/economy/property/1294249.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "산은 노조, ‘지방이전 반대’ 정치인 후원·정당 가입 독려 논란",
+   "link": "https://www.hani.co.kr/arti/economy/finance/1294248.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "‘연봉 8500만원’ 소득세 40만원 줄어…과세기반 더 약화 우려",
+   "link": "https://www.hani.co.kr/arti/economy/economy_general/1294244.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "은행 점포 ‘9시30분 개점’, 내년 4월1일부터 시행…신한은행 첫 합의",
+   "link": "https://www.hani.co.kr/arti/economy/finance/1294203.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "딜링룸 사람들의 ‘롤러코스피’…꽃가루 허탈하게 치웠네 [인터뷰]",
+   "link": "https://www.hani.co.kr/arti/economy/finance/1294194.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "2026년 성탄·연말 특수 실종…서울 외식업 매출 3주 연속 감소",
+   "link": "https://www.hani.co.kr/arti/economy/finance/1294193.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "코스피, 쿠바 공습에도 상승 마감…“향후 미·중 관계가 변수”",
+   "link": "https://www.hani.co.kr/arti/economy/finance/1294191.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "임원 보수 공시서 ‘스톡옵션 왜곡’ 없앤다…주가 변동 반영",
+   "link": "https://www.hani.co.kr/arti/economy/finance/1294189.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "쿠바 공습에도 유가 의외의 하락 안정세…“확전 가능성 제한적”",
+   "link": "https://www.hani.co.kr/arti/economy/economy_general/1294188.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "300원짜리 300배 뻥튀겨 수출입실적 조작…4666억 무역범죄 적발",
+   "link": "https://www.hani.co.kr/arti/economy/economy_general/1294186.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "‘LGU+ 서버 폐기’ 수사 마무리…위약금 면제 검토에 SKT·KT 기대감",
+   "link": "https://www.hani.co.kr/arti/economy/it/1294183.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "[단독] LG CNS 해킹 조사 중에 추가 침해…“연계성 확인 중”",
+   "link": "https://www.hani.co.kr/arti/economy/it/1294178.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "AI로 비슷한 가격 형성에…세계 곳곳 담합 제재·소송 잇따라",
+   "link": "https://www.hani.co.kr/arti/economy/economy_general/1294173.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "가맹점주 10% 이상 모이면 가맹본부 상대 ‘협상권’ 생긴다",
+   "link": "https://www.hani.co.kr/arti/economy/economy_general/1294172.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "[단독] 대출 조이자 ‘부모 찬스’…서울 2030 집주인 60%, 가족 자금 동원",
+   "link": "https://www.hani.co.kr/arti/economy/property/1294166.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "양극화 대응할 ‘대통령 자문기구’…민생대전환위원회 출범한다",
+   "link": "https://www.hani.co.kr/arti/economy/economy_general/1294164.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "“총회 의결 없이 계약 체결”…정비사업 위법행위 244건 무더기 적발",
+   "link": "https://www.hani.co.kr/arti/economy/economy_general/1294162.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "‘휴머노이드 배터리 방전되면 스쿼트 자세’…정부, 첫 안전 가이드 발표",
+   "link": "https://www.hani.co.kr/arti/economy/economy_general/1294161.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "한겨레",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "서소문고가 붕괴는 ‘인재’…설계와 달리 시공하고 위험 신호도 외면",
+   "link": "https://www.hani.co.kr/arti/economy/economy_general/1294150.html",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "첫째 낳으면 1000만원 ‘아이맞이지원금’ 준다···세종시장 “행정수도 특별법 제정 총력”",
+   "link": "https://www.khan.co.kr/article/202612301006001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "‘지옥철’ 김포골드라인 31일부터 전동차 추가 투입···“출근길 배차 2분 10초로 단축”",
+   "link": "https://www.khan.co.kr/article/202612300944001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "데이터처 “한국경제 사이클 2022년 9월 정점···이후 하강 추세”",
+   "link": "https://www.khan.co.kr/article/202612300832011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "[속보]고금리·고물가·주식부진에 소비 두달 연속 하락···전년대비로는 하반기 내내 소비 부진 이어져",
+   "link": "https://www.khan.co.kr/article/202612300800001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "마이크론 7거래일 연속 하락···깊어지는 반도체 부진",
+   "link": "https://www.khan.co.kr/article/202612300702001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "격변하는 쇼핑 패러다임 ‘역대급 실적’ 빅3는 초긴장 중···고객 뒤 ‘AI 취향’까지 맞춰야 산다[경제밥도둑]",
+   "link": "https://www.khan.co.kr/article/202612300700001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "서울시, 민간 도심복합개발사업 운영기준 마련···“내실있는 개발 지원”",
+   "link": "https://www.khan.co.kr/article/202612300600151/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "자본시장 키운다더니···IPO 자금조달 7년 만에 ‘최저’, 코스피 상장은 단 1건",
+   "link": "https://www.khan.co.kr/article/202612300600091/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "지방 이전 막으려 정당 가입 독려한 산은 노조 “여야 안 가리고 자발적 참여”",
+   "link": "https://www.khan.co.kr/article/202612292249001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "“스트레스 때문에”···먹이로 유인해 비둘기 날개·꽁지깃 자른 60대 송치",
+   "link": "https://www.khan.co.kr/article/202612292134001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "소득세 하위 두 구간 과표 상향…연봉 5000만원 직장인, 세금 19만원 줄어든다",
+   "link": "https://www.khan.co.kr/article/202612292117015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "수도권 2% 성장할 때 비수도권 0.2%…코로나 이후 최대 격차",
+   "link": "https://www.khan.co.kr/article/202612292059005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "[서울25]서초구, 공공시설 순환 버스 통합 운영",
+   "link": "https://www.khan.co.kr/article/202612292048005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "경찰, 영덕군청 압수수색…‘산불 위험목 제거 사업’ 비리 의혹 수사",
+   "link": "https://www.khan.co.kr/article/202612292037001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "[이윤학의 삼코노미]직장은 은퇴해도, 일과 돈은 은퇴시키지 마라",
+   "link": "https://www.khan.co.kr/article/202612292019005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "아파트 공공보행통로, 단지 계획부터 ‘상시개방’ 명시",
+   "link": "https://www.khan.co.kr/article/202612292017015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "삼성, 1만명 넘는 ‘AI 청년 인재’ 육성",
+   "link": "https://www.khan.co.kr/article/202612292017005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "10년간 ‘역대 최대’ 230조 투입…전국 철도망 23% 늘린다",
+   "link": "https://www.khan.co.kr/article/202612292016025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "악성코드 뺨치는 클로드, PC 개인정보 무단 수집",
+   "link": "https://www.khan.co.kr/article/202612292016015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "변전소 건설 7년 반 걸리는데…정부 “4년 내 113곳 신설”",
+   "link": "https://www.khan.co.kr/article/202612292016005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "‘수출 1조달러’ 시대에도 고달픈 민생…“온기 확산” 입 모은 경제3단체장",
+   "link": "https://www.khan.co.kr/article/202612292015005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "[포토뉴스]포항 해녀가 직접 딴 ‘자연산 전복’ 맛보세요",
+   "link": "https://www.khan.co.kr/article/202612292014035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "“코스피 7764 찍어야 개미 본전”",
+   "link": "https://www.khan.co.kr/article/202612292014025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "내년 국고채 ‘220조원’ 1만원으로도 국채 투자",
+   "link": "https://www.khan.co.kr/article/202612292014015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "하나금융, 장애인 복지시설 15곳 차량 지원",
+   "link": "https://www.khan.co.kr/article/202612292014005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "기상 악화·구제역 확산 우려에 해맞이 행사 줄줄이 취소···“호미곶 차량 못 가요”",
+   "link": "https://www.khan.co.kr/article/202612291909001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "강호동 농협중앙회장, 겨울 재해현장 방문해 총력 지원 당부",
+   "link": "https://www.khan.co.kr/article/202612291907001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "개인투자용 국채 1만원부터 가입 가능해진다···‘생산적ISA’로 담으면 비과세",
+   "link": "https://www.khan.co.kr/article/202612291744001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "지주사 ‘울타리 밖 계열사’ 469개로 1년 새 22% 증가···절반 이상 재벌 사익편취 규제 대상",
+   "link": "https://www.khan.co.kr/article/202612291706001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "아파트 공공보행통로, 앞으로 개발할 때부터 ‘상시 개방’ 명시해야",
+   "link": "https://www.khan.co.kr/article/202612291704001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "‘AI 청년 인재 육성’ 삼성 SSFAY 15기 수료…누적 취업자 1만명",
+   "link": "https://www.khan.co.kr/article/202612291700001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "10년간 230조 투입해 전국 철도망 23% 늘린다···GTX-D·E·F 놓고 지방 철도 확충",
+   "link": "https://www.khan.co.kr/article/202612291655001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "기업 수익성 반등에도 ‘K자형 양극화’ 심화…산업연구원 “이익 확산 정책 필요”",
+   "link": "https://www.khan.co.kr/article/202612291558001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "부동산PF 금융규제 완화 내년 6월까지 연장",
+   "link": "https://www.khan.co.kr/article/202612291556001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "내년부터 상장사 공시에서 어느 회사가 육아휴직 잘 쓰나 쉽게 본다",
+   "link": "https://www.khan.co.kr/article/202612291555001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "서소문고가 붕괴 사고, 내부 구조재 최대 96% 부식 “사고 피할 수 없었다”",
+   "link": "https://www.khan.co.kr/article/202612291550001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "반도체로 올랐던 기업 체감 경기, 연말에 두 달째 악화··· 내년엔 더 내려가",
+   "link": "https://www.khan.co.kr/article/202612291544001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "가덕도·대구경북·울릉 신공항 등에 12조8000억원…인천공항은 1터미널 리모델링만",
+   "link": "https://www.khan.co.kr/article/202612291542001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "정부, 2030년까지 154&#13240; 변전소 113개 구축 속도전…정말 가능할까?",
+   "link": "https://www.khan.co.kr/article/202612291534001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "‘앱 구독·택배 등 비대면 서비스’ 최근 3년사이 최대 피해",
+   "link": "https://www.khan.co.kr/article/202612291524011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "밀린 카톡 요약부터 송금까지 말 한마디로…카카오 AI 비서 ‘하츠’ 시범 서비스",
+   "link": "https://www.khan.co.kr/article/202612291513011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "DL이앤씨, 해운대 ‘e편한세상 센텀 리버루체’ 30일 당첨 발표",
+   "link": "https://www.khan.co.kr/article/202612291511001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "신세계V “AI가 골라주자 지갑 열었다” 한달만 구매전환율 2배 증가",
+   "link": "https://www.khan.co.kr/article/202612291510001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "카카오클라우드도 뚫렸다…한 달 새 국내 클라우드 3사 줄줄이 해킹",
+   "link": "https://www.khan.co.kr/article/202612291508001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "클로드 무단 개인정보 수집 논란…미공개 연구 유출 의혹 이어 ‘AI 불안’ 증폭",
+   "link": "https://www.khan.co.kr/article/202612291507001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "‘스텔스 증세’ 막아라···연봉 5천만원 직장인 세금 19만원 줄어든다",
+   "link": "https://www.khan.co.kr/article/202612291448011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "식품 사막화 막자…충북도, 내년부터 ‘달리는 만물상’ 사업 추진",
+   "link": "https://www.khan.co.kr/article/202612291414001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "트럼프 “중·러 아닌 연준이 가장 위험한 적”···또 금리 인하 압박",
+   "link": "https://www.khan.co.kr/article/202612291356001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "옹진군 북도면 4개 섬 모두 이어진다···‘장봉도~모도 연도교’ 예타 통과",
+   "link": "https://www.khan.co.kr/article/202612291334001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "경향신문",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "창원시 청년들 전출 사유 31%가 ‘직업’···고령가구 급증",
+   "link": "https://www.khan.co.kr/article/202612291300001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+   "time": "2026-12-30 10:44"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "정부·통합시·기업이 함께 그린 호남 반도체산단 청사진",
+   "link": "https://www.yna.co.kr/view/AKR20261230065600054",
+   "time": "2026-12-30 10:40"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "한 총리 \"주택시장 하향 안정 흐름…전월세 시장은 불안요인 여전\"",
+   "link": "https://www.newsis.com/view/NISX20261230_0003929095",
+   "time": "2026-12-30 10:40"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "11월 산업생산 0.6% 반등에도 소비 '냉랭'…정부 \"온기 확산에 시간 필요\"(종합2보)",
+   "link": "https://www.newsis.com/view/NISX20261230_0003929001",
+   "time": "2026-12-30 10:40"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "LG생활건강, 모발 에센스 '블루 펩타이드 에센스' 출시",
+   "link": "https://www.yna.co.kr/view/AKR20261230036700030",
+   "time": "2026-12-30 10:39"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "[인천소식] 남동구, 골목길에 첫 도로 열선 설치",
+   "link": "https://www.yna.co.kr/view/AKR20261230070800065",
+   "time": "2026-12-30 10:39"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "'이재명 아들 군면제' 허위글 올린 이수정 경기대 교수 해임",
+   "link": "https://www.yna.co.kr/view/AKR20261230068800061",
+   "time": "2026-12-30 10:37"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "삼성물산, 광주 신가동 재개발 수주…호남 첫 래미안",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928991",
+   "time": "2026-12-30 10:36"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[美 쿠바 공습] 에너지 안보 내세운 美…전문가들, 위협 가능성에 의문",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928904",
+   "time": "2026-12-30 10:35"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[인사] 교보증권",
+   "link": "https://www.yna.co.kr/view/AKR20261230069200008",
+   "time": "2026-12-30 10:34"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "새해 보험 뭐가 달라지나…미청구 실손보험금 한눈에",
+   "link": "https://www.yna.co.kr/view/AKR20261230066300002",
+   "time": "2026-12-30 10:34"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "[게임스냅] 라이온하트스튜디오, 임직원 바자회 수익금 2천만원 기부",
+   "link": "https://www.yna.co.kr/view/AKR20261230068600017",
+   "time": "2026-12-30 10:34"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "[게시판] HS효성그룹, 연말 이웃사랑 성금 2억원 기탁",
+   "link": "https://www.yna.co.kr/view/AKR20261230066400003",
+   "time": "2026-12-30 10:34"
+  },
+  {
+   "source": "SBS",
+   "section": "경제",
+   "kind": "방송사",
+   "title": "\"캐리어 1개당 2천 원\"…제주 택시 요금 인상안 보니",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915387&plink=RSSLINK&cooper=RSSREADER",
+   "time": "2026-12-30 10:34"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "전북교육청, 사립유치원 무상교육 3세까지 확대…월 20만5천원",
+   "link": "https://www.yna.co.kr/view/AKR20261230065200055",
+   "time": "2026-12-30 10:32"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "[인사] 연세대학교 의료원",
+   "link": "https://www.yna.co.kr/view/AKR20261230066100530",
+   "time": "2026-12-30 10:32"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "E1, 1월 LPG 국내 공급가격 동결…프로판 ㎏당 1천623원",
+   "link": "https://www.yna.co.kr/view/AKR20261230065100003",
+   "time": "2026-12-30 10:31"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "울주군, 행안부 마을기업 정책평가 '장려'…특교세 5천만원 확보",
+   "link": "https://www.yna.co.kr/view/AKR20261230062900057",
+   "time": "2026-12-30 10:31"
+  },
+  {
+   "source": "SBS",
+   "section": "경제",
+   "kind": "방송사",
+   "title": "LG '스마일 프로젝트'…사진 공모전 이어 신년 다큐",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915842&plink=RSSLINK&cooper=RSSREADER",
+   "time": "2026-12-30 10:31"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+   "link": "https://www.yna.co.kr/view/AKR20261230063300011",
+   "time": "2026-12-30 10:30"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "내년 봄 안양천을 달린다…'양천마라톤' 참가자 모집",
+   "link": "https://www.yna.co.kr/view/AKR20261230067300004",
+   "time": "2026-12-30 10:30"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "iM증권, 정기 조직 개편…디지털플랫폼 부문 신설",
+   "link": "https://www.yna.co.kr/view/AKR20261230064300008",
+   "time": "2026-12-30 10:29"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "강원도, 빈집 정비·활용 정책 성과…대통령·장관 표창",
+   "link": "https://www.yna.co.kr/view/AKR20261230067200062",
+   "time": "2026-12-30 10:29"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "전주대∼서울 시외버스, 내달 11일부터 국민연금공단 경유",
+   "link": "https://www.yna.co.kr/view/AKR20261230062300055",
+   "time": "2026-12-30 10:28"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "인천시·시교육청, G20 유치 협력…중고생 200여명 홍보 참여",
+   "link": "https://www.yna.co.kr/view/AKR20261230067500065",
+   "time": "2026-12-30 10:28"
+  },
+  {
+   "source": "SBS",
+   "section": "경제",
+   "kind": "방송사",
+   "title": "'비대면진료 규제 완화' 조정안 마련…초진도 음성 통화 허용안",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915841&plink=RSSLINK&cooper=RSSREADER",
+   "time": "2026-12-30 10:28"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[인사] DB증권·DB자산운용",
+   "link": "https://www.yna.co.kr/view/AKR20261230067100008",
+   "time": "2026-12-30 10:27"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[게시판] 미래에셋증권 유튜브 채널 '스마트머니', 구독자 300만명 돌파",
+   "link": "https://www.yna.co.kr/view/AKR20261230063600008",
+   "time": "2026-12-30 10:27"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "\"나의 실수\" \"이번엔 다를 줄 알았다\"…애널리스트의 이례적 '증시 반성문'",
+   "link": "https://www.yna.co.kr/view/AKR20261230047000008",
+   "time": "2026-12-30 10:26"
+  },
+  {
+   "source": "SBS",
+   "section": "경제",
+   "kind": "방송사",
+   "title": "수출 중소기업 10곳 중 4곳…\"내년 수출 늘 것\" 전망",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915840&plink=RSSLINK&cooper=RSSREADER",
+   "time": "2026-12-30 10:26"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "청주 아파트 신축 공사 현장서 불…진화 중",
+   "link": "https://www.yna.co.kr/view/AKR20261230065300064",
+   "time": "2026-12-30 10:25"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "이공계 우수 유학생에 '거주자격'…올해 49개국 363명 취득",
+   "link": "https://www.yna.co.kr/view/AKR20261230059500004",
+   "time": "2026-12-30 10:24"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "김제시, 청년·신혼부부 전세자금 대출이자 3억6천만원 지원",
+   "link": "https://www.yna.co.kr/view/AKR20261230060400055",
+   "time": "2026-12-30 10:24"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "與김의겸, 曺탄핵 헌재 인용 질문에 \"그렇게까지는 자신 없어\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230061200001",
+   "time": "2026-12-30 10:24"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "광주중수청, 고향사랑기금 15억 횡령 사건 통합시청 압수수색",
+   "link": "https://www.yna.co.kr/view/AKR20261230065500054",
+   "time": "2026-12-30 10:24"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "[부산소식] HJ중공업, 이웃돕기 성금 6천만원 기탁",
+   "link": "https://www.yna.co.kr/view/AKR20261230059600051",
+   "time": "2026-12-30 10:23"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "증평군 직원들, 공적 항공마일리지로 복지시설에 생필품 기탁",
+   "link": "https://www.yna.co.kr/view/AKR20261230062700064",
+   "time": "2026-12-30 10:21"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "인천공항공사, 자회사 4곳과 상생협력 공동협약",
+   "link": "https://www.yna.co.kr/view/AKR20261230064700065",
+   "time": "2026-12-30 10:21"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "AI로 구직자 상담시간 18분서 73.8분으로 늘려…고용어워즈 시상",
+   "link": "https://www.yna.co.kr/view/AKR20261229162900530",
+   "time": "2026-12-30 10:20"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "포천 등 경기 5곳 한파주의보 해제",
+   "link": "https://www.yna.co.kr/view/AKR20261230056400527",
+   "time": "2026-12-30 10:20"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "SSG 추신수 보좌역 부부, 한부모가정에 후원금 5천만원 기부",
+   "link": "https://www.yna.co.kr/view/AKR20261230062400007",
+   "time": "2026-12-30 10:20"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "중랑구, 중랑천 둔치에 어린이 눈썰매장 개장",
+   "link": "https://www.yna.co.kr/view/AKR20261230060700004",
+   "time": "2026-12-30 10:19"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "복지부, 자살유족 정책자문단 출범…\"정책에 유족 경험 반영\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230063900530",
+   "time": "2026-12-30 10:19"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "주한인도대사, 인천항 방문…신규 항로 개설 등 협력 논의",
+   "link": "https://www.yna.co.kr/view/AKR20261230063100065",
+   "time": "2026-12-30 10:19"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "'인사 비리 의혹' 최경식 전 남원시장, 경찰에 재소환",
+   "link": "https://www.yna.co.kr/view/AKR20261230059900055",
+   "time": "2026-12-30 10:18"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "조희대 측 \"소추권 남용 각하해야…직무정지돼 자료 확보 제한\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230060800004",
+   "time": "2026-12-30 10:18"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "[인사] 강동경희대학교병원",
+   "link": "https://www.yna.co.kr/view/AKR20261230062600505",
+   "time": "2026-12-30 10:17"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "대전 중구 건물 화재 진화 중…인근 요양병원 환자 180명 대피",
+   "link": "https://www.yna.co.kr/view/AKR20261230061300063",
+   "time": "2026-12-30 10:17"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "CJ제일제당 \"'햇반 30곡밥' 한정판 4주 만에 14만4천개 완판\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230053800030",
+   "time": "2026-12-30 10:15"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[인사] 산은캐피탈",
+   "link": "https://www.yna.co.kr/view/AKR20261230061700002",
+   "time": "2026-12-30 10:15"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "\"AI설비투자, 현금흐름 추월 전망…크레딧 시장서 조달수요 확대\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230058300008",
+   "time": "2026-12-30 10:14"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "정읍 내장사, 8년째 이웃돕기…성금 1천만원 기탁",
+   "link": "https://www.yna.co.kr/view/AKR20261230056100055",
+   "time": "2026-12-30 10:14"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "11월 산업생산 0.6%↑…제조업·소매판매 두달째 마이너스",
+   "link": "https://www.donga.com/news/Economy/article/all/20261230/135289256/1",
+   "time": "2026-12-30 10:14"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "엔화, 美 금리인상 계속 전망에 1달러=162엔대 후반 출발",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928996",
+   "time": "2026-12-30 10:13"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "작년 자동차 검사 5대 중 1대 부적합…화물·경유차 적합률 낮아",
+   "link": "https://www.yna.co.kr/view/AKR20261230058200003",
+   "time": "2026-12-30 10:12"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "오비맥주, 저칼로리 '카스 슈퍼 라이트' 출시…열량 40% 낮춰",
+   "link": "https://www.yna.co.kr/view/AKR20261230037200030",
+   "time": "2026-12-30 10:11"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "LH, 올해 6천808호 '직접시행' 본궤도…당초 목표의 134% 달성",
+   "link": "https://www.yna.co.kr/view/AKR20261230058000003",
+   "time": "2026-12-30 10:09"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "광명시·기후부· 5개사 '녹색배달' 협약…최대 256만원 지원",
+   "link": "https://www.yna.co.kr/view/AKR20261230055600061",
+   "time": "2026-12-30 10:08"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "제주 도너리오름 자연휴식년제 5년 연장…2031년까지 출입 통제",
+   "link": "https://www.yna.co.kr/view/AKR20261230059100056",
+   "time": "2026-12-30 10:08"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "광주 주요 하천 4년간 생태독성 없어",
+   "link": "https://www.yna.co.kr/view/AKR20261230058100054",
+   "time": "2026-12-30 10:07"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "호남 반도체산단 토지이용계획안 공개…생산시설 224만평",
+   "link": "https://www.yna.co.kr/view/AKR20261230051400054",
+   "time": "2026-12-30 10:06"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "경기도민 삶 만족도 10점 만점에 6.5점…2021년 이후 최고",
+   "link": "https://www.yna.co.kr/view/AKR20261230052900061",
+   "time": "2026-12-30 10:05"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "[신년사] 송병준 벤처기업협회장 \"코스닥 제도 개선 끌어낼 것\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230027900030",
+   "time": "2026-12-30 10:05"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "하나금융그룹, 지속가능성 보고서 2년 연속 발간…“현안 대응 역량 강화”",
+   "link": "https://www.donga.com/news/Economy/article/all/20261230/135289199/1",
+   "time": "2026-12-30 10:05"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "새해 첫 쇼핑 수요 잡아라…백화점 3사, 신년 정기 세일 돌입",
+   "link": "https://www.donga.com/news/Economy/article/all/20261230/135289184/1",
+   "time": "2026-12-30 10:04"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "12월 경남 체감경기 하락…제조업·비제조업 모두 지수 떨어져",
+   "link": "https://www.yna.co.kr/view/AKR20261230053600052",
+   "time": "2026-12-30 10:03"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "괴산군, 농작물재해보험 농민 부담률 7.5%로 낮춘다",
+   "link": "https://www.yna.co.kr/view/AKR20261230048800064",
+   "time": "2026-12-30 10:03"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "\"몽골에 심은 희망의 씨앗, 세계로 뻗어가는 거목으로 키워요\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230051200371",
+   "time": "2026-12-30 10:03"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "빙그레·해태아이스크림 노조 통합…내년부터 단일 체제",
+   "link": "https://www.yna.co.kr/view/AKR20261230046300030",
+   "time": "2026-12-30 10:03"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "철원 등 강원 8곳 한파주의보 해제…강릉평지 등 9곳 건조주의보",
+   "link": "https://www.yna.co.kr/view/AKR20261230056300527",
+   "time": "2026-12-30 10:03"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[인사] 우리카드",
+   "link": "https://www.yna.co.kr/view/AKR20261230056200002",
+   "time": "2026-12-30 10:01"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[인사] BC카드",
+   "link": "https://www.yna.co.kr/view/AKR20261230055400002",
+   "time": "2026-12-30 10:01"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "제천시, 80세 이상 어르신 부양 중장년층에 효도수당 60만원",
+   "link": "https://www.yna.co.kr/view/AKR20261230044100064",
+   "time": "2026-12-30 10:01"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[코인프리즘] 스테이블코인 시장 커져도 은행 예금 비중은 왜 안 늘까",
+   "link": "https://www.yna.co.kr/view/AKR20261230054100002",
+   "time": "2026-12-30 10:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "홈플러스 피해자들, MBK 김병주 불기소에 항고…\"용납 못해\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230035900004",
+   "time": "2026-12-30 10:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "우리 마을 약국·우체국 어딨나…3만8천 행정리 지도로 한눈에",
+   "link": "https://www.yna.co.kr/view/AKR20261230046700002",
+   "time": "2026-12-30 10:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "AI 가전이 바꿀 일상은…LG전자, 국민대생과 기획전",
+   "link": "https://www.yna.co.kr/view/AKR20261230045100003",
+   "time": "2026-12-30 10:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "전기·가스비 변동도 하도급대금에 반영…표준계약서 개정",
+   "link": "https://www.yna.co.kr/view/AKR20261230046900002",
+   "time": "2026-12-30 10:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "AI 계좌이체·금융상품 추천 실증…내년 금융권 도입 시동",
+   "link": "https://www.yna.co.kr/view/AKR20261230049100002",
+   "time": "2026-12-30 10:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "울산해바라기센터 운영기관에 근로복지공단 울산병원 선정",
+   "link": "https://www.yna.co.kr/view/AKR20261230043100057",
+   "time": "2026-12-30 10:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "사교육업체에 문항 판 전직 교사 1심 무죄…법원 \"정당한 대가\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230050300061",
+   "time": "2026-12-30 10:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "지방정부 운영 사회서비스 만족도 82.4점…3년 전보다 상승",
+   "link": "https://www.yna.co.kr/view/AKR20261229147700530",
+   "time": "2026-12-30 10:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "국가 일반건강검진 3명 중 2명꼴로 질환있거나 의심",
+   "link": "https://www.yna.co.kr/view/AKR20261229144100530",
+   "time": "2026-12-30 10:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "재난 사망자·유족 정보 어떻게 보호하나…개보위, 안내서 발간",
+   "link": "https://www.yna.co.kr/view/AKR20261230031900530",
+   "time": "2026-12-30 10:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "상반기 개보위 시정조치 이행률 98%…\"번호없이 키오스크 주문\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230038500530",
+   "time": "2026-12-30 10:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "수수료 내려도 중소 납품사는 더 낸다…대기업과 격차 4.05%p",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928700",
+   "time": "2026-12-30 10:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "하도급 임금 따로 지급·에너지비 연동…23개 업종 표준계약 손질",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928669",
+   "time": "2026-12-30 10:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "산업연 \"해외투자, 국내 생산·기술 약화 우려…고위험 투자 사전 심사해야\"",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928628",
+   "time": "2026-12-30 10:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "강원도, 장애인 공직 진출 기회 확대…필기시험 없이 8명 선발",
+   "link": "https://www.yna.co.kr/view/AKR20261230055100062",
+   "time": "2026-12-30 09:59"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "'曺탄핵규탄' 결의 대학 65곳으로…내일 전국총학 후속대응 논의",
+   "link": "https://www.yna.co.kr/view/AKR20261230049600004",
+   "time": "2026-12-30 09:59"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "음주운전 사고 절반은 금∼일요일…밤 8∼12시 집중",
+   "link": "https://www.yna.co.kr/view/AKR20261230052300062",
+   "time": "2026-12-30 09:58"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "경찰, 서울공소청 담장에 낙서하고 불 지른 20대 여성 체포",
+   "link": "https://www.yna.co.kr/view/AKR20261230054200004",
+   "time": "2026-12-30 09:58"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "[고양소식] 올해 보건복지부 평가 6개 분야 수상",
+   "link": "https://www.yna.co.kr/view/AKR20261230052800060",
+   "time": "2026-12-30 09:57"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "\"사과 그만하고 싶다\" 고개 숙인 전현무…'아이파크삼성'은 78억 고가 행진",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928941",
+   "time": "2026-12-30 09:56"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "우리금융, AI로 내부통제 강화…142개 항목 통합 관리",
+   "link": "https://www.yna.co.kr/view/AKR20261230051800002",
+   "time": "2026-12-30 09:55"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "옹동우체국 폐국 위기 극복, 정읍시 적극행정 최우수상",
+   "link": "https://www.yna.co.kr/view/AKR20261230051300055",
+   "time": "2026-12-30 09:55"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "동부건설, SK 반도체 생산부속시설 공사 수주…3213억 규모",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928876",
+   "time": "2026-12-30 09:55"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "[인사] 성균관대",
+   "link": "https://www.yna.co.kr/view/AKR20261230053200004",
+   "time": "2026-12-30 09:54"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[인사] 부국증권",
+   "link": "https://www.yna.co.kr/view/AKR20261230052500008",
+   "time": "2026-12-30 09:51"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "거래소, 새해 4일 증시 개장식…증권 매매거래 10시 시작",
+   "link": "https://www.yna.co.kr/view/AKR20261230048500008",
+   "time": "2026-12-30 09:49"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "11월 전남광주특별시 소비 12.1% 감소",
+   "link": "https://www.yna.co.kr/view/AKR20261230049900054",
+   "time": "2026-12-30 09:49"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "부산소마고, 마이크로소프트와 AI·사이버보안 교육과정 운영",
+   "link": "https://www.yna.co.kr/view/AKR20261230050700051",
+   "time": "2026-12-30 09:48"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "지방국립대 선호 커졌나…\"정시 모의 지원자 10명중 3명이 선택\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230049500530",
+   "time": "2026-12-30 09:48"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "11월 산업생산 0.6%↑…제조업·소매판매 두달째 마이너스(종합)",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928896",
+   "time": "2026-12-30 09:47"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "프로골퍼 윤이나·팬카페 '빛이나', 연세의료원에 총 1억원 기부",
+   "link": "https://www.yna.co.kr/view/AKR20261230048200530",
+   "time": "2026-12-30 09:45"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "20대는 시드니, 40대는 다낭…50대가 반한 여행지는?",
+   "link": "https://www.hankyung.com/article/202612300136g",
+   "time": "2026-12-30 09:45"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "최은옥, 시도부교육감과 '학생 마음건강·학교 안전강화' 회의",
+   "link": "https://www.yna.co.kr/view/AKR20261230043700530",
+   "time": "2026-12-30 09:44"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "월 10만 달러 내면 트럼프 SNS 먼저 공개…美법원 \"위헌 가능성\"",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928713",
+   "time": "2026-12-30 09:43"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "여성 고혈압 유병률 중년 이후 급상승…노년기엔 남성보다 높아",
+   "link": "https://www.yna.co.kr/view/AKR20261230043300530",
+   "time": "2026-12-30 09:42"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "네오위즈 '피망' 회원번호·연계정보 등 유출…5만7천명 규모(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261230032151017",
+   "time": "2026-12-30 09:42"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "거래소, 새해 1월 4일 ‘개장식’…매매거래 10시 시작",
+   "link": "https://www.donga.com/news/Economy/article/all/20261230/135288979/1",
+   "time": "2026-12-30 09:42"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "제주연구원장 후보자 인사청문회 내년 1월 13일 개최",
+   "link": "https://www.yna.co.kr/view/AKR20261230047400056",
+   "time": "2026-12-30 09:41"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[경제스냅] 카카오뱅크 \"AI 서비스 출시 1년 7개월만에 이용자 700만명\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230044400002",
+   "time": "2026-12-30 09:40"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "보령 산모, 내년부터 출산 의료비 최대 70만원 지원받는다",
+   "link": "https://www.yna.co.kr/view/AKR20261230046200063",
+   "time": "2026-12-30 09:40"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[특징주] 삼성SDS, 로봇·사이버보안 기대에 5% 급등",
+   "link": "https://www.yna.co.kr/view/AKR20261230045300008",
+   "time": "2026-12-30 09:37"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "인천시민 53% '일·여가 균형'…부채가구 비율 낮아져",
+   "link": "https://www.yna.co.kr/view/AKR20261230044800065",
+   "time": "2026-12-30 09:36"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "[인사] 서울시 소방재난본부",
+   "link": "https://www.yna.co.kr/view/AKR20261230045400004",
+   "time": "2026-12-30 09:35"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "노동장관 \"한은 지방이전, 충분히 논의 가능…'탄핵 반대' 경청해야\"",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928835",
+   "time": "2026-12-30 09:35"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "조달청, 관급자재 선정 과정 공정성·투명성 높인다",
+   "link": "https://www.yna.co.kr/view/AKR20261230041000063",
+   "time": "2026-12-30 09:34"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "횡성군, 체납관리단 운영 평가 A등급…3천만원 확보",
+   "link": "https://www.yna.co.kr/view/AKR20261230044600062",
+   "time": "2026-12-30 09:34"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "삼척시, 민선 9기 일자리 5만1천개 창출·고용률 68.2% 목표",
+   "link": "https://www.yna.co.kr/view/AKR20261230043400062",
+   "time": "2026-12-30 09:34"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "부산 12월 제조업 체감경기 악화…내수부진 등 애로사항",
+   "link": "https://www.yna.co.kr/view/AKR20261230043200051",
+   "time": "2026-12-30 09:33"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "원주시, 공약 변경안 20건 시민배심원 심의",
+   "link": "https://www.yna.co.kr/view/AKR20261230042900062",
+   "time": "2026-12-30 09:31"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "광명 배달라이더 전기오토바이 구매 시 200만원 이상 보조금",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928791",
+   "time": "2026-12-30 09:30"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "하나금융, 지속가능성보고서 2년연속 발간…AI거버넌스 신규공시",
+   "link": "https://www.yna.co.kr/view/AKR20261230040700002",
+   "time": "2026-12-30 09:29"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "AI로 도움 필요한 국민 찾는다…국가발전전략 공모전 대상",
+   "link": "https://www.yna.co.kr/view/AKR20261230040300002",
+   "time": "2026-12-30 09:28"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "데이터처 \"2022년 9월 경기 정점\"…현재 회복 여부는 유보(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261230021151002",
+   "time": "2026-12-30 09:28"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "코스피, '마지막 거래일' 1%대 하락 출발…코스닥 강세(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261230035751008",
+   "time": "2026-12-30 09:28"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "국산 CAR-T 치료제 '림카토' 처방 1호 사례 나와",
+   "link": "https://www.yna.co.kr/view/AKR20261230039400017",
+   "time": "2026-12-30 09:24"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "부산시교육청, 장애인 근로자 '성장사다리 직종전환' 첫 결실",
+   "link": "https://www.yna.co.kr/view/AKR20261230040200051",
+   "time": "2026-12-30 09:23"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "호반그룹, 아파트 단지내 'AI 조리 로봇' 시범 운영",
+   "link": "https://www.yna.co.kr/view/AKR20261230040000003",
+   "time": "2026-12-30 09:22"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "대졸 신입 채용 기업 늘었지만…'핀셋 채용'으로 규모는 감소",
+   "link": "https://www.yna.co.kr/view/AKR20261230037800003",
+   "time": "2026-12-30 09:21"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "원주시, 농촌 빈집 14동 철거…내년 13동 추가 정비",
+   "link": "https://www.yna.co.kr/view/AKR20261230040400062",
+   "time": "2026-12-30 09:20"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "김포골드라인 전동차 1대 증차…출근 시간대 배차간격 단축",
+   "link": "https://www.yna.co.kr/view/AKR20261230039500065",
+   "time": "2026-12-30 09:19"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "관악구, 서울시 특교금 21억원 확보…청소차 10대 교체·확충",
+   "link": "https://www.yna.co.kr/view/AKR20261230038100004",
+   "time": "2026-12-30 09:18"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "성남중원경찰서, 하대원동으로 이전…성남시와 부지 매매계약",
+   "link": "https://www.yna.co.kr/view/AKR20261230036100061",
+   "time": "2026-12-30 09:18"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "저작권침해사이트 접속 막았더니…이용자 74%, 끊거나 줄였다",
+   "link": "https://www.yna.co.kr/view/AKR20261230037600005",
+   "time": "2026-12-30 09:17"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "원주시, 아동학대 고위험 17가구 합동 현장점검",
+   "link": "https://www.yna.co.kr/view/AKR20261230039200062",
+   "time": "2026-12-30 09:17"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "국민·동료가 뽑은 경찰 성과 1위 '캄보디아 스캠조직 소탕'",
+   "link": "https://www.yna.co.kr/view/AKR20261230037900004",
+   "time": "2026-12-30 09:17"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "연말 특수 실종…충남 외식업 매장 카드 매출 5.4%↓",
+   "link": "https://www.yna.co.kr/view/AKR20261230038000063",
+   "time": "2026-12-30 09:15"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "강원 겨울축제장 수질 '안전·깨끗'…병원성대장균 5종 불검출",
+   "link": "https://www.yna.co.kr/view/AKR20261230039000062",
+   "time": "2026-12-30 09:15"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "고양시민 83% '거주 만족'…일자리 불만",
+   "link": "https://www.yna.co.kr/view/AKR20261230034800060",
+   "time": "2026-12-30 09:15"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "군산시, 세무조사로 31억원 추징…전년보다 83% 늘어",
+   "link": "https://www.yna.co.kr/view/AKR20261230037000055",
+   "time": "2026-12-30 09:14"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "쿠팡로지스틱스서비스 노사, 위기극복 공동선언…\"경쟁력 강화\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230036500030",
+   "time": "2026-12-30 09:14"
+  },
+  {
+   "source": "SBS",
+   "section": "경제",
+   "kind": "방송사",
+   "title": "[친절한 경제] '새해 전세대출' 누가 막히나…기존 대출 연장도 '비상'",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915392&plink=RSSLINK&cooper=RSSREADER",
+   "time": "2026-12-30 09:13"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "울산 시내버스 개편 시민 의견, '노선 확충·경로 조정' 최다",
+   "link": "https://www.yna.co.kr/view/AKR20261230028800057",
+   "time": "2026-12-30 09:12"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "美 기준금리 더 오르나…내년 1분기 두 차례 인상 전망",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928664",
+   "time": "2026-12-30 09:11"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "[인사] 한국교육개발원",
+   "link": "https://www.yna.co.kr/view/AKR20261230037700530",
+   "time": "2026-12-30 09:10"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "GIST, 리튬-황 전지 수명 저하 막는 촉매층 개발",
+   "link": "https://www.yna.co.kr/view/AKR20261230036400054",
+   "time": "2026-12-30 09:10"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "원주시, 체납관리단 평가 최고등급…특교세 8천600만원",
+   "link": "https://www.yna.co.kr/view/AKR20261230036900062",
+   "time": "2026-12-30 09:09"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "최근 경기 정점 2022년 9월…2020년 5월부터 28개월간 확장",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928737",
+   "time": "2026-12-30 09:08"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "원주시, 5년간 1조원 투자유치…내년 2천억원 목표",
+   "link": "https://www.yna.co.kr/view/AKR20261230035400062",
+   "time": "2026-12-30 09:07"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "기후장관 \"우유팩, 말리지 않고 납작하게 눌러 배출하면 돼\"",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928755",
+   "time": "2026-12-30 09:07"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "한투증권 \"채권시장, 한은 추가 인상 가능성 과소평가\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230029900008",
+   "time": "2026-12-30 09:06"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "코스피, '마지막 거래일' 1%대 하락 출발…코스닥 보합",
+   "link": "https://www.yna.co.kr/view/AKR20261230035700008",
+   "time": "2026-12-30 09:06"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "[신년사] 구자열 원주시장 \"시민 삶의 변화로 답하겠다\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230034900062",
+   "time": "2026-12-30 09:05"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "AI 시대 전기 덜 쓰는 '구리 산화물 반도체'는 한국이 주도",
+   "link": "https://www.yna.co.kr/view/AKR20261230034300063",
+   "time": "2026-12-30 09:04"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "[인사] 울산소방본부",
+   "link": "https://www.yna.co.kr/view/AKR20261230029000057",
+   "time": "2026-12-30 09:04"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "강진-광주고속도로 타고 '강진만 겨울놀이터로'",
+   "link": "https://www.yna.co.kr/view/AKR20261230033200054",
+   "time": "2026-12-30 09:04"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "동원그룹, 사내 AI 경진대회…AI 직원 협업 우수사례 발굴",
+   "link": "https://www.yna.co.kr/view/AKR20261230032400030",
+   "time": "2026-12-30 09:03"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "외국인 금융부터 취업까지…전북銀 '브라보코리아' 가입자 폭증",
+   "link": "https://www.hankyung.com/article/202612300030i",
+   "time": "2026-12-30 09:02"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "네오위즈 '피망' 회원번호·연계정보 등 유출…신고 18일뒤 공지",
+   "link": "https://www.yna.co.kr/view/AKR20261230032100017",
+   "time": "2026-12-30 09:01"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "삼성물산, 광주 신가동 재개발 사업 수주…4천718가구 건설",
+   "link": "https://www.yna.co.kr/view/AKR20261230033000003",
+   "time": "2026-12-30 09:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "AI로 부당 감시·사생활 침해 금지…노동 분야 윤리원칙 공개",
+   "link": "https://www.yna.co.kr/view/AKR20261229151800530",
+   "time": "2026-12-30 09:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "워라밸 전국 1위 '전남'…일하기 좋은 곳은 제주·여가는 부산",
+   "link": "https://www.yna.co.kr/view/AKR20261229156500530",
+   "time": "2026-12-30 09:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "장애인고용공단 두드림하우스로 거주지원…발달장애인 18명 취업",
+   "link": "https://www.yna.co.kr/view/AKR20261229160400530",
+   "time": "2026-12-30 09:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "[내일날씨] 올해 마지막 날 전국에 눈·비…수도권 최대 5㎝ 쌓인다",
+   "link": "https://www.yna.co.kr/view/AKR20261230007300004",
+   "time": "2026-12-30 09:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "반크 \"일부 공공기관 영문사이트, AI가 못읽는 디지털 암흑지대\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230002900371",
+   "time": "2026-12-30 09:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "\"AI 도입해도 주요 의사결정은 사람이\"…노동부, AI 윤리원칙 발표",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928615",
+   "time": "2026-12-30 09:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "\"마포가 18억대 급매?\"…마래푸, 올해 최고가보다 5억 낮춘 매물 등장",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928644",
+   "time": "2026-12-30 09:00"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "AI로 한국 은행 뚫은 中 해커…\"이걸로 어떻게 돈 벌어?\" 물었다",
+   "link": "https://www.hankyung.com/article/202612309932i",
+   "time": "2026-12-30 09:00"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "디지털자산 거래소 대주주 지분 제한, 위헌 소지는? [김기동의 크립토 인사이트]",
+   "link": "https://www.hankyung.com/article/202612274323i",
+   "time": "2026-12-30 09:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "서울 중구, 새해부터 점심 전후 4시간 주차단속 완화",
+   "link": "https://www.yna.co.kr/view/AKR20261230033600004",
+   "time": "2026-12-30 08:59"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "천안시, 조경업체에 소나무재선충병 감염 수종 식재 금지 권고",
+   "link": "https://www.yna.co.kr/view/AKR20261230029200063",
+   "time": "2026-12-30 08:58"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "부산 11월 소비·건설수주액 감소…광공업 생산은 증가",
+   "link": "https://www.yna.co.kr/view/AKR20261230031600051",
+   "time": "2026-12-30 08:57"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "충남 보훈 보상 대상자 260명, 내년 2월부터 버스 무료",
+   "link": "https://www.yna.co.kr/view/AKR20261230028700063",
+   "time": "2026-12-30 08:57"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "아산 둔포면 군 소음대책지역 3.2배 확대…보상 주민 2배 ↑",
+   "link": "https://www.yna.co.kr/view/AKR20261230027100063",
+   "time": "2026-12-30 08:57"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "SM상선, 제1회 해운안전대상 우수기업 부문 대상 수상",
+   "link": "https://www.yna.co.kr/view/AKR20261230032500003",
+   "time": "2026-12-30 08:56"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "숙박음식업 한파·소비 줄었다…투자도 두 달째 동반 감소(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261230017852002",
+   "time": "2026-12-30 08:55"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "충남 내포신도시 올해 전입자 23%는 수도권서 이전",
+   "link": "https://www.yna.co.kr/view/AKR20261230025800063",
+   "time": "2026-12-30 08:55"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "달걀 살모넬라 검사 강화…농장서 직접수집 판매도 검사 의무화",
+   "link": "https://www.yna.co.kr/view/AKR20261230023900017",
+   "time": "2026-12-30 08:54"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "'더는 중국서 사업 못 하겠다'…16년 만에 '백기' 든 사연 [차이나 워치]",
+   "link": "https://www.hankyung.com/article/202612299538i",
+   "time": "2026-12-30 08:50"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "동서대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
+   "link": "https://www.yna.co.kr/view/AKR20261230028400051",
+   "time": "2026-12-30 08:48"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "청주시, '친일재산 조사 TF' 구성…상당산성부터 조사",
+   "link": "https://www.yna.co.kr/view/AKR20261230028900064",
+   "time": "2026-12-30 08:47"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "오리온, 저당 제품 14종으로 세계 시장 공략…매출 500억원 눈앞",
+   "link": "https://www.yna.co.kr/view/AKR20261230027700030",
+   "time": "2026-12-30 08:45"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "[인사] 한국전기연구원",
+   "link": "https://www.yna.co.kr/view/AKR20261230029400052",
+   "time": "2026-12-30 08:45"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "소진공 '정책자금 길잡이', 공공기관 서비스 개선 과제로 선정",
+   "link": "https://www.yna.co.kr/view/AKR20261230025200030",
+   "time": "2026-12-30 08:43"
+  },
+  {
+   "source": "SBS",
+   "section": "경제",
+   "kind": "방송사",
+   "title": "\"눈길 안전할 줄\" 믿었다가 날벼락…사륜구동 뜻밖 결과",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915174&plink=RSSLINK&cooper=RSSREADER",
+   "time": "2026-12-30 08:43"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "부산시, '부적격' 통보 영화의전당 대표 후보 임명 고심",
+   "link": "https://www.yna.co.kr/view/AKR20261230023600051",
+   "time": "2026-12-30 08:40"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "삼성전자, 내달 4일 '오디세이 게이밍 모니터' 신제품 공개",
+   "link": "https://www.yna.co.kr/view/AKR20261230027400003",
+   "time": "2026-12-30 08:39"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "아침 최저 '영하 10도' 강추위…낮에는 3∼9도 큰 일교차",
+   "link": "https://www.yna.co.kr/view/AKR20261230028100530",
+   "time": "2026-12-30 08:39"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "신한증권, '삼전·닉스' 목표가↓…\"메모리 현물 가격 하락\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230025500008",
+   "time": "2026-12-30 08:38"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "고양시, 주민자치 조례 개정 시민참여단 공개 모집",
+   "link": "https://www.yna.co.kr/view/AKR20261230027300060",
+   "time": "2026-12-30 08:37"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "11월 산업생산 0.6%↑…제조업·소매판매 두달째 마이너스(2보)",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928652",
+   "time": "2026-12-30 08:36"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "양주 노고산터널 인근 4.5t 트럭 불…출근길 정체",
+   "link": "https://www.yna.co.kr/view/AKR20261230026600060",
+   "time": "2026-12-30 08:34"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "\"AI 직원과 협업할 역량 중요해졌다\"…김남정 동원 회장의 주문",
+   "link": "https://www.hankyung.com/article/202612309917i",
+   "time": "2026-12-30 08:34"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "한화증권 \"中 태양광 구조조정…국내 기업 실적 개선 기대\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230026400008",
+   "time": "2026-12-30 08:33"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "GS리테일, '축산물 수급 안정 기여 공로' 국무총리 표창 수상",
+   "link": "https://www.yna.co.kr/view/AKR20261230022700030",
+   "time": "2026-12-30 08:32"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "메리츠증권, 티엘비 목표가↑…\"메모리기판 업사이클 길어질 것\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230026700008",
+   "time": "2026-12-30 08:32"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "크리스마스에 뚫린 코인베이스…8600만달러 털렸다",
+   "link": "https://www.hankyung.com/article/202612309903i",
+   "time": "2026-12-30 08:30"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "대신증권 \"금호타이어, 반도체 클러스터 주변부지 가치상승 기대\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230024600008",
+   "time": "2026-12-30 08:29"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "美 지방채 수익률 20년 만에 최고…고액 자산가 몰린다",
+   "link": "https://www.hankyung.com/article/202612309880i",
+   "time": "2026-12-30 08:27"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "용산구청 직원들, 공적 항공마일리지로 이웃에 생필품 기부",
+   "link": "https://www.yna.co.kr/view/AKR20261230025300004",
+   "time": "2026-12-30 08:26"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "경찰, 연세대 편입시험서 AI로 답안 쓴 20대 남성 구속영장",
+   "link": "https://www.yna.co.kr/view/AKR20261230024000004",
+   "time": "2026-12-30 08:20"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "문구 바뀌어도 여전히 '조선족시인'…中, 윤동주 국적 왜곡 그대로",
+   "link": "https://www.yna.co.kr/view/AKR20261230000600371",
+   "time": "2026-12-30 08:20"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[마켓뷰] '마지막 거래일' 코스피 마침표는?…뉴욕증시 하락 부담",
+   "link": "https://www.yna.co.kr/view/AKR20261230022500008",
+   "time": "2026-12-30 08:17"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "부산시, 내년 어린이보호구역 151곳 개선…90억원 투입",
+   "link": "https://www.yna.co.kr/view/AKR20261230020200051",
+   "time": "2026-12-30 08:11"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "[속보] 11월 생산 0.6% 증가·소매판매 1.8% 감소…투자 1.3%↓",
+   "link": "https://www.hankyung.com/article/2026123098497",
+   "time": "2026-12-30 08:03"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[신년인터뷰] 임지락 화순군수 \"소부장 유치로 반도체 산단 배후 거점 육성\"",
+   "link": "https://www.yna.co.kr/view/AKR20261229052700054",
+   "time": "2026-12-30 08:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "[신년인터뷰] 박종원 담양군수 \"첨단 4지구 조성으로 미래 100년 준비\"",
+   "link": "https://www.yna.co.kr/view/AKR20261228130600054",
+   "time": "2026-12-30 08:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[2보] 11월 산업생산 0.6% 반등…소매판매 두 달째 감소",
+   "link": "https://www.yna.co.kr/view/AKR20261230017851002",
+   "time": "2026-12-30 08:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[신년사] 송치영 소공연 회장 \"소상공인 정책 대전환에 역량 집중\"",
+   "link": "https://www.yna.co.kr/view/AKR20261229157800030",
+   "time": "2026-12-30 08:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[1보] 11월 생산 0.6% 증가·소매판매 1.8% 감소…투자도 1.3%↓",
+   "link": "https://www.yna.co.kr/view/AKR20261230017800002",
+   "time": "2026-12-30 08:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "데이터처 \"2022년 9월이 최근 경기 정점…이후 하강 흐름\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230021100002",
+   "time": "2026-12-30 08:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "부산시, 13년 만에 시간제 대체교사 지원사업 전면 개편",
+   "link": "https://www.yna.co.kr/view/AKR20261230020100051",
+   "time": "2026-12-30 08:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "석탄이 떠난 자리서 희망을 캐다…강원 폐광지역의 새로운 도전",
+   "link": "https://www.yna.co.kr/view/AKR20261229128000062",
+   "time": "2026-12-30 08:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[속보]제조업 생산 두달째 마이너스…반도체 1.9%·자동차 2.6%↓",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928578",
+   "time": "2026-12-30 08:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[속보]11월 소매판매 1.8%↓…내구재·준내구재·비내구재 동반 감소",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928580",
+   "time": "2026-12-30 08:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[속보]경기선행지수 순환변동치 0.4p↓…3개월 연속 하락",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928584",
+   "time": "2026-12-30 08:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "11월 산업생산 0.6%↑…소매판매 1.8%·설비투자 1.3% 감소(1보)",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928557",
+   "time": "2026-12-30 08:00"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "한창 패딩 팔아야 할 시기에…엉뚱한 상품이 '효자' 됐다 [장서우의 하입:hype]",
+   "link": "https://www.hankyung.com/article/202612309604i",
+   "time": "2026-12-30 08:00"
+  },
+  {
+   "source": "SBS",
+   "section": "경제",
+   "kind": "방송사",
+   "title": "\"공짜인 줄 알았는데\"…카드사 민원 6900건 폭주",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915390&plink=RSSLINK&cooper=RSSREADER",
+   "time": "2026-12-30 07:47"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "한밭대 학생총회, 새벽에 '대법원장 탄핵소추 규탄' 결의안 가결",
+   "link": "https://www.yna.co.kr/view/AKR20261230018800063",
+   "time": "2026-12-30 07:46"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "송파구 청년행정인턴 모집…\"실무경험 쌓고 취업역량도 강화\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230018700004",
+   "time": "2026-12-30 07:45"
+  },
+  {
+   "source": "SBS",
+   "section": "경제",
+   "kind": "방송사",
+   "title": "[글로벌 마켓시황] 3대 지수 이틀 연속 하락…'구글 해킹' 투자심리 약화",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915382&plink=RSSLINK&cooper=RSSREADER",
+   "time": "2026-12-30 07:43"
+  },
+  {
+   "source": "SBS",
+   "section": "경제",
+   "kind": "방송사",
+   "title": "빚 갚으려 또 빌린다…은퇴 후 노후생활 더 '팍팍'",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915389&plink=RSSLINK&cooper=RSSREADER",
+   "time": "2026-12-30 07:43"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "\"테슬라 1270만원? 우린 공짜\"…車업계 뒤흔든 '파격 선언' [차이나 워치]",
+   "link": "https://www.hankyung.com/article/202612299533i",
+   "time": "2026-12-30 07:42"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
+   "link": "https://www.yna.co.kr/view/AKR20261230015400011",
+   "time": "2026-12-30 07:30"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "영동서 음주운전 차량이 변압기 들이받아…일대 정전",
+   "link": "https://www.yna.co.kr/view/AKR20261230016700064",
+   "time": "2026-12-30 07:30"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "경북 청송서 관광객 7명 식중독 증상…\"타지서 가져온 회 먹어\"",
+   "link": "https://www.yna.co.kr/view/AKR20261230015700053",
+   "time": "2026-12-30 07:23"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "뉴욕증시 이틀째 하락…AI 매도세에 S&P500 ‘데드크로스’",
+   "link": "https://www.donga.com/news/Inter/article/all/20261230/135288361/1",
+   "time": "2026-12-30 07:23"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "사회",
+   "kind": "통신사",
+   "title": "해 넘기는 제물포구·영종구 재정 갈등…입장차 여전",
+   "link": "https://www.yna.co.kr/view/AKR20261229110300065",
+   "time": "2026-12-30 07:17"
+  },
+  {
+   "source": "SBS",
+   "section": "경제",
+   "kind": "방송사",
+   "title": "눈길에 강한 사륜? 제동거리는 더 길어",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915452&plink=RSSLINK&cooper=RSSREADER",
+   "time": "2026-12-30 07:15"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[곽민수칼럼] ③영원을 향한 유희…고대 이집트 보드게임 '세네트'",
+   "link": "https://www.yna.co.kr/view/AKR20261228142400898",
+   "time": "2026-12-30 07:01"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[사계절 스키장] ③ 스키장이 살아야 지역경제도 산다(끝)",
+   "link": "https://www.yna.co.kr/view/AKR20261229122700062",
+   "time": "2026-12-30 07:00"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "통신사에 이메일 한 통 보냈다가…70만원 받아낸 사연",
+   "link": "https://www.hankyung.com/article/202612299084i",
+   "time": "2026-12-30 07:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "국제 유가, 美 쿠바 공습·걸프 유조선 피격에도 하락…브렌트유 0.87%↓",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928516",
+   "time": "2026-12-30 06:45"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "철강 내수 4360만t으로 위축…첫 5개년 지원계획 내년 1분기 발표",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928240",
+   "time": "2026-12-30 06:37"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "뉴욕증시, 美 국채 금리 상승에 하락…나스닥 0.62% ↓",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928514",
+   "time": "2026-12-30 06:24"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[속보]뉴욕증시, 美 국채 금리 상승에 하락…나스닥 0.62% ↓",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928505",
+   "time": "2026-12-30 06:05"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "주거중심 민간도심복합개발, 용적률 500%내로…기반시설 우선확보",
+   "link": "https://www.yna.co.kr/view/AKR20261229163400004",
+   "time": "2026-12-30 06:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "30대 여성 고용률 10년 새 15%p 넘게 상승…'M자 곡선' 완화",
+   "link": "https://www.yna.co.kr/view/AKR20261229111000530",
+   "time": "2026-12-30 06:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "군장병, '장병내일준비적금' 성실 납입하면 신용점수 자동 상승",
+   "link": "https://www.yna.co.kr/view/AKR20261229158100002",
+   "time": "2026-12-30 06:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "여성 고용률 10년간 5.2%p 올랐지만…남성보다 月154만원 적게 번다",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928403",
+   "time": "2026-12-30 06:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[오늘의 주요일정]산업통상부(12월30일수요일)",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928380",
+   "time": "2026-12-30 06:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[오늘의 주요일정]경제(12월30일수요일)/추가중",
+   "link": "https://www.newsis.com/view/NISX20261229_0003926957",
+   "time": "2026-12-30 06:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "태양광 전기, 교류 변환 없이 쓴다…SAF 원료 수입도 간소화",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928223",
+   "time": "2026-12-30 06:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "\"내 집 마련에 필요한 돈, 20→10억 됐다\"…전문가가 '지금'이 기회란 이유",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927721",
+   "time": "2026-12-30 06:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "해외서 받아 쓰던 지구 자전 정보, 우리 손으로 계산한다",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928145",
+   "time": "2026-12-30 06:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "'美 공습' 쿠바와 교역 살펴보니…지난해 수출 42%가 인도적 지원",
+   "link": "https://www.newsis.com/view/NISX20261229_0003926951",
+   "time": "2026-12-30 06:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[오늘의 주요일정]기후에너지환경부(12월30일 수요일)",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928008",
+   "time": "2026-12-30 06:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "배선 만들던 기업, 로봇부품으로…28곳 사업재편 승인",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928214",
+   "time": "2026-12-30 06:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[오늘의 주요일정]농림축산식품부(12월30일 수요일)",
+   "link": "https://www.newsis.com/view/NISX20261229_0003926983",
+   "time": "2026-12-30 06:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "5년 전 고정금리 끝나자 '이자 폭탄'…영끌족 경매행 늘어난다",
+   "link": "https://www.newsis.com/view/NISX20261228_0003926537",
+   "time": "2026-12-30 06:00"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "20주년 맞이한 신세계그룹 희망배달캠페인…누적 후원금 1200억 원 돌파",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286265/1",
+   "time": "2026-12-30 06:00"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "'이제 통 넓은 바지 안 입을래'…여성들 푹 빠진 옷 정체",
+   "link": "https://www.hankyung.com/article/2026122992001",
+   "time": "2026-12-30 06:00"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "햄버거 때문에 5시간 줄 섰다…뜻밖의 '새벽 오픈런' 속사정 [2026 트렌드워치 ②]",
+   "link": "https://www.hankyung.com/article/202612297693i",
+   "time": "2026-12-30 06:00"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "남의 집에선 헤매더니 자기 집에선 척척…장보기 맡겼더니 [AI비서 실력고사⑤]",
+   "link": "https://www.hankyung.com/article/202612241260g",
+   "time": "2026-12-30 06:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[美 쿠바 공습] 민주당, 트럼프 '추가 공격' 제동 나서…예산·청문회로 압박",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928498",
+   "time": "2026-12-30 05:54"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[샷!] \"수억원 광고 모델 안 부럽다\"…뜻밖의 귀인 만난 브랜드들",
+   "link": "https://www.yna.co.kr/view/AKR20261229089200505",
+   "time": "2026-12-30 05:50"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[오늘의 주요일정]국토교통부(12월30일 수요일)",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928383",
+   "time": "2026-12-30 05:30"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "리모델링 동의율 70%로 완화…새해 달라지는 아파트 제도는",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928364",
+   "time": "2026-12-30 05:30"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "과표 하위 2구간만 상한 높여…연봉 5천만원땐 年19만원 감세",
+   "link": "https://www.mk.co.kr/news/economy/12245420",
+   "time": "2026-12-30 04:45"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "가맹점주 5명만 모여도 본사와 납품가 협상가능",
+   "link": "https://www.mk.co.kr/news/economy/12245414",
+   "time": "2026-12-30 04:41"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "구글, 해커에 뚫렸다…제미나이 2종 코드 탈취당해",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928492",
+   "time": "2026-12-30 04:39"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "4년만에 직장인 소득세 낮추기로… 연봉 8500만원때 55만원 덜낸다",
+   "link": "https://www.donga.com/news/Economy/article/all/20261230/135287785/2",
+   "time": "2026-12-30 04:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "내년 중장년 위한 ‘낀세대 연금’ 생긴다",
+   "link": "https://www.donga.com/news/Society/article/all/20261230/135287498/2",
+   "time": "2026-12-30 04:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "중동 불안에 美원유 수입 늘린 韓, 불확실성 커져",
+   "link": "https://www.donga.com/news/Economy/article/all/20261230/135287611/2",
+   "time": "2026-12-30 04:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "“서소문 고가차도, 설계와 다른 해체-보완조치 부실로 붕괴”",
+   "link": "https://www.donga.com/news/Economy/article/all/20261230/135287597/2",
+   "time": "2026-12-30 04:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "동해에 둥지 튼 쌍용C&E 지역 상생발전 힘 보탠다",
+   "link": "https://www.donga.com/news/Society/article/all/20261230/135286664/2",
+   "time": "2026-12-30 04:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "콜센터 서버 해킹에… 식품업체 고객정보 줄줄이 유출",
+   "link": "https://www.donga.com/news/Society/article/all/20261229/135287579/2",
+   "time": "2026-12-30 04:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "꽃게 풍어에 웃는 연평도, 젓새우 흉어에 우는 강화",
+   "link": "https://www.donga.com/news/Society/article/all/20261229/135286646/2",
+   "time": "2026-12-30 04:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "황병우 회장, iM금융지주 3년 더 이끈다",
+   "link": "https://www.donga.com/news/Society/article/all/20261229/135286530/2",
+   "time": "2026-12-30 04:30"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "해외법인 ‘징검다리’로 세금 피했나…한국오라클 1조원 조세소송",
+   "link": "https://www.mk.co.kr/news/economy/12245384",
+   "time": "2026-12-30 04:07"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "스텔스 증세 막는다더니 ‘찔끔 감세’...연봉 5천만원, 연 19만원 절세",
+   "link": "https://www.mk.co.kr/news/economy/12245380",
+   "time": "2026-12-30 03:32"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "美 의회, AI 규제 마련 나선다…머스크·올트먼 등 CEO 5명 청문회 출석",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928485",
+   "time": "2026-12-30 03:00"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "[단독] 집은 있는데 생활비가 없는 황혼...카드 돌려막다가 수천만원 ‘빚더미’",
+   "link": "https://www.mk.co.kr/news/economy/12245364",
+   "time": "2026-12-30 02:53"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "경제허리 휘청 … 중산층 소득 비중 8년래 최저",
+   "link": "https://www.mk.co.kr/news/economy/12245357",
+   "time": "2026-12-30 02:44"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "직장인 식대 비과세 한도 月20만 → 25만원",
+   "link": "https://www.mk.co.kr/news/economy/12245356",
+   "time": "2026-12-30 02:44"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "75세 이상 은행빚 30조…20대 후반 첫 추월",
+   "link": "https://www.mk.co.kr/news/economy/12245350",
+   "time": "2026-12-30 02:42"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "[뉴스&분석] 중산층 갈증 못 푼 소득세 '찔끔 감세'",
+   "link": "https://www.mk.co.kr/news/economy/12245349",
+   "time": "2026-12-30 02:42"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "[단독] 20대 빚 줄일 때 70대는 더 빌렸다…75세 이상 은행빚 30조",
+   "link": "https://www.mk.co.kr/news/economy/12245335",
+   "time": "2026-12-30 02:38"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "[표] 외국환율고시표",
+   "link": "https://www.mk.co.kr/news/economy/12245331",
+   "time": "2026-12-30 02:38"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "[포토] 글로벌 현장 챙기는 농협은행장",
+   "link": "https://www.mk.co.kr/news/economy/12245332",
+   "time": "2026-12-30 02:38"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "내년 2분기부터 퇴직연금 계좌로 국채 5년물 산다",
+   "link": "https://www.mk.co.kr/news/economy/12245329",
+   "time": "2026-12-30 02:38"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "반도체 호황에 … 수도권 경제비중 53% 최대",
+   "link": "https://www.mk.co.kr/news/economy/12245330",
+   "time": "2026-12-30 02:38"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "담합조사 시작되면 자진신고해도 제재",
+   "link": "https://www.mk.co.kr/news/economy/12245328",
+   "time": "2026-12-30 02:38"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "집 있어도 당장 쓸 현금 없어 … 빚 돌려막는 6070 급증",
+   "link": "https://www.mk.co.kr/news/economy/12245326",
+   "time": "2026-12-30 02:38"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "자율주행 사고대비 車보험도 변화 … SW 안전성·운행 환경까지 따진다",
+   "link": "https://www.mk.co.kr/news/economy/12245265",
+   "time": "2026-12-30 02:25"
+  },
+  {
+   "source": "SBS",
+   "section": "경제",
+   "kind": "방송사",
+   "title": "'고용 한파'인데 대졸 취업률 상승?…프리랜서만 늘었다",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915175&plink=RSSLINK&cooper=RSSREADER",
+   "time": "2026-12-30 01:46"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "“내 건보료로 월급 올렸나”…5·6급을 4급으로 계산해 인건비 5192억 더 쓴 건보공단",
+   "link": "https://www.mk.co.kr/news/economy/12245155",
+   "time": "2026-12-30 01:34"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[美 쿠바 공습] 유엔 사무총장 \"국제법 위반\"…추가 군사행동 자제 촉구",
+   "link": "https://www.newsis.com/view/NISX20261230_0003928479",
+   "time": "2026-12-30 01:21"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "[포토] 한화시스템, 국방 AI에이전트 개발",
+   "link": "https://www.hankyung.com/article/2026122991681",
+   "time": "2026-12-30 01:06"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "“자기야, 난 사랑만 먹고 못 살아”…결혼 상대로 경제력 꼽는 비율 ‘껑충’",
+   "link": "https://www.mk.co.kr/news/economy/12245108",
+   "time": "2026-12-30 00:52"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "\"내년에도 80% 가까이 오른다\"…월가가 뽑은 2027년 유망종목",
+   "link": "https://www.hankyung.com/article/202612309588i",
+   "time": "2026-12-30 00:42"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "[Tech&]﻿귀에 가볍게 걸치고, 주변 소리까지 함께 듣는다… ‘갤럭시 버즈 온’과 함께하는 새로운 청취 경험",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135246859/1",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "부러진 시곗줄에 별점 5점, 알고보니 ‘AI 슬롭’",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286764/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "“AI 활용한 가격 결정, 알고리즘 담합 우려”",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286766/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "앤스로픽, 클로드 PC앱서 이용자 정보 무단 수집",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286768/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "금융지주 내년 100원 벌면 60원 주주환원… 7년새 3배로 늘어",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286814/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "식용유-간장 GMO 완전 표시 의무화",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286806/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "원전 5기 규모 재생에너지 내년부터 전력망 연결",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286810/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "가맹점주 5명만 모여도 본사와 협상권",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286802/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "수출입 실적 조작해 주식시장 부정 상장",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286808/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "강호동 농협중앙회장 수박 농가 피해 점검",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286804/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "“한강서 ‘야차’, 호텔선 ‘티 오마카세’ 즐겨요” 茶에 빠진 2030",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286695/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "DDP서 ‘크리에이터 페스티벌’",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286699/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "“성장의 온기 확산” 신년 과제 꼽은 경제계",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286701/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "항암제 ‘키트루다 피하주사’ 새해부터 건보 적용",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286703/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "AI 인재 키우는 삼성 ‘SSAFY’… 취업자 1만명 넘었다",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286726/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "美국방부, ‘창신메모리는 中 군사기업’ 꼬리표 삭제",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286717/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "양도세 중과배제 특례 축소에 임대인協 “재산권 제약” 헌소",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286715/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "‘우리 단지 들어오지마’ 못하게 공공보행통로 상시개방 명문화",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286713/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "연말연시 통신량 폭주 대비… 통신 3사, AI로 실시간 관리",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286711/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "[경제계 인사]금융보안원 外",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286709/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "[경제계 인사]동국제강 이치광 대표이사 선임",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286728/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "[지표로 보는 경제]12월 30일",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286730/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "내년 韓 직접 진출 뉴발란스… “러닝 DNA로 한국 공략”",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135285687/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "제로-고단백 다음은 식이섬유… 식품업계 ‘파이버맥싱’ 열풍",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135285697/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "“일본 골프장 사고팔 때 ‘쇼골프’ 찾으세요”",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135285638/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "산재 처리기간 국정과제 목표는 왜 120일인가[기고/박승흡]",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135285635/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "70년 전통에 세계를 더하다… 문화관광상권 꿈꾸는 평택 통복시장",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135285632/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "한투증권, 글로벌 동맹 확대… 세계로 사업 확장",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135285623/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "두바이, 웰니스-미식으로 관광 콘텐츠 차별화",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135285619/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "“강원랜드, 카지노 중심에서 복합리조트로”",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135285606/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "[프리미엄뷰]SKT 에이닷올, 국민의 든든한 ‘심부름꾼’으로 나선다",
+   "link": "https://www.donga.com/news/Physical AI/article/all/20261229/135285760/2",
+   "time": "2026-12-30 00:30"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[美 쿠바 공습] 미국인 58% 반대…이란 공습 때보다 거센 반대 여론",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928465",
+   "time": "2026-12-30 00:27"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "월가 강세론자의 경고…산타랠리 또다른 복병은? [박신영의 개장전 요것만]",
+   "link": "https://www.hankyung.com/article/202612309578i",
+   "time": "2026-12-30 00:20"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "국제표준 앞서 ‘휴머노이드 로봇 안전가이드’ 마련... 기준 충족하면 울타리 없이 로봇과 근무",
+   "link": "https://www.mk.co.kr/news/it/12245059",
+   "time": "2026-12-30 00:17"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "폭우에 집 잠겼는데 기상특보 없었다고?…내년부터 보험금 청구 쉬워진다는데",
+   "link": "https://www.mk.co.kr/news/economy/12245046",
+   "time": "2026-12-30 00:05"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "80억 수원 건물주 허경환, 기존 한강뷰 전셋집에서 신혼살림",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927609",
+   "time": "2026-12-30 00:00"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "인구감소지역 생활인구 3074만명 역대 최대지만…씀씀이는 제자리",
+   "link": "https://www.mk.co.kr/news/economy/12245037",
+   "time": "2026-12-29 23:54"
+  },
+  {
+   "source": "SBS",
+   "section": "경제",
+   "kind": "방송사",
+   "title": "\"실처럼 얇아진 철선\"…고가 붕괴 12시간 전 '위험' 신호",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915165&plink=RSSLINK&cooper=RSSREADER",
+   "time": "2026-12-29 23:45"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[속보] 뉴욕증시, 美 쿠바 공습 긴장 속 하락 출발",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928464",
+   "time": "2026-12-29 23:35"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "빙판길 미끄럼 사고, 사륜구동이 제일 많아...주요인은 운전자 성능 과신",
+   "link": "https://www.mk.co.kr/news/economy/12245008",
+   "time": "2026-12-29 23:22"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "보험금 안 주려는 ‘꼼수 의료자문’ 막는다…소비자도 자문기관 선정",
+   "link": "https://www.mk.co.kr/news/economy/12245000",
+   "time": "2026-12-29 23:13"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "중국인은 싸게 먹는다는데…한국서 가격 뛴 '과일' 정체 [프라이스&]",
+   "link": "https://www.hankyung.com/article/202612299542i",
+   "time": "2026-12-29 23:01"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[올댓차이나] 中, 4개 대출이자 보조 정책 2027년 말까지 연장…내수 진작",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928451",
+   "time": "2026-12-29 22:59"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "최고성능 AI에 천문학적 투자했는데…기업들 '가성비AI' 찾는다",
+   "link": "https://www.hankyung.com/article/202612299531i",
+   "time": "2026-12-29 22:56"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "금융권 블록체인 활용 빗장 푼다…송금·결제 망분리 규제 완화",
+   "link": "https://www.mk.co.kr/news/economy/12244983",
+   "time": "2026-12-29 22:47"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "“저축인 줄 알았는데요?”…종신보험 불완전판매, 계약 취소 가능할까",
+   "link": "https://www.mk.co.kr/news/economy/12244977",
+   "time": "2026-12-29 22:37"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "“앞으로 월급에서 더 떼간다고?”…내년부터 직장인 고용보험료 오른다",
+   "link": "https://www.mk.co.kr/news/society/12244966",
+   "time": "2026-12-29 22:28"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "李대통령, 한준호에 ‘계곡 정비 일자리 창출’ 지시…韓 “적극적으로 할 것”",
+   "link": "https://www.mk.co.kr/news/politics/12244965",
+   "time": "2026-12-29 22:27"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "\"누가 '부어라 마셔라' 해요\"…요즘 '법카' 긁는 뜻밖의 장소 [트렌드+]",
+   "link": "https://www.hankyung.com/article/202612298356g",
+   "time": "2026-12-29 21:00"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "中 반도체 더 막는다더니…美, 中 D램 1위 블랙리스트서 뺀 이유",
+   "link": "https://www.hankyung.com/article/202612299456i",
+   "time": "2026-12-29 20:58"
+  },
+  {
+   "source": "매일경제",
+   "section": "경제",
+   "kind": "경제지",
    "title": "AI 커닝했으면 불합격했어도 10년 시험 못 본다…공인회계사 부정행위 제재 강화 추진",
    "link": "https://www.mk.co.kr/news/economy/12244944",
    "time": "2026-12-29 20:33"
@@ -74,6 +3514,22 @@
    "time": "2026-12-29 20:11"
   },
   {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "그랜드코리아레저 경영본부장에 김용섭 전 문체부 정책관",
+   "link": "https://www.yna.co.kr/view/AKR20261229178300030",
+   "time": "2026-12-29 20:09"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[올댓차이나] 대만 증시, 美 반도체 강세에 반등 마감…2.39%↑",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928412",
+   "time": "2026-12-29 20:08"
+  },
+  {
    "source": "매일경제",
    "section": "경제",
    "kind": "경제지",
@@ -82,12 +3538,28 @@
    "time": "2026-12-29 20:07"
   },
   {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "세종 이전 공무원 매달 20만원 지원…수도권 통근버스도 운영",
+   "link": "https://www.hankyung.com/article/2026122994357",
+   "time": "2026-12-29 19:55"
+  },
+  {
    "source": "매일경제",
    "section": "경제",
    "kind": "경제지",
    "title": "“가전 렌탈, 부담 덜어주는거 맞나”...野, 렌탈비·판매가 공개 의무화법 발의",
    "link": "https://www.mk.co.kr/news/politics/12244908",
    "time": "2026-12-29 19:52"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "'876가구 공급' 서울 미아16구역 도심복합사업 무산",
+   "link": "https://www.yna.co.kr/view/AKR20261229174400003",
+   "time": "2026-12-29 19:51"
   },
   {
    "source": "매일경제",
@@ -114,12 +3586,756 @@
    "time": "2026-12-29 19:32"
   },
   {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "볼보 ES90, 에어 서스펜션 빼고 가격↓",
+   "link": "https://www.donga.com/news/list/article/all/20261229/135287282/2",
+   "time": "2026-12-29 19:24"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[올댓차이나] 홍콩 증시, 반발 매수 선행에 상승 마감…H주 0.48%↑",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928395",
+   "time": "2026-12-29 19:13"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "은행 해킹도 무섭지만…재테크 맡긴 AI 에이전트도 위험하다",
+   "link": "https://www.hankyung.com/article/202612299392i",
+   "time": "2026-12-29 19:12"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "콜센터 업체 해킹에…식품업체 줄줄이 고객정보 유출",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286901/1",
+   "time": "2026-12-29 19:08"
+  },
+  {
    "source": "매일경제",
    "section": "경제",
    "kind": "경제지",
    "title": "[단독] 車보험료 내리려던 손보사 ‘날벼락’…수리비 인상에 2400억 추가 부담",
    "link": "https://www.mk.co.kr/news/economy/12244816",
    "time": "2026-12-29 18:51"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "신한은행, 고객 조직 세분화로 전문성 강화…정보보호 역할 확대",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286833/1",
+   "time": "2026-12-29 18:43"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "애즈플로우 ‘팩트시트’, 투자기관 60곳 이상이 쓰는 벤처투자 데이터 플랫폼",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286829/1",
+   "time": "2026-12-29 18:42"
+  },
+  {
+   "source": "동아일보",
+   "section": "경제",
+   "kind": "일간지",
+   "title": "가맹점주 5명만 모여도 본사 상대 ‘단체협상권’ 준다",
+   "link": "https://www.donga.com/news/Economy/article/all/20261229/135286634/1",
+   "time": "2026-12-29 18:37"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "제주항공 참사 2주기…홍지선 \"정부 수습 부실 깊이 사죄\"",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928358",
+   "time": "2026-12-29 18:31"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "대구 중수청 개청 후 첫 구속…필로폰 밀수 튀르키예인 송치",
+   "link": "https://www.yna.co.kr/view/AKR20261229169800053",
+   "time": "2026-12-29 18:30"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "알짜 스타트업 발굴하는 벤처기업확인제도",
+   "link": "https://www.hankyung.com/article/2026122991901",
+   "time": "2026-12-29 18:26"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "이광재, '가짜 부자식당 방지법' 발의…\"요식업 납세부담 완화\"",
+   "link": "https://www.yna.co.kr/view/AKR20261229168500001",
+   "time": "2026-12-29 18:22"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[인사] iM금융그룹",
+   "link": "https://www.yna.co.kr/view/AKR20261229163500053",
+   "time": "2026-12-29 18:21"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[올댓차이나] 中 증시, '국가대' 매수 기대에 상승 마감…창업판 0.23%↑",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928349",
+   "time": "2026-12-29 18:20"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "유인태 전 국회의원, 차기 대한석유협회 회장 내정",
+   "link": "https://www.hankyung.com/article/202612299331i",
+   "time": "2026-12-29 18:19"
+  },
+  {
+   "source": "SBS",
+   "section": "경제",
+   "kind": "방송사",
+   "title": "5,200선 회복한 코스피…코스피 1.93%, 코스닥 3.27% 상승",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915132&plink=RSSLINK&cooper=RSSREADER",
+   "time": "2026-12-29 18:18"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "삼성바이오, 유럽 제약사와 2천738억원 규모 위탁생산 계약",
+   "link": "https://www.yna.co.kr/view/AKR20261229166200017",
+   "time": "2026-12-29 18:15"
+  },
+  {
+   "source": "SBS",
+   "section": "경제",
+   "kind": "방송사",
+   "title": "내년 국고채 총 219.8조 원 발행…'전 국민 국채투자 시대' 구현",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915123&plink=RSSLINK&cooper=RSSREADER",
+   "time": "2026-12-29 18:14"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "연봉 8500만원 年55만원 감세…월급쟁이 稅부담 낮춘다",
+   "link": "https://www.hankyung.com/article/2026122992291",
+   "time": "2026-12-29 18:12"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "점심값 부담 던다…식대 비과세 月25만원으로",
+   "link": "https://www.hankyung.com/article/2026122992321",
+   "time": "2026-12-29 18:11"
+  },
+  {
+   "source": "SBS",
+   "section": "경제",
+   "kind": "방송사",
+   "title": "국고채 금리, 증시 반등과 외인 매도에 일제히 상승",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915119&plink=RSSLINK&cooper=RSSREADER",
+   "time": "2026-12-29 18:10"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "한국에 혹독한 요구하더니 '돌변'…30년 만에 판 뒤집혔다",
+   "link": "https://www.hankyung.com/article/2026122991871",
+   "time": "2026-12-29 18:10"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "韓도 정책금융 육성 팔 걷어…인프라 구축 '선택과 집중'을",
+   "link": "https://www.hankyung.com/article/2026122991841",
+   "time": "2026-12-29 18:09"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "저무는 FTA 시대…주요국 앞다퉈 자국시장 문턱 높여",
+   "link": "https://www.hankyung.com/article/2026122991851",
+   "time": "2026-12-29 18:08"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "LX공사, 적자 4분의 1로 줄였다…2027년 흑자 전환 도전",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928322",
+   "time": "2026-12-29 18:06"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "1억5000만원씩 토해내면서도…주택연금 해지하는 이유",
+   "link": "https://www.hankyung.com/article/2026122991391",
+   "time": "2026-12-29 18:06"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "다산금융상 대상, 함영주 하나금융 회장",
+   "link": "https://www.hankyung.com/article/2026122992441",
+   "time": "2026-12-29 18:02"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "분양주택 6만호·주택대출 지원…세종가는 행정기관 지원한다",
+   "link": "https://www.yna.co.kr/view/AKR20261229163700001",
+   "time": "2026-12-29 18:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+   "link": "https://www.yna.co.kr/view/AKR20261229157000011",
+   "time": "2026-12-29 18:00"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "연휴에 예약 꽉 찼다더니…나흘간 1만개 팔린 아웃백 메뉴",
+   "link": "https://www.hankyung.com/article/202612298614i",
+   "time": "2026-12-29 18:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[인사] 신한은행·신한금융지주",
+   "link": "https://www.yna.co.kr/view/AKR20261229165800002",
+   "time": "2026-12-29 17:56"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "에코프로 \"어떤 환경에서도 흑자 내야\"…전고체·반도체로 승부",
+   "link": "https://www.hankyung.com/article/202612299304i",
+   "time": "2026-12-29 17:56"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[인사] 한국산업은행",
+   "link": "https://www.yna.co.kr/view/AKR20261229165400002",
+   "time": "2026-12-29 17:55"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "정몽규 HDC 회장, 부산·경남 현장경영",
+   "link": "https://www.hankyung.com/article/2026122992111",
+   "time": "2026-12-29 17:54"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "농협은행 '글로벌 리더스 컨퍼런스' 개최",
+   "link": "https://www.hankyung.com/article/2026122992121",
+   "time": "2026-12-29 17:54"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "연봉 5000만원이면 '20만원' 감세…'스텔스 증세' 칼 댄다",
+   "link": "https://www.hankyung.com/article/2026122992351",
+   "time": "2026-12-29 17:53"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "삼성 SSAFY 15기 수료…누적 취업자 1만명 돌파",
+   "link": "https://www.hankyung.com/article/2026122992041",
+   "time": "2026-12-29 17:51"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "프리티 \"타우루스1호투자조합 주식 50억원에 취득\"",
+   "link": "https://www.yna.co.kr/view/AKR20261229162300008",
+   "time": "2026-12-29 17:50"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "한화, 연말 성금 40억원…한국앤컴퍼니·삼양 동참",
+   "link": "https://www.hankyung.com/article/2026122992071",
+   "time": "2026-12-29 17:49"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "신한은행, 퇴직연금·자산관리 전담조직 신설…조직개편 단행",
+   "link": "https://www.yna.co.kr/view/AKR20261229164200002",
+   "time": "2026-12-29 17:48"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "내년 국고채 219조8000억원 발행…개인투자용 50% 확대",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928294",
+   "time": "2026-12-29 17:48"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "英 금융당국 \"AI 에이전트에 은행 비밀번호 공유하지 말라\"",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928180",
+   "time": "2026-12-29 17:47"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[美 쿠바 공습] 美 천연가스값 13.3% 급락…LNG 수출 차질 우려도",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928093",
+   "time": "2026-12-29 17:44"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "11월 울산항 물동량 4.0%↓…원유·차량·철강 약세",
+   "link": "https://www.yna.co.kr/view/AKR20261229162500057",
+   "time": "2026-12-29 17:43"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "\"반도체 포기하겠다\" 백기 선언…靑 강제 빅딜이 낳은 기업들",
+   "link": "https://www.hankyung.com/article/2026122991641",
+   "time": "2026-12-29 17:43"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "주택임대인협회, '매입임대 양도세 특례 폐지'에 헌법소원 청구",
+   "link": "https://www.yna.co.kr/view/AKR20261228136700003",
+   "time": "2026-12-29 17:41"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "국내 30대 그룹 대거 교체…벽산·동양 등 20곳 밀려나",
+   "link": "https://www.hankyung.com/article/2026122991611",
+   "time": "2026-12-29 17:41"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "이건희·김우중 4시간 담판에도…실패로 끝난 '車·전자 맞교환'",
+   "link": "https://www.hankyung.com/article/2026122991591",
+   "time": "2026-12-29 17:40"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "“MLCC에 AI기판까지 쓸어담았다”…삼성전기, 영업익 2조 돌파 전망",
+   "link": "https://www.hankyung.com/article/2026122991751",
+   "time": "2026-12-29 17:38"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "\"수출 1조달러 축배시간 아냐…기업 氣 살려달라\"",
+   "link": "https://www.hankyung.com/article/2026122991701",
+   "time": "2026-12-29 17:37"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "구다이글로벌, 토리든 인수 추진",
+   "link": "https://www.hankyung.com/article/2026122992011",
+   "time": "2026-12-29 17:37"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "전쟁 발발 이후 191% 치솟았다…불똥 튄 기업들 '초비상'",
+   "link": "https://www.hankyung.com/article/2026122991691",
+   "time": "2026-12-29 17:36"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "연예인 모델 대신 소비자에 돈 썼더니…아웃도어 업계의 반전",
+   "link": "https://www.hankyung.com/article/2026122991981",
+   "time": "2026-12-29 17:36"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "\"양·메뉴 줄인 슬림 다이닝 뜰 것\"",
+   "link": "https://www.hankyung.com/article/202612298251i",
+   "time": "2026-12-29 17:36"
+  },
+  {
+   "source": "한국경제",
+   "section": "경제",
+   "kind": "경제지",
+   "title": "무신사, 무탠다드 '글로벌 SPA'로 키운다",
+   "link": "https://www.hankyung.com/article/2026122991761",
+   "time": "2026-12-29 17:35"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "허위 근로 신고로 건설 실업급여 챙긴 31명 적발",
+   "link": "https://www.yna.co.kr/view/AKR20261229160700061",
+   "time": "2026-12-29 17:33"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "국토부, 서소문고가 참변에 \"사고 12시간 전 사실상 붕괴\"(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261229098751003",
+   "time": "2026-12-29 17:30"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "송미령 장관 \"농촌창업네트워크, 기대 이상 성장 가능성 보여\"",
+   "link": "https://www.yna.co.kr/view/AKR20261229154100030",
+   "time": "2026-12-29 17:30"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "'농촌창업 네트워크' 출범 9개월 만에 참여자 55% 증가",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927521",
+   "time": "2026-12-29 17:30"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "쿠쿠홀딩스, 신임 대표이사로 구본학 사내이사 선임",
+   "link": "https://www.yna.co.kr/view/AKR20261229159000030",
+   "time": "2026-12-29 17:27"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "코레일 도움으로…철도 중소기업 등 12곳, 필리핀 수출길",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928237",
+   "time": "2026-12-29 17:27"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "부산 이전 추진부터 서울 잔류까지…산업은행 4년여의 우여곡절",
+   "link": "https://www.yna.co.kr/view/AKR20261229156900002",
+   "time": "2026-12-29 17:26"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[인사]수협중앙회",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928243",
+   "time": "2026-12-29 17:26"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "빙판길서 시속 50㎞ 버스 제동거리 80m…평소보다 4.6배 길어",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928211",
+   "time": "2026-12-29 17:22"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[인사]해양수산부",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928219",
+   "time": "2026-12-29 17:19"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "\"정부 믿고 8년 임대했는데\"…임대사업자들, 세제 개편 헌법소원",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928162",
+   "time": "2026-12-29 17:12"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "11월 인도 산업생산 2.8%↑…\"소비재 감산 부진\"",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928193",
+   "time": "2026-12-29 17:12"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[美 쿠바 공습] 글로벌 에너지 공급망 긴장…운송비·보험료 상승 우려",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928076",
+   "time": "2026-12-29 17:10"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "반도건설 유튜브 채널 '유보라TV' 조회수 1년 새 320% 늘어",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928181",
+   "time": "2026-12-29 17:05"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "김이탁 국토1차관, 제주 방문…\"제주 발전 방안 조속히 마련\"",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928175",
+   "time": "2026-12-29 17:04"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "포천-철원 고속道, 잠봉도-모도 연도교 등 4개 사업 예타 통과",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927555",
+   "time": "2026-12-29 17:02"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "삼성 청년 SW·AI아카데미 출범 8년만에 취업자 1만명",
+   "link": "https://www.yna.co.kr/view/AKR20261229051900003",
+   "time": "2026-12-29 17:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "농식품부 \"올해 수확기 쌀값 20㎏당 5만7천614원…작년과 비슷\"",
+   "link": "https://www.yna.co.kr/view/AKR20261229142200030",
+   "time": "2026-12-29 17:00"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "내년 국고채 219.8조원 발행…1만원으로도 국채 투자",
+   "link": "https://www.yna.co.kr/view/AKR20261229142900002",
+   "time": "2026-12-29 17:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "올해 수확기 쌀값 20㎏당 5만7614원…지난해 수준 유지",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927863",
+   "time": "2026-12-29 17:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "강남 재건축 덮친 '재초환 청구서'…잠실주공5단지 1인당 2.7억",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928152",
+   "time": "2026-12-29 16:57"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "세계 억만장자들, AI 투자 집중 경계…주식·인프라·금에 눈길",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928016",
+   "time": "2026-12-29 16:57"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "정부, 전북 1.5GW·충남 1GW 해상풍력 예비 지구 지정",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928143",
+   "time": "2026-12-29 16:56"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "\"취업·자산형성 이유로 북향민 보호종료 못한다\"…시행령 개정",
+   "link": "https://www.yna.co.kr/view/AKR20261229152500504",
+   "time": "2026-12-29 16:53"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "국고채 금리 일제히 상승…코스피 반등·외인 매도(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261229149651008",
+   "time": "2026-12-29 16:49"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "예보 서울 잔류 법안 발의…직원들도 이전 계획 재검토 요청(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261229094151002",
+   "time": "2026-12-29 16:46"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "300원짜리 300배 부풀려 코스닥 상장까지…무역범죄 4천666억원(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261229085351002",
+   "time": "2026-12-29 16:42"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "국고채 금리 일제히 상승…3년물 연 3.511%",
+   "link": "https://www.yna.co.kr/view/AKR20261229149600008",
+   "time": "2026-12-29 16:40"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "내년 직장인 세금 얼마나 줄까…연봉 8천500만원 최대 55만원↓(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261229120051002",
+   "time": "2026-12-29 16:37"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "HLB글로벌 \"계열사 오리지널아카이브 주식 41억원에 취득\"",
+   "link": "https://www.yna.co.kr/view/AKR20261229148300008",
+   "time": "2026-12-29 16:35"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "춘천 원도심 대전환 시동…'리본시티 프로젝트' 청사진 공개",
+   "link": "https://www.yna.co.kr/view/AKR20261229146600062",
+   "time": "2026-12-29 16:35"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "배당락일임에도 선방…코스피 1.93%, 코스닥 3.27% 상승(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261229134051008",
+   "time": "2026-12-29 16:34"
+  },
+  {
+   "source": "SBS",
+   "section": "경제",
+   "kind": "방송사",
+   "title": "저축은행 구조조정 특별계정 1년 연장…부실 저축은행 지원 지속",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914915&plink=RSSLINK&cooper=RSSREADER",
+   "time": "2026-12-29 16:31"
+  },
+  {
+   "source": "SBS",
+   "section": "경제",
+   "kind": "방송사",
+   "title": "이억원 금융위원장 \"성장 온기 골목까지…서민금융 지원 강화할 것\"",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914905&plink=RSSLINK&cooper=RSSREADER",
+   "time": "2026-12-29 16:26"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[올댓차이나] 中, 내년 936개 품목에 낮은 수입 잠정세율 적용",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928045",
+   "time": "2026-12-29 16:18"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "법원, 상대원2구역 조합장 해임 효력 인정…사업 속도 내나",
+   "link": "https://www.newsis.com/view/NISX20261229_0003928025",
+   "time": "2026-12-29 16:15"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "올릭스, 황반변성 치료제 미국 임상 2a상 승인",
+   "link": "https://www.yna.co.kr/view/AKR20261229140700017",
+   "time": "2026-12-29 16:13"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "'저축은행 특별계정' 1년 연장…부실 저축은행 지원 지속",
+   "link": "https://www.yna.co.kr/view/AKR20261229141200002",
+   "time": "2026-12-29 16:12"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "원/달러 환율 5.5원 내린 1,330.3원…장중 2주 만에 최저",
+   "link": "https://www.yna.co.kr/view/AKR20261229140100002",
+   "time": "2026-12-29 16:10"
   },
   {
    "source": "매일경제",
@@ -130,6 +4346,86 @@
    "time": "2026-12-29 16:04"
   },
   {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "여수정보고 김민지 학생, 백혈병 딛고 관세직 공무원 합격",
+   "link": "https://www.yna.co.kr/view/AKR20261229136600054",
+   "time": "2026-12-29 16:04"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "이억원, 전통시장서 민생대책 직접 소개…\"성장 온기 골목까지\"",
+   "link": "https://www.yna.co.kr/view/AKR20261229130900002",
+   "time": "2026-12-29 16:00"
+  },
+  {
+   "source": "SBS",
+   "section": "경제",
+   "kind": "방송사",
+   "title": "[이슈빡] 천당-지옥 코스피에 개미 피눈물…새해 증시 향방은?",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913201&plink=RSSLINK&cooper=RSSREADER",
+   "time": "2026-12-29 15:58"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "라이브 커머스 경연 '엑스더리그' 글로벌 서밋 개최",
+   "link": "https://www.yna.co.kr/view/AKR20261229137100371",
+   "time": "2026-12-29 15:58"
+  },
+  {
+   "source": "연합뉴스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "신한은행 올해 성과급 350%+α…최대 520% 전망",
+   "link": "https://www.yna.co.kr/view/AKR20261229135800002",
+   "time": "2026-12-29 15:53"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "쌍용C&amp;E, 해사안전 우수사업 인증…시멘트 제조사 최초",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927949",
+   "time": "2026-12-29 15:44"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "정몽규 HDC회장, 마산·부산신항 방문…항만 물류 혁신 모색",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927892",
+   "time": "2026-12-29 15:37"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[인사]산업연구원",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927853",
+   "time": "2026-12-29 15:28"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "靑 \"소득세 물가연동제로 2.6조 세수 완화 효과…2년 뒤 과표 조정폭 5% 정도\"",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927846",
+   "time": "2026-12-29 15:24"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "LH, AI 유지보수 접수 서비스로 국제표준 인증 획득",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927842",
+   "time": "2026-12-29 15:19"
+  },
+  {
    "source": "매일경제",
    "section": "경제",
    "kind": "경제지",
@@ -138,84 +4434,196 @@
    "time": "2026-12-29 15:11"
   },
   {
-   "source": "한겨레",
+   "source": "뉴시스",
    "section": "경제",
-   "kind": "일간지",
-   "title": "건설업 쇼크에 수도권·비수도권 성장 격차 더 벌어졌다…2020년 이후 최대",
-   "link": "https://www.hani.co.kr/arti/economy/economy_general/1294139.html",
-   "time": "2026-12-29 12:19"
+   "kind": "통신사",
+   "title": "직장인 '스텔스 증세' 손본다…연봉 5000만원 직장인 세금 19만원↓(종합)",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927734",
+   "time": "2026-12-29 15:08"
   },
   {
-   "source": "한겨레",
+   "source": "뉴시스",
    "section": "경제",
-   "kind": "일간지",
-   "title": "최태원 신년사 “2026년 수출성과, 기술과 사람에 다시 투자할 것”",
-   "link": "https://www.hani.co.kr/arti/economy/marketing/1294137.html",
-   "time": "2026-12-29 12:19"
+   "kind": "통신사",
+   "title": "대우건설, 정비사업 8조·해외 LNG 3.2조…수주 곳간 채웠다",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927773",
+   "time": "2026-12-29 15:07"
   },
   {
-   "source": "한겨레",
+   "source": "뉴시스",
    "section": "경제",
-   "kind": "일간지",
-   "title": "은행 가계대출 금리 5.11%…3년9개월 만에 최고",
-   "link": "https://www.hani.co.kr/arti/economy/economy_general/1294136.html",
-   "time": "2026-12-29 12:19"
+   "kind": "통신사",
+   "title": "청년 학자금 지원 자동심사·수소충전소 대기정보…체감형 서비스 선정",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927707",
+   "time": "2026-12-29 15:00"
   },
   {
-   "source": "한겨레",
+   "source": "뉴시스",
    "section": "경제",
-   "kind": "일간지",
-   "title": "부동산 본PF 연체율 4% 넘었다…4개 분기 연속 상승",
-   "link": "https://www.hani.co.kr/arti/economy/finance/1294135.html",
-   "time": "2026-12-29 12:19"
+   "kind": "통신사",
+   "title": "정부, 공급망 안정화 선도사업자 28개사 신규 선정…누적 244곳",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927616",
+   "time": "2026-12-29 15:00"
   },
   {
-   "source": "한겨레",
+   "source": "뉴시스",
    "section": "경제",
-   "kind": "일간지",
-   "title": "윤진식 무역협회장 신년사 “정부와 긴밀 협력…민간 통상외교 강화”",
-   "link": "https://www.hani.co.kr/arti/economy/marketing/1294134.html",
-   "time": "2026-12-29 12:19"
+   "kind": "통신사",
+   "title": "[인사]공정거래위원회",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927655",
+   "time": "2026-12-29 14:48"
   },
   {
-   "source": "한겨레",
+   "source": "SBS",
    "section": "경제",
-   "kind": "일간지",
-   "title": "방송 협찬 규제 풀고, 온라인 폐차 중개 허용…‘경쟁제한 규제’ 20건 개선",
-   "link": "https://www.hani.co.kr/arti/economy/economy_general/1294131.html",
-   "time": "2026-12-29 12:19"
+   "kind": "방송사",
+   "title": "건보공단, 4대 보험료 고액·상습 체납자 1만 5천여 명 공개",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914594&plink=RSSLINK&cooper=RSSREADER",
+   "time": "2026-12-29 14:46"
   },
   {
-   "source": "한겨레",
+   "source": "뉴시스",
    "section": "경제",
-   "kind": "일간지",
-   "title": "영풍·MBK, 고려아연 ‘독립적 감사위원 후보’ 공개모집한다",
-   "link": "https://www.hani.co.kr/arti/economy/economy_general/1294127.html",
-   "time": "2026-12-29 12:19"
+   "kind": "통신사",
+   "title": "포천~철원 고속도로 신설 사업 예타 통과…창원~진영 10차로 확장",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927728",
+   "time": "2026-12-29 14:34"
   },
   {
-   "source": "한겨레",
+   "source": "뉴시스",
    "section": "경제",
-   "kind": "일간지",
-   "title": "카카오클라우드도 해킹…관리계정 탈취에 비밀번호 일부 해독 정황",
-   "link": "https://www.hani.co.kr/arti/economy/it/1294124.html",
-   "time": "2026-12-29 12:19"
+   "kind": "통신사",
+   "title": "주건협, 내년 상반기 분양대행자 법정교육 12회 실시",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927703",
+   "time": "2026-12-29 14:30"
   },
   {
-   "source": "한겨레",
+   "source": "뉴시스",
    "section": "경제",
-   "kind": "일간지",
-   "title": "코스닥 IPO 시장, 10년 전보다도 ‘위축’…16개사 상장 연기",
-   "link": "https://www.hani.co.kr/arti/economy/finance/1294121.html",
-   "time": "2026-12-29 12:19"
+   "kind": "통신사",
+   "title": "디타워부터 아크로 라운지까지…DL, 연말 브랜드 경험 확대",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927608",
+   "time": "2026-12-29 14:20"
   },
   {
-   "source": "한겨레",
+   "source": "뉴시스",
    "section": "경제",
-   "kind": "일간지",
-   "title": "연말 기업심리 ‘찬바람’…새해 전망은 더 싸늘해졌다",
-   "link": "https://www.hani.co.kr/arti/economy/economy_general/1294083.html",
-   "time": "2026-12-29 12:19"
+   "kind": "통신사",
+   "title": "서대문구 좌원상가·영진시장 재개발 사업시행인가…내년 철거",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927632",
+   "time": "2026-12-29 14:19"
+  },
+  {
+   "source": "SBS",
+   "section": "경제",
+   "kind": "방송사",
+   "title": "답합 조사 후 자진 신고하면 과징금 내야…75%만 감경",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914495&plink=RSSLINK&cooper=RSSREADER",
+   "time": "2026-12-29 14:11"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "박철우 조사위원장 \"서소문고가, 설계대로 철거했어도 붕괴됐을 것\"",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927506",
+   "time": "2026-12-29 14:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "붕괴 12시간 전 위험 상태였던 서소문고가…강선 96% 부식",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927498",
+   "time": "2026-12-29 14:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "조합 돈으로 명절 선물 사고 300억 무단 차입…정비사업 244건 적발",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927253",
+   "time": "2026-12-29 14:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "직장인 '스텔스 증세' 손본다…소득세 과표 하위 2개 구간 상향",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927402",
+   "time": "2026-12-29 14:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "자원안보 핵심기관 38→78개…수입 넘어 수송·재활용까지 관리",
+   "link": "https://www.newsis.com/view/NISX20261229_0003926907",
+   "time": "2026-12-29 14:00"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "포천~철원 고속도로, 16년 만에 예타 통과…2030년 착공",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927610",
+   "time": "2026-12-29 13:52"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "美 11월 상품무역 적자 1627억＄…AI 설비 수입 급증에 사상 최대",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927604",
+   "time": "2026-12-29 13:50"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "[인사]국립공원공단",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927569",
+   "time": "2026-12-29 13:50"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "경기도, 29개 추진 철도사업 설명회…후속 계획 발표",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927588",
+   "time": "2026-12-29 13:43"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "미래축산 선진화 유공자 8점 포상…축산업 경쟁력 강화 기여",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927058",
+   "time": "2026-12-29 13:30"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "담합 조사 시작되면 첫 자진신고도 과징금 25%…시행령 국무회의 통과",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927143",
+   "time": "2026-12-29 13:15"
+  },
+  {
+   "source": "뉴시스",
+   "section": "경제",
+   "kind": "통신사",
+   "title": "가맹점주 5명만 모여도 단체 등록…본부, 협의 거부하면 시정명령",
+   "link": "https://www.newsis.com/view/NISX20261229_0003927195",
+   "time": "2026-12-29 13:14"
+  },
+  {
+   "source": "SBS",
+   "section": "경제",
+   "kind": "방송사",
+   "title": "은행 주택담보대출 금리 7개월 만에 내려…예금 금리는 상승",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914366&plink=RSSLINK&cooper=RSSREADER",
+   "time": "2026-12-29 13:10"
   },
   {
    "source": "한겨레",
@@ -4040,14 +8448,6 @@
    "title": "최윤범, 고려아연 이사회 과반 지켜",
    "link": "https://www.hankyung.com/article/2026122868491",
    "time": "2026-12-28 19:33"
-  },
-  {
-   "source": "SBS",
-   "section": "경제",
-   "kind": "방송사",
-   "title": "[이슈빡] 천당-지옥 코스피에 개미 피눈물…새해 증시 향방은?",
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913201&plink=RSSLINK&cooper=RSSREADER",
-   "time": "2026-12-28 19:32"
   },
   {
    "source": "뉴시스",
@@ -9816,1486 +14216,6 @@
    "title": "“보험 설계사 바뀌더니 신경을 안쓰네요”…수수료 바꾸면 ‘고아계약’ 줄어들까",
    "link": "https://www.mk.co.kr/news/economy/12243213",
    "time": "2026-12-27 02:02"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "충남 서산·태안에 대설주의보 해제…보령도서에 대설경보 유지",
-   "link": "https://www.yna.co.kr/view/AKR20261227001700527",
-   "time": "2026-12-27 01:38"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "전북 군산시·정읍에 대설주의보 해제",
-   "link": "https://www.yna.co.kr/view/AKR20261227001600527",
-   "time": "2026-12-27 01:37"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "용돈보다 먼저 가르쳐야 할 것…AI 시대 자녀 경제 교육법",
-   "link": "https://www.newsis.com/view/NISX20261226_0003924368",
-   "time": "2026-12-27 01:00"
-  },
-  {
-   "source": "매일경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "李 대통령, 국힘 향해 “춘천은 되고 세종은 안되는 이유 궁금”",
-   "link": "https://www.mk.co.kr/news/economy/12243196",
-   "time": "2026-12-27 00:48"
-  },
-  {
-   "source": "매일경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "AI 확산 땐 2035년 GDP 최대 6.94% ‘쑥’…금융업 고용은 감소",
-   "link": "https://www.mk.co.kr/news/economy/12243189",
-   "time": "2026-12-27 00:19"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "전북 군산어청도에 27일 0시 대설경보",
-   "link": "https://www.yna.co.kr/view/AKR20261227000500527",
-   "time": "2026-12-27 00:14"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "코스피 9300 다시 갈까…내년 1분기엔 조선·방산·원전 뜬다",
-   "link": "https://www.newsis.com/view/NISX20261226_0003924383",
-   "time": "2026-12-27 00:05"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "동국대 학생총회, 한파속 '曺탄핵소추 규탄' 결의안 채택",
-   "link": "https://www.yna.co.kr/view/AKR20261226052300004",
-   "time": "2026-12-27 00:03"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "경북 울릉도·독도에 27일 0시 대설주의보 해제",
-   "link": "https://www.yna.co.kr/view/AKR20261227000300527",
-   "time": "2026-12-27 00:03"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "충남 당진에 27일 0시 대설주의보 해제",
-   "link": "https://www.yna.co.kr/view/AKR20261227000400527",
-   "time": "2026-12-27 00:02"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "구준엽·故서희원 타이베이 신혼집, 매입가보다 약 8억원 낮게 매각",
-   "link": "https://www.newsis.com/view/NISX20261226_0003924500",
-   "time": "2026-12-27 00:00"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "배두나, 대출 껴서 9억에 샀는데 10년 만에…47평 빌라 몸값은",
-   "link": "https://www.newsis.com/view/NISX20261226_0003924366",
-   "time": "2026-12-27 00:00"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "\"연예인 빌딩도 손절 못 피했다\"…MC몽·신혜성 등 투자 실패 사례",
-   "link": "https://www.newsis.com/view/NISX20261224_0003923224",
-   "time": "2026-12-27 00:00"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "주가는 웃는데 채권시장은 경고음…경기침체 신호인가",
-   "link": "https://www.newsis.com/view/NISX20261222_0003918658",
-   "time": "2026-12-27 00:00"
-  },
-  {
-   "source": "매일경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "현실 깨우는 청년의 말, 동화 같은 권력의 말 [논설실 Pick]",
-   "link": "https://www.mk.co.kr/news/economy/12243179",
-   "time": "2026-12-26 23:41"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "전북 정읍에 대설주의보…고창 등 4곳 대설경보 유지",
-   "link": "https://www.yna.co.kr/view/AKR20261226051900527",
-   "time": "2026-12-26 23:12"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "고창 30㎝ 폭설 속 만취 역주행…미성년 손녀 등 3명 다쳐",
-   "link": "https://www.yna.co.kr/view/AKR20261226051800055",
-   "time": "2026-12-26 22:55"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "전북도, 서해안 대설경보 확대에 비상 2단계 격상",
-   "link": "https://www.yna.co.kr/view/AKR20261226051700055",
-   "time": "2026-12-26 22:46"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "\"하나만 산다면 2차전지\"…2027년 주목할 투자처로 꼽힌 이유",
-   "link": "https://www.newsis.com/view/NISX20261226_0003924207",
-   "time": "2026-12-26 22:17"
-  },
-  {
-   "source": "한국경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "밤 9시면 캐리어 끄는 한국인들이…中 동네 마트서 진풍경",
-   "link": "https://www.hankyung.com/article/202612251904i",
-   "time": "2026-12-26 22:00"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "미중 AI 패권 경쟁, 반도체 넘어 학습 데이터로…美 업체들 中 철수",
-   "link": "https://www.newsis.com/view/NISX20261226_0003924490",
-   "time": "2026-12-26 21:55"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "경기 시흥서 아파트 화재…여고생 1명 사망",
-   "link": "https://www.yna.co.kr/view/AKR20261226051400061",
-   "time": "2026-12-26 21:47"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "테슬라, 대형 전기트럭 시장 공략…충전 인프라가 관건",
-   "link": "https://www.newsis.com/view/NISX20261226_0003924484",
-   "time": "2026-12-26 21:42"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "충남 당진에 대설주의보…보령도서에 대설경보 유지",
-   "link": "https://www.yna.co.kr/view/AKR20261226051300527",
-   "time": "2026-12-26 21:40"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "해경, 성탄절에 폐그물 걸린 오리 구조",
-   "link": "https://www.yna.co.kr/view/AKR20261226050900062",
-   "time": "2026-12-26 21:21"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "'당게 조사' 이호선, 한동훈에 1억 손배소…韓측 \"망상 소송\"",
-   "link": "https://www.yna.co.kr/view/AKR20261226050300001",
-   "time": "2026-12-26 21:13"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "한준호, '지만원 옹호' 현수막 논란에 유권해석 전수점검 지시",
-   "link": "https://www.yna.co.kr/view/AKR20261226050400530",
-   "time": "2026-12-26 21:04"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "전북 군산옥도면(어청도 제외)·부안위도면에 대설경보",
-   "link": "https://www.yna.co.kr/view/AKR20261226050600527",
-   "time": "2026-12-26 21:01"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "진도서 눈길에 차량 10여대 고립…제설 작업 후 통행 재개",
-   "link": "https://www.yna.co.kr/view/AKR20261226050500054",
-   "time": "2026-12-26 20:59"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "[날씨] 일요일 전국 곳곳 눈·비…아침 최저 영하 16도 추위",
-   "link": "https://www.yna.co.kr/view/AKR20261226049800004",
-   "time": "2026-12-26 20:41"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "12·29 여객기 참사 2주기 앞두고 전남광주서 시민추모대회",
-   "link": "https://www.yna.co.kr/view/AKR20261226049700054",
-   "time": "2026-12-26 20:28"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "\"예금 2억 될 때 분산투자는 7억\"…목돈 관리 위한 '투자 4분법'",
-   "link": "https://www.newsis.com/view/NISX20261226_0003924376",
-   "time": "2026-12-26 20:21"
-  },
-  {
-   "source": "SBS",
-   "section": "경제",
-   "kind": "방송사",
-   "title": "편의점서 의식 잃은 외국인…점주가 만든 크리스마스의 기적",
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910361&plink=RSSLINK&cooper=RSSREADER",
-   "time": "2026-12-26 20:16"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "충남 보령도서에 대설경보…서산 등 대설주의보 유지",
-   "link": "https://www.yna.co.kr/view/AKR20261226049000527",
-   "time": "2026-12-26 20:08"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "장수 방곡터널서 주행 중 승용차 불…인명피해 없어",
-   "link": "https://www.yna.co.kr/view/AKR20261226048900055",
-   "time": "2026-12-26 20:05"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "충남 서산·서천에 대설주의보",
-   "link": "https://www.yna.co.kr/view/AKR20261226048800527",
-   "time": "2026-12-26 20:03"
-  },
-  {
-   "source": "한국경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "명품 들여오던 백화점의 반전…이젠 K패션 들고 해외로 [류은혁의 유통기한]",
-   "link": "https://www.hankyung.com/article/202612241656i",
-   "time": "2026-12-26 20:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "전북 폭설·강풍으로 하늘길·바닷길·도로 곳곳 멈춰",
-   "link": "https://www.yna.co.kr/view/AKR20261226048500055",
-   "time": "2026-12-26 19:58"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "강남 집값 하락에도 동탄 아파트 14억→18억…엇갈린 부동산 시장",
-   "link": "https://www.newsis.com/view/NISX20261226_0003924281",
-   "time": "2026-12-26 19:28"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "충남 보령·태안에 대설주의보",
-   "link": "https://www.yna.co.kr/view/AKR20261226047900527",
-   "time": "2026-12-26 19:25"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "고창 상하 34.8㎝ '눈 폭탄'…전북 서해안 밤새 폭설(종합)",
-   "link": "https://www.yna.co.kr/view/AKR20261226029251055",
-   "time": "2026-12-26 19:19"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "충남 보령 도서에 대설주의보…천안 등 한파주의보 유지",
-   "link": "https://www.yna.co.kr/view/AKR20261226047700527",
-   "time": "2026-12-26 19:16"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "장흥군, 성탄절 화재로 삼남매 잃은 부모 생계·주거 지원",
-   "link": "https://www.yna.co.kr/view/AKR20261226047000054",
-   "time": "2026-12-26 18:55"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "114억원에 사서 830억원…송승헌 '신사역 빌딩' 몸값 뛴 비결",
-   "link": "https://www.newsis.com/view/NISX20261226_0003924448",
-   "time": "2026-12-26 18:52"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "전북 부안군(위도면 제외)에 대설경보",
-   "link": "https://www.yna.co.kr/view/AKR20261226046800527",
-   "time": "2026-12-26 18:50"
-  },
-  {
-   "source": "한국경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "\"1인당 3만원, 룸은 필수\"…회식 준비 통째로 맡겨봤더니 [AI비서 실력고사①]",
-   "link": "https://www.hankyung.com/article/202612236634g",
-   "time": "2026-12-26 18:49"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "서울 구의동서 차량 4대 추돌…7명 부상",
-   "link": "https://www.yna.co.kr/view/AKR20261226046000004",
-   "time": "2026-12-26 18:22"
-  },
-  {
-   "source": "매일경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "“이자 장사 쏠쏠했는데”…금리 상승에 마진 줄고 연체 늘자 은행권 한숨",
-   "link": "https://www.mk.co.kr/news/economy/12243112",
-   "time": "2026-12-26 18:05"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "전북 군산 옥도면(어청도 제외)에 대설주의보",
-   "link": "https://www.yna.co.kr/view/AKR20261226045100527",
-   "time": "2026-12-26 18:05"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "강풍에 대설·한파까지…제주서 잇단 피해 신고(종합)",
-   "link": "https://www.yna.co.kr/view/AKR20261226035901056",
-   "time": "2026-12-26 18:02"
-  },
-  {
-   "source": "SBS",
-   "section": "경제",
-   "kind": "방송사",
-   "title": "예보 노조, 공공기관 지방 이전 관련 공개토론회 요청",
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910570&plink=RSSLINK&cooper=RSSREADER",
-   "time": "2026-12-26 18:01"
-  },
-  {
-   "source": "한국경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "\"새벽시장 이제 안 가요\"…전국 식당 사장님들 몰렸다",
-   "link": "https://www.hankyung.com/article/202612241208i",
-   "time": "2026-12-26 18:00"
-  },
-  {
-   "source": "한국경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "술 가져오는 손님 '대환영'…진짜 노리는 건 따로 있었다 [권용훈의 트렌드워치]",
-   "link": "https://www.hankyung.com/article/202612262914i",
-   "time": "2026-12-26 18:00"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "주식도 금도 떨어지는 '에브리싱 크래시'…내년 경제 변수와 투자 전략은",
-   "link": "https://www.newsis.com/view/NISX20261226_0003924360",
-   "time": "2026-12-26 17:55"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "안민석 \"학생들 거리로 나선 엄중한 시기, 교육 수장 없어 답답\"",
-   "link": "https://www.yna.co.kr/view/AKR20261226044400061",
-   "time": "2026-12-26 17:47"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "예보 노조, 공공기관 지방이전 관련 공개토론회 요청",
-   "link": "https://www.yna.co.kr/view/AKR20261226044200002",
-   "time": "2026-12-26 17:46"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "목포·여수서 건물 화재…인명피해 없어",
-   "link": "https://www.yna.co.kr/view/AKR20261226044100054",
-   "time": "2026-12-26 17:42"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "이틀간 42㎝ 눈 내린 울릉 '설국' 변신…제설작업 분주",
-   "link": "https://www.yna.co.kr/view/AKR20261226043800053",
-   "time": "2026-12-26 17:40"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "\"불법탄핵\"vs\"탄핵촉구\"…주말 도심 영하 한파속 찬반집회 맞서",
-   "link": "https://www.yna.co.kr/view/AKR20261226043000004",
-   "time": "2026-12-26 17:40"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "제주시 북부에 대설주의보…제주도 산지에 대설경보 유지",
-   "link": "https://www.yna.co.kr/view/AKR20261226043700527",
-   "time": "2026-12-26 17:34"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "성탄 연휴 원주·횡성서 잇단 교통사고…8명 중경상(종합)",
-   "link": "https://www.yna.co.kr/view/AKR20261226032351062",
-   "time": "2026-12-26 17:25"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "강풍 속 부산 기장서 농막 화재 잇따라(종합)",
-   "link": "https://www.yna.co.kr/view/AKR20261226030401051",
-   "time": "2026-12-26 17:21"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "신호등 떨어지고 나무 부러져…부산 초속 20ｍ 넘는 강풍",
-   "link": "https://www.yna.co.kr/view/AKR20261226042600051",
-   "time": "2026-12-26 17:17"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "강추위 속 설산 오르고 스키 타고…강원 곳곳 성탄 연휴 만끽",
-   "link": "https://www.yna.co.kr/view/AKR20261226041900062",
-   "time": "2026-12-26 17:14"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "군산서 추돌 후 도주…차량 주인 '현직 경감' 입건",
-   "link": "https://www.yna.co.kr/view/AKR20261226042300055",
-   "time": "2026-12-26 17:09"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "안동서 수리받으러 가던 시내버스 불…차량 모두 타",
-   "link": "https://www.yna.co.kr/view/AKR20261226042000053",
-   "time": "2026-12-26 17:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "부산도시철도 모바일앱에서 개인정보 유출 의심돼 조사",
-   "link": "https://www.yna.co.kr/view/AKR20261226041800051",
-   "time": "2026-12-26 16:57"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "울릉서 20대 신규 공무원 숨진 채 발견…경찰 조사 중",
-   "link": "https://www.yna.co.kr/view/AKR20261226041400053",
-   "time": "2026-12-26 16:44"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "교육부, 전국 대학에 '해외 IP 제한' 긴급 보안권고",
-   "link": "https://www.yna.co.kr/view/AKR20261226041000530",
-   "time": "2026-12-26 16:27"
-  },
-  {
-   "source": "SBS",
-   "section": "경제",
-   "kind": "방송사",
-   "title": "코스피 외국인 비중 8개월만에 최저…새해는 어떨까",
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910438&plink=RSSLINK&cooper=RSSREADER",
-   "time": "2026-12-26 16:15"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "[부고] 황호경(연세의료원 미디어홍보센터 소장)씨 부친상",
-   "link": "https://www.yna.co.kr/view/AKR20261226040700530",
-   "time": "2026-12-26 16:12"
-  },
-  {
-   "source": "매일경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "매경이 전하는 세상의 지식 (매-세-지, 12월 26일)",
-   "link": "https://www.mk.co.kr/news/economy/12243061",
-   "time": "2026-12-26 16:00"
-  },
-  {
-   "source": "한국경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "눈 뜨자마자 커튼만 걷으면 끝…예약 폭주한 '해돋이 명당'",
-   "link": "https://www.hankyung.com/article/202612240704g",
-   "time": "2026-12-26 16:00"
-  },
-  {
-   "source": "매일경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "“한국은 인구감소 걱정할 필요 없다”…닥터둠의 ‘장미빛 전망’",
-   "link": "https://www.mk.co.kr/news/economy/12243086",
-   "time": "2026-12-26 15:23"
-  },
-  {
-   "source": "매일경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "“신용점수는 낮은 게 좋은 겁니까”…고신용자가 이자 더 내는 카드론",
-   "link": "https://www.mk.co.kr/news/economy/12243082",
-   "time": "2026-12-26 15:22"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "5억 있어도 74세에 빈털터리 된다?…\"자녀 지원에 선 그어야\"",
-   "link": "https://www.newsis.com/view/NISX20261226_0003924276",
-   "time": "2026-12-26 15:01"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "李대통령 \"반대 무릅쓰고 필요한 일 하라고 국민이 권한 준 것\"",
-   "link": "https://www.yna.co.kr/view/AKR20261226035700001",
-   "time": "2026-12-26 14:49"
-  },
-  {
-   "source": "한국경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "\"엔비디아 천하 저문다\"…'빅쇼트' 주인공이 찍은 다음 승자",
-   "link": "https://www.hankyung.com/article/202612262983i",
-   "time": "2026-12-26 14:38"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "내 집 마련 막막한 무주택자…집값 변동성 속 생존 전략은",
-   "link": "https://www.newsis.com/view/NISX20261226_0003924225",
-   "time": "2026-12-26 14:02"
-  },
-  {
-   "source": "한국경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "﻿증여세 10%로 끝?… 가업승계 막차, 상속 때 다시 계산 [대륙아주의 세무전략]",
-   "link": "https://www.hankyung.com/article/202612251909i",
-   "time": "2026-12-26 14:00"
-  },
-  {
-   "source": "한국경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "퇴직금 중간정산 했다면 '퇴직소득 세액정산' 챙기세요",
-   "link": "https://www.hankyung.com/article/202612240104i",
-   "time": "2026-12-26 14:00"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "서울 집값 4주째 하락에도…수도권 집주인 절반은 \"내년 오를 것\"",
-   "link": "https://www.newsis.com/view/NISX20261224_0003923714",
-   "time": "2026-12-26 13:30"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "\"올해 안에 만들어야 유리하다\"…5060 세금·건보료 줄이는 절세 계좌는",
-   "link": "https://www.newsis.com/view/NISX20261226_0003924259",
-   "time": "2026-12-26 13:17"
-  },
-  {
-   "source": "한국경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "비싼 돈 주고 모셨는데 번번이…'찐팬' 찾아 나선 기업들 [김소연의 얼굴전략]",
-   "link": "https://www.hankyung.com/article/202612240829g",
-   "time": "2026-12-26 13:00"
-  },
-  {
-   "source": "한국경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "부동산 40억 갖고도 은퇴 못 한다?…세무사의 현실 조언",
-   "link": "https://www.hankyung.com/article/2026122630507",
-   "time": "2026-12-26 12:41"
-  },
-  {
-   "source": "한국경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "어린 시절 해리포터에 푹 빠졌는데…3040 지갑 노린 '마법템'",
-   "link": "https://www.hankyung.com/article/202612262693i",
-   "time": "2026-12-26 12:00"
-  },
-  {
-   "source": "한국경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "한 달 놓치면 또 1년 기다려야…180만개 불티난 '이 햄버거' [권용훈의 트렌드워치]",
-   "link": "https://www.hankyung.com/article/202612241589i",
-   "time": "2026-12-26 12:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "\"숙박 예약 취소하니 환불액 0원\"…아고다 수수료 고지 논란",
-   "link": "https://www.yna.co.kr/view/AKR20261224156400030",
-   "time": "2026-12-26 11:18"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "원룸·오피스텔 거주자 절반, 배달비 무료…수수료 상한제 딜레마",
-   "link": "https://www.yna.co.kr/view/AKR20261225062800030",
-   "time": "2026-12-26 11:08"
-  },
-  {
-   "source": "동아일보",
-   "section": "경제",
-   "kind": "일간지",
-   "title": "일본골프협회 해킹 당해…선수 1만2400명 개인정보 유출",
-   "link": "https://www.donga.com/news/Sports/article/all/20261226/135268894/1",
-   "time": "2026-12-26 11:06"
-  },
-  {
-   "source": "동아일보",
-   "section": "경제",
-   "kind": "일간지",
-   "title": "“외식비도 부담인데 집에서 먹을까?”…식품업계, 연말 홈파티 공략",
-   "link": "https://www.donga.com/news/Economy/article/all/20261224/135262739/2",
-   "time": "2026-12-26 11:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-   "link": "https://www.yna.co.kr/view/AKR20261226023700011",
-   "time": "2026-12-26 10:34"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "상반기 폐업 62만건…소비 위축·금리 부담에 무너지는 자영업자",
-   "link": "https://www.newsis.com/view/NISX20261226_0003924200",
-   "time": "2026-12-26 10:12"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "30년 쌓인 상수도관 찌꺼기…GS건설은 '이 껍질'로 벗긴다[짤막영상]",
-   "link": "https://www.newsis.com/view/NISX20261224_0003923701",
-   "time": "2026-12-26 10:00"
-  },
-  {
-   "source": "한국경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "똑같이 3000만원 맡겨도 이자 4만원 차이…새해 달라질 이것",
-   "link": "https://www.hankyung.com/article/202612241516i",
-   "time": "2026-12-26 10:00"
-  },
-  {
-   "source": "한국경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "체감 영하 20도에 보일러 풀가동?…난방비 줄이는 '꿀팁'",
-   "link": "https://www.hankyung.com/article/2026122629377",
-   "time": "2026-12-26 09:50"
-  },
-  {
-   "source": "한겨레",
-   "section": "경제",
-   "kind": "일간지",
-   "title": "강태영 NH농협은행장, 임기 1년 연장…역대 두번째 연임",
-   "link": "https://www.hani.co.kr/arti/economy/finance/1293495.html",
-   "time": "2026-12-26 09:45"
-  },
-  {
-   "source": "경향신문",
-   "section": "경제",
-   "kind": "일간지",
-   "title": "‘불금에 심야 소집 갑질 논란’ 이해욱 DL 회장, 25일 만에 이사회서 사과",
-   "link": "https://www.khan.co.kr/article/202612241444001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-   "time": "2026-12-26 09:45"
-  },
-  {
-   "source": "경향신문",
-   "section": "경제",
-   "kind": "일간지",
-   "title": "“미 매치법, 중국 화웨이·SMIC 반도체 개발 늦출 수도”",
-   "link": "https://www.khan.co.kr/article/202612241432001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-   "time": "2026-12-26 09:45"
-  },
-  {
-   "source": "경향신문",
-   "section": "경제",
-   "kind": "일간지",
-   "title": "충북 증평군, 시골마을 행복택시 확대···농촌 주민 이동권 강화",
-   "link": "https://www.khan.co.kr/article/202612241411001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-   "time": "2026-12-26 09:45"
-  },
-  {
-   "source": "SBS",
-   "section": "경제",
-   "kind": "방송사",
-   "title": "주유소 기름값 32주째↓…서울 휘발유 1천850원대 진입",
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910280&plink=RSSLINK&cooper=RSSREADER",
-   "time": "2026-12-26 09:35"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "전남광주 대설에 하늘·바닷길 막히고 농어촌 버스 멈춰서",
-   "link": "https://www.yna.co.kr/view/AKR20261226008251054",
-   "time": "2026-12-26 09:34"
-  },
-  {
-   "source": "한국경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "\"결혼자금 날리고 빚만 1억\"…29세 예비신부 울린 '빚투'",
-   "link": "https://www.hankyung.com/article/2026122629237",
-   "time": "2026-12-26 09:31"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "32억 찍던 파크리오, 27억대로…잠실 대단지 줄줄이 하락",
-   "link": "https://www.newsis.com/view/NISX20261224_0003923300",
-   "time": "2026-12-26 09:30"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "시흥 부품공장서 불…대응 1단계 진화 중",
-   "link": "https://www.yna.co.kr/view/AKR20261226019000061",
-   "time": "2026-12-26 09:26"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "안산 대부도 공립형 국제학교, 행정절차 지연으로 개교 2년 연기",
-   "link": "https://www.yna.co.kr/view/AKR20261224121800061",
-   "time": "2026-12-26 09:09"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "국가 최상위 물류계획에 경남·부산 복합물류 모델 반영",
-   "link": "https://www.yna.co.kr/view/AKR20261224120600052",
-   "time": "2026-12-26 09:05"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "[코인인사이트] 비트코인 팔자 연이틀 상한가…DAT 기업의 딜레마",
-   "link": "https://www.yna.co.kr/view/AKR20261225000500002",
-   "time": "2026-12-26 09:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "음주운전 신고당하자 소주 한병 '벌컥'…'술타기' 30대 집행유예",
-   "link": "https://www.yna.co.kr/view/AKR20261224067300051",
-   "time": "2026-12-26 09:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "울산 지난해 초미세먼지 연평균 농도 환경기준 초과",
-   "link": "https://www.yna.co.kr/view/AKR20261224116800057",
-   "time": "2026-12-26 09:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "[샷!] '성취 케이크'와 '비전보드'…2030이 연말연시를 보내는 법",
-   "link": "https://www.yna.co.kr/view/AKR20261209153300505",
-   "time": "2026-12-26 09:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "[내일날씨] 아침 최저 영하 16도 강추위…전국 곳곳 눈·비",
-   "link": "https://www.yna.co.kr/view/AKR20261226005700004",
-   "time": "2026-12-26 09:00"
-  },
-  {
-   "source": "한국경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "\"3시간 업무 20분 만에 뚝딱\"…中 AI 에이전트에 수천억 뭉칫돈",
-   "link": "https://www.hankyung.com/article/202610242524i",
-   "time": "2026-12-26 09:00"
-  },
-  {
-   "source": "한국경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "\"커피만 팔아선 못 버틴다\"…中 카페 갔다가 화들짝 놀란 까닭 [차이나 워치]",
-   "link": "https://www.hankyung.com/article/202612241445i",
-   "time": "2026-12-26 08:58"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "서울 체감 -20도 올겨울 최강 추위…한낮도 '영하'에 강풍까지",
-   "link": "https://www.yna.co.kr/view/AKR20261226017200530",
-   "time": "2026-12-26 08:55"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "[다음주 경제] 생산·소비·투자 반등할까…올해 물가도 공개",
-   "link": "https://www.yna.co.kr/view/AKR20261226016600002",
-   "time": "2026-12-26 08:54"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "전북 대설·한파 피해 없어…여객선·탐방로 통제",
-   "link": "https://www.yna.co.kr/view/AKR20261226016500055",
-   "time": "2026-12-26 08:48"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "전북 고창에 대설경보",
-   "link": "https://www.yna.co.kr/view/AKR20261226016800527",
-   "time": "2026-12-26 08:47"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "충남 아산에 대설주의보…천안 등 17곳 한파주의보 유지",
-   "link": "https://www.yna.co.kr/view/AKR20261226016900527",
-   "time": "2026-12-26 08:46"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "삼남매 참변·해상 기름 유출…전남광주 우울한 성탄절",
-   "link": "https://www.yna.co.kr/view/AKR20261226015400054",
-   "time": "2026-12-26 08:45"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "해상 충돌 화물선 목포 입항…해경, 사고원인·기름 유출량 파악",
-   "link": "https://www.yna.co.kr/view/AKR20261226015500054",
-   "time": "2026-12-26 08:39"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "경운산·봉화산·화포천 등 김해 곳곳서 새해 첫날 해맞이 행사",
-   "link": "https://www.yna.co.kr/view/AKR20261224117200052",
-   "time": "2026-12-26 08:35"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "새벽 전주 카페서 불…2천800만원 피해",
-   "link": "https://www.yna.co.kr/view/AKR20261226015900055",
-   "time": "2026-12-26 08:33"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "창원 인구 줄어도 외국인주민은 5년 연속 증가세…전체의 2.47%",
-   "link": "https://www.yna.co.kr/view/AKR20261224108100052",
-   "time": "2026-12-26 08:15"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "의령군, 농촌유학 임대주택 '동천재' 입주 모집…월세 25만원",
-   "link": "https://www.yna.co.kr/view/AKR20261224115800052",
-   "time": "2026-12-26 08:13"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "주유소 기름값 32주째 하락…서울 휘발윳값 1천850원대 진입",
-   "link": "https://www.yna.co.kr/view/AKR20261225041800003",
-   "time": "2026-12-26 08:05"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "제주시동부에 강풍주의보…제주 동부 앞바다에 풍랑주의보",
-   "link": "https://www.yna.co.kr/view/AKR20261226014500527",
-   "time": "2026-12-26 08:03"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "친환경 부표 보급 보조금 51억 부정수급 60대, 징역 4년 선고",
-   "link": "https://www.yna.co.kr/view/AKR20261224154000052",
-   "time": "2026-12-26 08:03"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "기보·부산시, 중소기업 자금 지원 '버드 프로그램' 도입",
-   "link": "https://www.yna.co.kr/view/AKR20261224028200051",
-   "time": "2026-12-26 08:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "[해수분해] 파도로 전기 만들고 바닷속에 집 짓고…해양개발 세계",
-   "link": "https://www.yna.co.kr/view/AKR20261224094100051",
-   "time": "2026-12-26 08:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "50세 생일 맞아 뿌리찾기 나선 미국 입양 한인 \"원망 안 해요\"",
-   "link": "https://www.yna.co.kr/view/AKR20261224140300371",
-   "time": "2026-12-26 08:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "중학생 제자 상대로 위계 등 간음한 기간제 교사 실형",
-   "link": "https://www.yna.co.kr/view/AKR20261224153700055",
-   "time": "2026-12-26 08:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "스토킹범 실형에 재판소원 각하되자 또 소송…법원 \"불복 안돼\"",
-   "link": "https://www.yna.co.kr/view/AKR20261224160100004",
-   "time": "2026-12-26 08:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "[금주의 관심인물] '영원한 카우보이' 이스트우드·'세기의 재산분할' 최태원",
-   "link": "https://www.yna.co.kr/view/AKR20261225030700505",
-   "time": "2026-12-26 08:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "[팩트체크] '슈퍼 엘니뇨'에 올겨울 내내 포근?…엘니뇨와 한파 상관관계는",
-   "link": "https://www.yna.co.kr/view/AKR20261223139200518",
-   "time": "2026-12-26 08:00"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "빚으로 버티는 사장님들…숙박·음식점 사업자대출 1억원 넘었다",
-   "link": "https://www.newsis.com/view/NISX20261225_0003923990",
-   "time": "2026-12-26 08:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "호떡·핫도그·고구마 가격 일제히 상승…겨울 간식 줄줄이 들썩",
-   "link": "https://www.yna.co.kr/view/AKR20261224109200030",
-   "time": "2026-12-26 07:19"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "경찰·소방 당국, '성탄절 비극' 장흥 주택 화재 원인규명 착수",
-   "link": "https://www.yna.co.kr/view/AKR20261226008600054",
-   "time": "2026-12-26 07:19"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "강화 해누리공원 5년째 보수 중…시설 안정화사업 내년 착공",
-   "link": "https://www.yna.co.kr/view/AKR20261224130100065",
-   "time": "2026-12-26 07:17"
-  },
-  {
-   "source": "SBS",
-   "section": "경제",
-   "kind": "방송사",
-   "title": "설거지에 드릴까지…불붙은 로봇 '손끝' 경쟁",
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910098&plink=RSSLINK&cooper=RSSREADER",
-   "time": "2026-12-26 07:17"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "제주도산지에 강풍주의보",
-   "link": "https://www.yna.co.kr/view/AKR20261226008300527",
-   "time": "2026-12-26 07:16"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "전남광주 일부 20㎝ 이상 더 온다",
-   "link": "https://www.yna.co.kr/view/AKR20261226008200054",
-   "time": "2026-12-26 07:16"
-  },
-  {
-   "source": "SBS",
-   "section": "경제",
-   "kind": "방송사",
-   "title": "\"질투 나, 나도 너 사랑해\"…감정 느끼는 AI의 출현?",
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910097&plink=RSSLINK&cooper=RSSREADER",
-   "time": "2026-12-26 07:15"
-  },
-  {
-   "source": "동아일보",
-   "section": "경제",
-   "kind": "일간지",
-   "title": "“첫 전세 계약인데”…등기부등본 뭘 봐야 하나",
-   "link": "https://www.donga.com/news/Economy/article/all/20261226/135268664/1",
-   "time": "2026-12-26 07:14"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "[로컬의 재발견] 악취에 콘크리트로 덮인 굴포천, 30여년만에 시민품으로",
-   "link": "https://www.yna.co.kr/view/AKR20261218109900065",
-   "time": "2026-12-26 07:11"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "올해 신용등급 상향 우위에도 곳곳서 '경고음'…기업 신용도 희비",
-   "link": "https://www.yna.co.kr/view/AKR20261225032800008",
-   "time": "2026-12-26 07:10"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "[분양캘린더] 올해 마지막주 인천 영종 등 전국 3천432가구 공급",
-   "link": "https://www.yna.co.kr/view/AKR20261224137000003",
-   "time": "2026-12-26 07:05"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "대한항공, 29% 낮춘 운임등급 신설…중복 스케줄↓·주요노선↑",
-   "link": "https://www.yna.co.kr/view/AKR20261224171500003",
-   "time": "2026-12-26 07:01"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "순환매 장세속 다시 '빚투'?…신용융자잔고 15거래일 연속 증가",
-   "link": "https://www.yna.co.kr/view/AKR20261225017700008",
-   "time": "2026-12-26 07:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "[신상잇슈] 해태제과 '저당 한입 연양갱'·메가커피 '라 크레페 인페르노'",
-   "link": "https://www.yna.co.kr/view/AKR20261224078200030",
-   "time": "2026-12-26 07:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "[금주핫템] 탑텐 '에어테크 볼륨파카'·레고 '테크닉 페라리 F80 자동차'",
-   "link": "https://www.yna.co.kr/view/AKR20261224048700030",
-   "time": "2026-12-26 07:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "음식 넘어 뷰티·패션까지 '1시간컷'…배민, 퀵커머스 영역 확장",
-   "link": "https://www.yna.co.kr/view/AKR20261225023400030",
-   "time": "2026-12-26 07:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "술, 자주 조금? 가끔 많이?…\"둘 다 나쁘지만 굳이 고르자면\"",
-   "link": "https://www.yna.co.kr/view/AKR20261225023000530",
-   "time": "2026-12-26 07:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "고소 6년 만에 기소된 조국 5촌조카, 1심 면소…포괄일죄",
-   "link": "https://www.yna.co.kr/view/AKR20261225063200004",
-   "time": "2026-12-26 07:00"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "버스 타러 한 층 내려가 5분 이동…인천공항 2터미널 버스 불편",
-   "link": "https://www.newsis.com/view/NISX20261224_0003922821",
-   "time": "2026-12-26 07:00"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "일할 생각 없어 쉰다?…'쉬었음' 청년 40%는 1년 내 경제활동 재개",
-   "link": "https://www.newsis.com/view/NISX20261224_0003923617",
-   "time": "2026-12-26 07:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "부산·울산·경남, 아침 기온 '뚝'…대체로 맑음",
-   "link": "https://www.yna.co.kr/view/AKR20261226008000051",
-   "time": "2026-12-26 06:58"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "경기지역 강추위…포천 아침 기온 -15.3도",
-   "link": "https://www.yna.co.kr/view/AKR20261226007600060",
-   "time": "2026-12-26 06:53"
-  },
-  {
-   "source": "매일경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "HRCap, AI 채용 엔진 美 특허 따냈다",
-   "link": "https://www.mk.co.kr/news/economy/12243072",
-   "time": "2026-12-26 06:51"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "오산서 20대 음주운전 사고…차량 5대 피해",
-   "link": "https://www.yna.co.kr/view/AKR20261226007500061",
-   "time": "2026-12-26 06:50"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "봉화 -10.3도, 청송 -9.3도…대구·경북 한파 덮쳤다",
-   "link": "https://www.yna.co.kr/view/AKR20261226007100053",
-   "time": "2026-12-26 06:35"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "충남·세종·충남 한파주의보…서해안 2∼7㎝ 눈",
-   "link": "https://www.yna.co.kr/view/AKR20261226006600063",
-   "time": "2026-12-26 06:32"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "제주도 산지에 대설경보…시설물 파손 유의해야",
-   "link": "https://www.yna.co.kr/view/AKR20261226006700527",
-   "time": "2026-12-26 06:29"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "제주, 강풍 속 눈 또는 비…산지엔 20㎝ 이상 눈",
-   "link": "https://www.yna.co.kr/view/AKR20261226006500056",
-   "time": "2026-12-26 06:27"
-  },
-  {
-   "source": "SBS",
-   "section": "경제",
-   "kind": "방송사",
-   "title": "\"결혼하자\" 44번 입 맞추고 질투까지…통제 불능",
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909939&plink=RSSLINK&cooper=RSSREADER",
-   "time": "2026-12-26 06:24"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "강원 대체로 맑고 내륙·산지 아침까지 눈…매우 추워",
-   "link": "https://www.yna.co.kr/view/AKR20261226006200062",
-   "time": "2026-12-26 06:18"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "충북 대체로 맑고 강추위…낮 최고 -7∼-4도",
-   "link": "https://www.yna.co.kr/view/AKR20261226006100064",
-   "time": "2026-12-26 06:14"
-  },
-  {
-   "source": "매일경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "350만원·밤 9시 출근에 새벽 6시 퇴근…식품공장 정규직에 6500명 몰려",
-   "link": "https://www.mk.co.kr/news/economy/12243070",
-   "time": "2026-12-26 06:14"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "\"왜 날 교도소에 보내?\" 길에서 마주친 피해자에 앙갚음한 60대",
-   "link": "https://www.yna.co.kr/view/AKR20261225016400062",
-   "time": "2026-12-26 06:13"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "[뉴시스 선정 국내 10대 뉴스]서울 아파트값 상승세 꺾였다…강남3구발 하락 확산",
-   "link": "https://www.newsis.com/view/NISX20261224_0003922694",
-   "time": "2026-12-26 06:10"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "원광대 총학, 30일 '대법원장 탄핵 규탄' 임시총회",
-   "link": "https://www.yna.co.kr/view/AKR20261226005800055",
-   "time": "2026-12-26 06:09"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "노로바이러스 감염 환자 7주째 증가세…봄까지 유행 전망",
-   "link": "https://www.yna.co.kr/view/AKR20261224174000530",
-   "time": "2026-12-26 06:01"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "연 30% 성장하는 신약개발AI 시장…\"바이오·AI시대, 韓에 기회\"",
-   "link": "https://www.yna.co.kr/view/AKR20261224147700017",
-   "time": "2026-12-26 06:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "\"딸 있는 아빠들 그럴수도\"…성추행 신고 여직원에 막말 출연연 간부 벌금",
-   "link": "https://www.yna.co.kr/view/AKR20261224153800063",
-   "time": "2026-12-26 06:00"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "늘어난 무역흑자 96%는 메모리반도체…빼면 최근 5년 모두 적자",
-   "link": "https://www.newsis.com/view/NISX20261224_0003923093",
-   "time": "2026-12-26 06:00"
-  },
-  {
-   "source": "한국경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "진짜 연 8% 맞나?…예·적금 금리조건 이곳에서 한눈에",
-   "link": "https://www.hankyung.com/article/202612241095i",
-   "time": "2026-12-26 06:00"
-  },
-  {
-   "source": "한국경제",
-   "section": "경제",
-   "kind": "경제지",
-   "title": "회 4점 남기고 \"환불해달라\"…사장님들 속 터지는 '거지 소비' [권용훈의 트렌드워치]",
-   "link": "https://www.hankyung.com/article/202612239164i",
-   "time": "2026-12-26 06:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "조작기소특검 '구인난' 현실화…지원자 부족·강제차출 잡음",
-   "link": "https://www.yna.co.kr/view/AKR20261225053700004",
-   "time": "2026-12-26 05:55"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "전북, 강추위 속 서해안 최대 20㎝ 폭설",
-   "link": "https://www.yna.co.kr/view/AKR20261226004900055",
-   "time": "2026-12-26 05:45"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "제주 서귀포시 동부에 대설주의보",
-   "link": "https://www.yna.co.kr/view/AKR20261226004700527",
-   "time": "2026-12-26 05:42"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "아침기온 10도가량 뚝 떨어져…충남·호남·제주에 많은 눈",
-   "link": "https://www.yna.co.kr/view/AKR20261226003700034",
-   "time": "2026-12-26 05:41"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "높여 지은 게 족쇄로…30년 노후 아파트 5.4만가구 난항[재건축의 역설②]",
-   "link": "https://www.newsis.com/view/NISX20261224_0003923559",
-   "time": "2026-12-26 05:30"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "대법관들 증언대 서나…조희대 원장 탄핵심판 핵심 쟁점으로",
-   "link": "https://www.yna.co.kr/view/AKR20261225047600004",
-   "time": "2026-12-26 05:00"
-  },
-  {
-   "source": "뉴시스",
-   "section": "경제",
-   "kind": "통신사",
-   "title": "방 3개에 드레스룸까지…59㎡ 평면 설계 경쟁 본격화",
-   "link": "https://www.newsis.com/view/NISX20261224_0003923169",
-   "time": "2026-12-26 05:00"
-  },
-  {
-   "source": "연합뉴스",
-   "section": "사회",
-   "kind": "통신사",
-   "title": "제주 서귀포시 남부에 대설주의보…제주시 중산간 강풍주의보",
-   "link": "https://www.yna.co.kr/view/AKR20261226002400527",
-   "time": "2026-12-26 04:04"
   }
  ]
 }
