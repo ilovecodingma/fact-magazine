@@ -1,9 +1,9 @@
 {
- "made_at": "2026-12-31 01:26",
- "article_count": 1923,
+ "made_at": "2027-01-01 01:45",
+ "article_count": 2131,
  "topics": [
   {
-   "title": "[속보] 12월 소비자물가 상승률 2.9%…넉달 만에 반등",
+   "title": "올해 물가 2.7% 올라 3년 만에 최고…12월 다시 3% 턱밑",
    "media_count": 7,
    "media": [
     "SBS",
@@ -14,8 +14,32 @@
     "한겨레",
     "한국경제"
    ],
-   "latest": "2026-12-31 17:03",
+   "latest": "2027-01-01 10:45",
    "items": [
+    {
+     "source": "한겨레",
+     "title": "올해 소비자물가 2.7%↑…3년 만에 최대 폭",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1294447.html",
+     "time": "2027-01-01 10:45"
+    },
+    {
+     "source": "경향신문",
+     "title": "지난해 소비자물가 2.7% 상승…3년 만에 최고",
+     "link": "https://www.khan.co.kr/article/202612312055005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2027-01-01 10:45"
+    },
+    {
+     "source": "매일경제",
+     "title": "작년 물가상승률 2.7% … 3년 만에 최대폭 상승",
+     "link": "https://www.mk.co.kr/news/economy/12247184",
+     "time": "2027-01-01 02:08"
+    },
+    {
+     "source": "한국경제",
+     "title": "중국서 밀린 테슬라, 한·일서 날았다…3년 만에 180만대 회복 전망",
+     "link": "https://www.hankyung.com/article/202612314393i",
+     "time": "2026-12-31 22:59"
+    },
     {
      "source": "매일경제",
      "title": "[속보] 12월 소비자물가 상승률 2.9%…넉달 만에 반등",
@@ -23,10 +47,10 @@
      "time": "2026-12-31 17:03"
     },
     {
-     "source": "한겨레",
-     "title": "올해 소비자물가 2.7%↑…3년 만에 최대 폭",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1294447.html",
-     "time": "2026-12-31 10:26"
+     "source": "뉴시스",
+     "title": "올해 소비자물가 2.7% 올라 3년만에 최고…12월 2.9%↑(종합2보)",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930912",
+     "time": "2026-12-31 10:46"
     },
     {
      "source": "경향신문",
@@ -35,49 +59,113 @@
      "time": "2026-12-31 10:26"
     },
     {
+     "source": "경향신문",
+     "title": "올해 소비자물가 2.7% 상승…고유가에 4년 만에 상승폭 확대",
+     "link": "https://www.khan.co.kr/article/202612310817001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-31 10:26"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "올해 물가 2.7%↑ 3년 만에 최고…석유최고가격제 없었다면 3.2%(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261231017353002",
+     "time": "2026-12-31 10:03"
+    },
+    {
      "source": "뉴시스",
      "title": "올해 소비자물가 2.7% 올라 3년만에 최고…12월 2.9%↑(종합)",
      "link": "https://www.newsis.com/view/NISX20261231_0003930675",
      "time": "2026-12-31 09:39"
     },
     {
-     "source": "연합뉴스",
-     "title": "부산 12월 소비자물가 2.9% 올라…생활물가↑·신선식품↓",
-     "link": "https://www.yna.co.kr/view/AKR20261231033700051",
-     "time": "2026-12-31 09:11"
-    },
-    {
-     "source": "뉴시스",
-     "title": "12월 소비자물가 2.9%↑…공업제품·서비스 고공행진(2보)",
-     "link": "https://www.newsis.com/view/NISX20261231_0003930526",
-     "time": "2026-12-31 08:41"
-    },
-    {
      "source": "SBS",
-     "title": "12월 소비자물가 상승률 2.9%…넉 달 만에 반등",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917531&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-31 08:40"
+     "title": "올해 물가 2.7% 올라 3년 만에 최고…12월 다시 3% 턱밑",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917659&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-31 09:26"
     },
     {
      "source": "한국경제",
-     "title": "[속보] 12월 소비자물가 상승률 2.9%…넉 달 만에 반등",
-     "link": "https://www.hankyung.com/article/2026123125797",
+     "title": "올해 소비자물가 2.7%↑…중동전쟁 여파에 3년 만에 최고",
+     "link": "https://www.hankyung.com/article/2026123126617",
+     "time": "2026-12-31 09:19"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "올해 물가 2.7% 올라 3년 만에 최고…12월 다시 3% 턱밑(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261231017352002",
+     "time": "2026-12-31 08:39"
+    },
+    {
+     "source": "뉴시스",
+     "title": "[속보]올해 소비자물가 2.7% 올랐다…3년 만에 최고",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930441",
      "time": "2026-12-31 08:02"
     },
     {
      "source": "연합뉴스",
-     "title": "[속보] 12월 소비자물가 상승률 2.9%…넉달 만에 반등",
-     "link": "https://www.yna.co.kr/view/AKR20261231017500002",
+     "title": "[1보] 올해 소비자물가 2.7% 상승…3년 만에 최고",
+     "link": "https://www.yna.co.kr/view/AKR20261231017300002",
      "time": "2026-12-31 08:00"
     },
     {
      "source": "뉴시스",
-     "title": "12월 소비자물가 2.9%↑…공업제품·서비스 고공행진(1보)",
-     "link": "https://www.newsis.com/view/NISX20261231_0003930422",
-     "time": "2026-12-31 08:00"
+     "title": "12월 영국 주택가격 0.1%↓…\"3년 만에 하락\"",
+     "link": "https://www.newsis.com/view/NISX20261230_0003930078",
+     "time": "2026-12-30 17:23"
     }
    ],
-   "id": "20261231-01"
+   "id": "20270101-01"
+  },
+  {
+   "title": "[속보] 작년 수출 1조1931억달러로 68％ 증가…사상 최대",
+   "media_count": 6,
+   "media": [
+    "SBS",
+    "뉴시스",
+    "매일경제",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2027-01-01 18:03",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "[속보] 작년 수출 1조1931억달러로 68％ 증가…사상 최대",
+     "link": "https://www.mk.co.kr/news/economy/12247628",
+     "time": "2027-01-01 18:03"
+    },
+    {
+     "source": "한겨레",
+     "title": "[속보] 작년 수출 ‘역대 최대’ 1조1931억달러…세계 4위 전망",
+     "link": "https://www.hani.co.kr/arti/economy/marketing/1294614.html",
+     "time": "2027-01-01 10:45"
+    },
+    {
+     "source": "SBS",
+     "title": "작년 수출 1조 1,931억 달러 '역대 최대'…사상 첫 세계 4위 전망",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919348&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2027-01-01 09:36"
+    },
+    {
+     "source": "뉴시스",
+     "title": "[속보]작년 반도체 수출 208% 급증한 5342억弗 사상 최대…전체 44.8%",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932125",
+     "time": "2027-01-01 09:04"
+    },
+    {
+     "source": "한국경제",
+     "title": "작년 수출 1조1931억달러로 68% 증가…사상 최대",
+     "link": "https://www.hankyung.com/article/2027010147237",
+     "time": "2027-01-01 09:01"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "[1보] 작년 수출 1조1천931억달러로 68％ 증가…사상 최대",
+     "link": "https://www.yna.co.kr/view/AKR20270101023900003",
+     "time": "2027-01-01 09:00"
+    }
+   ],
+   "id": "20270101-02"
   },
   {
    "title": "[1보] 11월 생산 0.6% 증가·소매판매 1.8% 감소…투자도 1.3%↓",
@@ -140,7 +228,121 @@
      "time": "2026-12-30 08:00"
     }
    ],
-   "id": "20261231-02"
+   "id": "20270101-03"
+  },
+  {
+   "title": "골프장 캐디피도 카드·간편결제로…공정위, 표준약관 개정",
+   "media_count": 5,
+   "media": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2027-01-01 10:45",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "골프장 캐디피도 카드·간편결제 된다…표준약관 개정",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1294467.html",
+     "time": "2027-01-01 10:45"
+    },
+    {
+     "source": "동아일보",
+     "title": "골프장 캐디피, 현금 외 카드로도 낼 수 있다",
+     "link": "https://www.donga.com/news/Economy/article/all/20261231/135299798/2",
+     "time": "2027-01-01 00:30"
+    },
+    {
+     "source": "한국경제",
+     "title": "골프장 캐디피도 카드·간편결제 가능",
+     "link": "https://www.hankyung.com/article/2026123140801",
+     "time": "2026-12-31 17:27"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "골프장 캐디피도 카드·간편결제로…공정위, 표준약관 개정",
+     "link": "https://www.yna.co.kr/view/AKR20261231030200002",
+     "time": "2026-12-31 10:00"
+    },
+    {
+     "source": "뉴시스",
+     "title": "캐디피도 카드·간편결제로…공정위, 골프장 표준약관 개정",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930692",
+     "time": "2026-12-31 10:00"
+    }
+   ],
+   "id": "20270101-04"
+  },
+  {
+   "title": "한은·예보 등 6개 기관 노조, 오늘 지방이전 반대 집회",
+   "media_count": 5,
+   "media": [
+    "SBS",
+    "경향신문",
+    "동아일보",
+    "매일경제",
+    "연합뉴스"
+   ],
+   "latest": "2027-01-01 10:45",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "한은·예보 등 6개 기관 조합원 “지방 이전, 노조 참여 협의기구 먼저”",
+     "link": "https://www.khan.co.kr/article/202612311919005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2027-01-01 10:45"
+    },
+    {
+     "source": "경향신문",
+     "title": "“지방 이전 안 돼”···한은·예보 등 6개 노조 합동 집회 1만명 결집",
+     "link": "https://www.khan.co.kr/article/202612311606001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2027-01-01 10:45"
+    },
+    {
+     "source": "매일경제",
+     "title": "“강제 이전 즉각 철회”…한은·예보 등 6개 금융기관 노조, 1만명 대규모 집회",
+     "link": "https://www.mk.co.kr/news/economy/12246923",
+     "time": "2026-12-31 23:46"
+    },
+    {
+     "source": "SBS",
+     "title": "한은·예보 등 6개 기관 노조 광화문 집결…\"지방이전 재검토\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918253&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-31 14:45"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "한은·예보 등 6개 기관 노조 광화문 집결…\"지방이전 재검토\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261231079551002",
+     "time": "2026-12-31 14:31"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "한은·예보 등 6개 기관 노조 광화문 집결…지방이전 철회 촉구",
+     "link": "https://www.yna.co.kr/view/AKR20261231079500002",
+     "time": "2026-12-31 11:59"
+    },
+    {
+     "source": "SBS",
+     "title": "한은·예보 등 6개 기관 노조, 오늘 지방이전 반대 집회",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917652&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-31 10:24"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "한은·예보 등 6개 기관 노조, 오늘 지방이전 반대 집회",
+     "link": "https://www.yna.co.kr/view/AKR20261231017200002",
+     "time": "2026-12-31 07:39"
+    },
+    {
+     "source": "동아일보",
+     "title": "한은·예보 등 6개 기관 노조, 오늘 지방이전 반대 집회…법 개정 놓고 공방 확산",
+     "link": "https://www.donga.com/news/Economy/article/all/20261231/135296111/1",
+     "time": "2026-12-31 06:41"
+    }
+   ],
+   "id": "20270101-05"
   },
   {
    "title": "소득세 하위 두 구간 과표 상향…연봉 5000만원 직장인, 세금 19만원 줄어든다",
@@ -190,48 +392,10 @@
      "time": "2026-12-29 14:00"
     }
    ],
-   "id": "20261231-03"
+   "id": "20270101-06"
   },
   {
-   "title": "한은 “내년 1월 물가도 3% 안팎…근원물가 상당 기간 높은 오름세”",
-   "media_count": 4,
-   "media": [
-    "동아일보",
-    "매일경제",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "latest": "2026-12-31 09:53",
-   "items": [
-    {
-     "source": "동아일보",
-     "title": "한은 “내년 1월 물가도 3% 안팎…근원물가 상당 기간 높은 오름세”",
-     "link": "https://www.donga.com/news/Economy/article/all/20261231/135296661/1",
-     "time": "2026-12-31 09:53"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "한은 \"소비자물가, 내년 1월 3% 내외 높은 오름세 지속 전망\"",
-     "link": "https://www.yna.co.kr/view/AKR20261231035000002",
-     "time": "2026-12-31 09:43"
-    },
-    {
-     "source": "한국경제",
-     "title": "한은 “내년 1월 물가 3% 안팎 상승…근원물가 상당 기간 고공행진”",
-     "link": "https://www.hankyung.com/article/202612312862i",
-     "time": "2026-12-31 09:35"
-    },
-    {
-     "source": "매일경제",
-     "title": "한은 \"내년 물가 상당기간 2% 웃돌것\"",
-     "link": "https://www.mk.co.kr/news/economy/12243735",
-     "time": "2026-12-28 02:17"
-    }
-   ],
-   "id": "20261231-04"
-  },
-  {
-   "title": "올해 물가 2.7% 올라 3년 만에 최고…12월 다시 3% 턱밑",
+   "title": "12월 소비자물가 상승률 2.9%…넉 달 만에 반등",
    "media_count": 4,
    "media": [
     "SBS",
@@ -239,84 +403,46 @@
     "연합뉴스",
     "한국경제"
    ],
-   "latest": "2026-12-31 10:03",
+   "latest": "2026-12-31 09:11",
    "items": [
     {
      "source": "연합뉴스",
-     "title": "올해 물가 2.7%↑ 3년 만에 최고…석유최고가격제 없었다면 3.2%(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261231017353002",
-     "time": "2026-12-31 10:03"
-    },
-    {
-     "source": "SBS",
-     "title": "올해 물가 2.7% 올라 3년 만에 최고…12월 다시 3% 턱밑",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917659&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-31 09:26"
-    },
-    {
-     "source": "한국경제",
-     "title": "올해 소비자물가 2.7%↑…중동전쟁 여파에 3년 만에 최고",
-     "link": "https://www.hankyung.com/article/2026123126617",
-     "time": "2026-12-31 09:19"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "올해 물가 2.7% 올라 3년 만에 최고…12월 다시 3% 턱밑(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261231017352002",
-     "time": "2026-12-31 08:39"
+     "title": "부산 12월 소비자물가 2.9% 올라…생활물가↑·신선식품↓",
+     "link": "https://www.yna.co.kr/view/AKR20261231033700051",
+     "time": "2026-12-31 09:11"
     },
     {
      "source": "뉴시스",
-     "title": "[속보]올해 소비자물가 2.7% 올랐다…3년 만에 최고",
-     "link": "https://www.newsis.com/view/NISX20261231_0003930441",
-     "time": "2026-12-31 08:02"
-    }
-   ],
-   "id": "20261231-05"
-  },
-  {
-   "title": "한은·예보 등 6개 기관 노조, 오늘 지방이전 반대 집회",
-   "media_count": 4,
-   "media": [
-    "SBS",
-    "동아일보",
-    "매일경제",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-31 10:24",
-   "items": [
+     "title": "12월 소비자물가 2.9%↑…공업제품·서비스 고공행진(2보)",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930526",
+     "time": "2026-12-31 08:41"
+    },
     {
      "source": "SBS",
-     "title": "한은·예보 등 6개 기관 노조, 오늘 지방이전 반대 집회",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917652&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-31 10:24"
+     "title": "12월 소비자물가 상승률 2.9%…넉 달 만에 반등",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917531&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-31 08:40"
+    },
+    {
+     "source": "한국경제",
+     "title": "[속보] 12월 소비자물가 상승률 2.9%…넉 달 만에 반등",
+     "link": "https://www.hankyung.com/article/2026123125797",
+     "time": "2026-12-31 08:02"
     },
     {
      "source": "연합뉴스",
-     "title": "한은·예보 등 6개 기관 노조, 오늘 지방이전 반대 집회",
-     "link": "https://www.yna.co.kr/view/AKR20261231017200002",
-     "time": "2026-12-31 07:39"
+     "title": "[속보] 12월 소비자물가 상승률 2.9%…넉달 만에 반등",
+     "link": "https://www.yna.co.kr/view/AKR20261231017500002",
+     "time": "2026-12-31 08:00"
     },
     {
-     "source": "동아일보",
-     "title": "한은·예보 등 6개 기관 노조, 오늘 지방이전 반대 집회…법 개정 놓고 공방 확산",
-     "link": "https://www.donga.com/news/Economy/article/all/20261231/135296111/1",
-     "time": "2026-12-31 06:41"
-    },
-    {
-     "source": "동아일보",
-     "title": "청와대 앞까지 간 공공기관 지방이전 반대",
-     "link": "https://www.donga.com/news/Economy/article/all/20261229/135280135/2",
-     "time": "2026-12-29 04:30"
-    },
-    {
-     "source": "매일경제",
-     "title": "한은·예보 등 6개 기관, 지방이전 반대 공동 대응 나선다",
-     "link": "https://www.mk.co.kr/news/economy/12244036",
-     "time": "2026-12-28 20:33"
+     "source": "뉴시스",
+     "title": "12월 소비자물가 2.9%↑…공업제품·서비스 고공행진(1보)",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930422",
+     "time": "2026-12-31 08:00"
     }
    ],
-   "id": "20261231-06"
+   "id": "20270101-07"
   },
   {
    "title": "공정위, 네이버·두나무 기업결합 불허…“경쟁 제한 우려 중대”",
@@ -372,268 +498,171 @@
      "time": "2026-12-29 12:19"
     }
    ],
-   "id": "20261231-07"
+   "id": "20270101-08"
   },
   {
-   "title": "11월 서울 임대차 거래 70%가 월세…전세는 5년 평균보다 31%↓",
+   "title": "지방 취업 청년에 1800만원 지원",
    "media_count": 4,
    "media": [
-    "SBS",
     "경향신문",
     "뉴시스",
-    "연합뉴스"
+    "연합뉴스",
+    "한국경제"
    ],
-   "latest": "2026-12-31 10:26",
+   "latest": "2026-12-31 16:53",
    "items": [
     {
-     "source": "경향신문",
-     "title": "전국 주택 인허가 80% 급감···서울 임대차 70%는 월세",
-     "link": "https://www.khan.co.kr/article/202612310807001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-31 10:26"
-    },
-    {
-     "source": "SBS",
-     "title": "11월 서울 임대차 거래 70%가 월세…전세는 5년 평균보다 31%↓",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917645&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-31 09:19"
+     "source": "한국경제",
+     "title": "지방 취업 청년에 1800만원 지원",
+     "link": "https://www.hankyung.com/article/2026123140221",
+     "time": "2026-12-31 16:53"
     },
     {
      "source": "연합뉴스",
-     "title": "11월 서울 임대차 거래 70%가 월세…전세는 5년 평균보다 31%↓",
-     "link": "https://www.yna.co.kr/view/AKR20261230154800003",
-     "time": "2026-12-31 06:00"
+     "title": "김제시, 청년·신혼부부 전세자금 대출이자 3억6천만원 지원",
+     "link": "https://www.yna.co.kr/view/AKR20261230060400055",
+     "time": "2026-12-30 10:24"
     },
     {
      "source": "뉴시스",
-     "title": "1~11월 전국 주택 인허가 20% 줄어…서울은 36% 증가",
-     "link": "https://www.newsis.com/view/NISX20261230_0003929924",
-     "time": "2026-12-31 06:00"
+     "title": "청년 학자금 지원 자동심사·수소충전소 대기정보…체감형 서비스 선정",
+     "link": "https://www.newsis.com/view/NISX20261229_0003927707",
+     "time": "2026-12-29 15:00"
+    },
+    {
+     "source": "경향신문",
+     "title": "빈 상가 창업 공간·전역 장병 취업 지원…인천시, ‘시민 제안 일자리 사업’ 정책화 추진",
+     "link": "https://www.khan.co.kr/article/202612291052001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-29 12:19"
+    },
+    {
+     "source": "뉴시스",
+     "title": "구직단념·미취업 청년 6.7만명 지원…최대 350만원 지급도",
+     "link": "https://www.newsis.com/view/NISX20261229_0003927161",
+     "time": "2026-12-29 12:00"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "청년 AI 첫 일자리 채용기업 모집…인건비 월 최대 225만원 지원",
+     "link": "https://www.yna.co.kr/view/AKR20261228139800530",
+     "time": "2026-12-29 09:00"
     }
    ],
-   "id": "20261231-08"
+   "id": "20270101-09"
   },
   {
-   "title": "[속보]서초구, 반포현대에 재초환 부담금 174억 부과···조합원 1인당 2억1850만원",
+   "title": "산업기술인력 채용 … 5년 만에 감소 전환",
    "media_count": 4,
    "media": [
-    "경향신문",
-    "뉴시스",
     "동아일보",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-31 10:26",
-   "items": [
-    {
-     "source": "경향신문",
-     "title": "서초구, 반포현대에 조합원당 2억1850만원 재초환 부담금",
-     "link": "https://www.khan.co.kr/article/202612302102005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-31 10:26"
-    },
-    {
-     "source": "경향신문",
-     "title": "[속보]서초구, 반포현대에 재초환 부담금 174억 부과···조합원 1인당 2억1850만원",
-     "link": "https://www.khan.co.kr/article/202612301645011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-31 10:26"
-    },
-    {
-     "source": "뉴시스",
-     "title": "조합원당 재초환 '2.2억원' 반포현대…서초구, 감액 방안 검토",
-     "link": "https://www.newsis.com/view/NISX20261231_0003930640",
-     "time": "2026-12-31 09:26"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "'강남 1호' 반포현대 재초환 부담금 부과…1인당 2억1천850만원",
-     "link": "https://www.yna.co.kr/view/AKR20261231015700004",
-     "time": "2026-12-31 07:30"
-    },
-    {
-     "source": "동아일보",
-     "title": "반포현대 재초환 부담금 1인당 2억1850만원",
-     "link": "https://www.donga.com/news/Society/article/all/20261230/135294539/2",
-     "time": "2026-12-31 04:30"
-    }
-   ],
-   "id": "20261231-09"
-  },
-  {
-   "title": "투썸플레이스 전·현직 임직원 정보 유출…주민번호·급여 포함",
-   "media_count": 3,
-   "media": [
-    "SBS",
-    "경향신문",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-28 10:08",
-   "items": [
-    {
-     "source": "SBS",
-     "title": "투썸플레이스 전·현직 임직원 정보 유출…생년월일, 국적 등 포함",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912067&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-28 10:08"
-    },
-    {
-     "source": "경향신문",
-     "title": "투썸플레이스 전·현직 임직원 정보 유출…주민번호·급여 포함",
-     "link": "https://www.khan.co.kr/article/202612280908001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-28 09:26"
-    },
-    {
-     "source": "경향신문",
-     "title": "투썸플레이스 전·현직 임직원 정보 유출···주민번호·급여 포함",
-     "link": "https://www.khan.co.kr/article/202612280842011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-28 09:26"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "투썸플레이스 전·현직 임직원 정보 유출…주민번호·급여 포함",
-     "link": "https://www.yna.co.kr/view/AKR20261228022700030",
-     "time": "2026-12-28 08:34"
-    }
-   ],
-   "id": "20261231-10"
-  },
-  {
-   "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출",
-   "media_count": 3,
-   "media": [
-    "경향신문",
+    "매일경제",
     "연합뉴스",
     "한겨레"
    ],
-   "latest": "2026-12-29 11:59",
+   "latest": "2027-01-01 02:08",
    "items": [
-    {
-     "source": "연합뉴스",
-     "title": "학술연구정보서비스도 해킹 피해…회원 개인정보 유출",
-     "link": "https://www.yna.co.kr/view/AKR20261229090900530",
-     "time": "2026-12-29 11:59"
-    },
-    {
-     "source": "한겨레",
-     "title": "관세청 “세관신고 웹 AI 해킹…86만명 개인정보 유출 추정”",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293689.html",
-     "time": "2026-12-28 09:26"
-    },
-    {
-     "source": "한겨레",
-     "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293821.html",
-     "time": "2026-12-28 09:26"
-    },
-    {
-     "source": "경향신문",
-     "title": "토스 계열사·제휴업체 임직원 개인정보 유출…외부 보안업체 해킹 여파",
-     "link": "https://www.khan.co.kr/article/202612272050001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-28 09:26"
-    },
-    {
-     "source": "경향신문",
-     "title": "삼성전자, 협력사 해킹에 개인정보 1600여건 유출···개보위 조사 착수",
-     "link": "https://www.khan.co.kr/article/202612271749001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-28 09:26"
-    }
-   ],
-   "id": "20261231-11"
-  },
-  {
-   "title": "외환당국-국민연금, 외환스와프 650억달러 계약 1년 연장",
-   "media_count": 3,
-   "media": [
-    "뉴시스",
-    "매일경제",
-    "한겨레"
-   ],
-   "latest": "2026-12-29 12:19",
-   "items": [
-    {
-     "source": "한겨레",
-     "title": "외환당국-국민연금, 외환스와프 650억달러 계약 1년 연장",
-     "link": "https://www.hani.co.kr/arti/economy/finance/1293963.html",
-     "time": "2026-12-29 12:19"
-    },
     {
      "source": "매일경제",
-     "title": "외환당국·국민연금 외환스왑 1년 연장",
-     "link": "https://www.mk.co.kr/news/economy/12244427",
-     "time": "2026-12-29 02:42"
+     "title": "산업기술인력 채용 … 5년 만에 감소 전환",
+     "link": "https://www.mk.co.kr/news/economy/12247185",
+     "time": "2027-01-01 02:08"
     },
     {
-     "source": "뉴시스",
-     "title": "외환당국·국민연금, 외환스와프 내년 말까지 연장",
-     "link": "https://www.newsis.com/view/NISX20261228_0003925971",
-     "time": "2026-12-28 14:18"
-    }
-   ],
-   "id": "20261231-12"
-  },
-  {
-   "title": "국토부 “한은 ‘발권력 동원’ 거부해서 ‘세종 보복 이전’? 사실 아냐”",
-   "media_count": 3,
-   "media": [
-    "SBS",
-    "뉴시스",
-    "한겨레"
-   ],
-   "latest": "2026-12-29 12:19",
-   "items": [
+     "source": "동아일보",
+     "title": "韓 기술무역 역대 최대…기술수출은 5년 만에 감소",
+     "link": "https://www.donga.com/news/Economy/article/all/20261231/135296428/1",
+     "time": "2026-12-31 09:22"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "산업기술인력 175만명으로 5년 연속 증가…구인·채용은 감소",
+     "link": "https://www.yna.co.kr/view/AKR20261230169500003",
+     "time": "2026-12-31 06:00"
+    },
     {
      "source": "한겨레",
-     "title": "국토부 “한은 ‘발권력 동원’ 거부해서 ‘세종 보복 이전’? 사실 아냐”",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293956.html",
-     "time": "2026-12-29 12:19"
-    },
-    {
-     "source": "SBS",
-     "title": "한은 이전은 보복 조치?…정부 '강력 대응' 경고",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913538&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-29 07:28"
-    },
-    {
-     "source": "뉴시스",
-     "title": "정부, 한은 세종 이전 의혹 5가지 반박…\"발권력 동원 요구 없었다\"",
-     "link": "https://www.newsis.com/view/NISX20261228_0003925974",
-     "time": "2026-12-28 14:35"
-    },
-    {
-     "source": "SBS",
-     "title": "국토부 \"한국은행 이전, 대통령실 압력 행사설 사실 아냐\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912517&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-28 13:23"
+     "title": "국내 생산, 한달 만에 증가로 전환…소비·설비투자는 감소",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1294266.html",
+     "time": "2026-12-30 10:44"
     }
    ],
-   "id": "20261231-13"
+   "id": "20270101-10"
   },
   {
-   "title": "금감원, 4대 금융지주 은행장 인선 집중점검…농협금융은 제외",
-   "media_count": 3,
+   "title": "새해 은행 대출 문턱 낮춘다…신용대출 한도 확대",
+   "media_count": 4,
    "media": [
     "SBS",
     "경향신문",
-    "연합뉴스"
+    "동아일보",
+    "한겨레"
    ],
-   "latest": "2026-12-29 12:19",
+   "latest": "2027-01-01 10:45",
    "items": [
     {
+     "source": "한겨레",
+     "title": "새해, 은행들 대출 빗장 연다…신용대출 한도 1억→연소득",
+     "link": "https://www.hani.co.kr/arti/economy/finance/1294535.html",
+     "time": "2027-01-01 10:45"
+    },
+    {
      "source": "경향신문",
-     "title": "금감원, 4대 금융지주 은행장 선임절차 점검…농협금융은 제외",
-     "link": "https://www.khan.co.kr/article/202612281620011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "time": "2026-12-29 12:19"
+     "title": "새해 은행 대출 문턱 낮아진다…신용대출 한도 확대",
+     "link": "https://www.khan.co.kr/article/202612311645001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2027-01-01 10:45"
     },
     {
      "source": "SBS",
-     "title": "금감원, 4대 금융지주 은행장 인선 집중점검…농협금융은 제외",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912077&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-28 10:00"
+     "title": "새해 은행 대출 문턱 낮춘다…신용대출 한도 확대",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918994&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2027-01-01 07:50"
+    },
+    {
+     "source": "동아일보",
+     "title": "은행 대출 문턱 낮춘다… 신용대출 한도, 연소득 범위로 확대",
+     "link": "https://www.donga.com/news/Economy/article/all/20261231/135299800/2",
+     "time": "2027-01-01 00:30"
+    }
+   ],
+   "id": "20270101-11"
+  },
+  {
+   "title": "한국소비자원 신임 원장에 윤영미 '소비자와함께' 상임대표",
+   "media_count": 4,
+   "media": [
+    "뉴시스",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2027-01-01 10:45",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "한국소비자원장에 윤영미 소비자와함께 상임대표 임명",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1294471.html",
+     "time": "2027-01-01 10:45"
+    },
+    {
+     "source": "한국경제",
+     "title": "한국소비자원장에 윤영미",
+     "link": "https://www.hankyung.com/article/2026123140051",
+     "time": "2026-12-31 16:45"
     },
     {
      "source": "연합뉴스",
-     "title": "금감원, 4대 금융지주 은행장 인선 집중점검…농협금융은 제외",
-     "link": "https://www.yna.co.kr/view/AKR20261227034100002",
-     "time": "2026-12-28 06:13"
+     "title": "한국소비자원 신임 원장에 윤영미 '소비자와함께' 상임대표",
+     "link": "https://www.yna.co.kr/view/AKR20261231035500030",
+     "time": "2026-12-31 09:24"
+    },
+    {
+     "source": "뉴시스",
+     "title": "한국소비자원 신임 원장에 윤영미 소비자와함께 상임대표",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930660",
+     "time": "2026-12-31 09:19"
     }
    ],
-   "id": "20261231-14"
+   "id": "20270101-12"
   },
   {
    "title": "‘신한 슈퍼SOL’ 월간 활성 이용자, 1300만 명 돌파…“경계 허문 결과”",
@@ -664,75 +693,7 @@
      "time": "2026-12-29 10:41"
     }
    ],
-   "id": "20261231-15"
-  },
-  {
-   "title": "콜센터 서버 해킹에… 식품업체 고객정보 줄줄이 유출",
-   "media_count": 3,
-   "media": [
-    "SBS",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-30 04:30",
-   "items": [
-    {
-     "source": "동아일보",
-     "title": "콜센터 서버 해킹에… 식품업체 고객정보 줄줄이 유출",
-     "link": "https://www.donga.com/news/Society/article/all/20261229/135287579/2",
-     "time": "2026-12-30 04:30"
-    },
-    {
-     "source": "동아일보",
-     "title": "콜센터 업체 해킹에…식품업체 줄줄이 고객정보 유출",
-     "link": "https://www.donga.com/news/Economy/article/all/20261229/135286901/1",
-     "time": "2026-12-29 19:08"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "오뚜기 고객 개인정보 1천621건 유출…콜센터 협력사 서버 해킹",
-     "link": "https://www.yna.co.kr/view/AKR20261229088200030",
-     "time": "2026-12-29 11:39"
-    },
-    {
-     "source": "SBS",
-     "title": "동원F&B 콜센터 대행업체 서버 해킹…전화번호 5천여 개 유출",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913092&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-28 17:58"
-    }
-   ],
-   "id": "20261231-16"
-  },
-  {
-   "title": "iM금융지주 황병우 회장 연임",
-   "media_count": 3,
-   "media": [
-    "동아일보",
-    "매일경제",
-    "한국경제"
-   ],
-   "latest": "2026-12-30 04:30",
-   "items": [
-    {
-     "source": "동아일보",
-     "title": "황병우 회장, iM금융지주 3년 더 이끈다",
-     "link": "https://www.donga.com/news/Society/article/all/20261229/135286530/2",
-     "time": "2026-12-30 04:30"
-    },
-    {
-     "source": "매일경제",
-     "title": "iM금융지주 황병우 회장 연임",
-     "link": "https://www.mk.co.kr/news/economy/12244489",
-     "time": "2026-12-29 04:08"
-    },
-    {
-     "source": "한국경제",
-     "title": "황병우 iM금융 회장 연임…\"시중금융그룹 안착 적임자\"",
-     "link": "https://www.hankyung.com/article/2026122868521",
-     "time": "2026-12-28 19:55"
-    }
-   ],
-   "id": "20261231-17"
+   "id": "20270101-13"
   },
   {
    "title": "가맹점주 5명만 모여도 본사와 납품가 협상가능",
@@ -769,7 +730,7 @@
      "time": "2026-12-29 13:14"
     }
    ],
-   "id": "20261231-18"
+   "id": "20270101-14"
   },
   {
    "title": "‘AI 청년 인재 육성’ 삼성 SSFAY 15기 수료…누적 취업자 1만명",
@@ -806,7 +767,7 @@
      "time": "2026-12-29 17:00"
     }
    ],
-   "id": "20261231-19"
+   "id": "20270101-15"
   },
   {
    "title": "아파트 공공보행통로, 앞으로 개발할 때부터 ‘상시 개방’ 명시해야",
@@ -837,7 +798,7 @@
      "time": "2026-12-29 06:00"
     }
    ],
-   "id": "20261231-20"
+   "id": "20270101-16"
   },
   {
    "title": "서소문고가 붕괴 사고, 내부 구조재 최대 96% 부식 “사고 피할 수 없었다”",
@@ -868,7 +829,7 @@
      "time": "2026-12-29 14:00"
     }
    ],
-   "id": "20261231-21"
+   "id": "20270101-17"
   },
   {
    "title": "옹진군 북도면 4개 섬 모두 이어진다···‘장봉도~모도 연도교’ 예타 통과",
@@ -899,7 +860,7 @@
      "time": "2026-12-29 11:16"
     }
    ],
-   "id": "20261231-22"
+   "id": "20270101-18"
   },
   {
    "title": "인주∼염치 고속도로 31일 개통…연간 250억 경제 편익 기대",
@@ -930,7 +891,7 @@
      "time": "2026-12-29 11:00"
     }
    ],
-   "id": "20261231-23"
+   "id": "20270101-19"
   },
   {
    "title": "하나금융, 전국 장애인 복지시설 15곳에 차량 지원",
@@ -967,44 +928,7 @@
      "time": "2026-12-29 10:08"
     }
    ],
-   "id": "20261231-24"
-  },
-  {
-   "title": "\"연초 코스피, 반도체 실적·미중 갈등이 첫 시험대\"",
-   "media_count": 3,
-   "media": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스"
-   ],
-   "latest": "2026-12-31 08:34",
-   "items": [
-    {
-     "source": "연합뉴스",
-     "title": "\"연초 코스피, 반도체 실적·미중 갈등이 첫 시험대\"",
-     "link": "https://www.yna.co.kr/view/AKR20261231025000008",
-     "time": "2026-12-31 08:34"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "[마켓뷰] 미중 반도체 전운·쿠바 공습…코스피 부담 키우나",
-     "link": "https://www.yna.co.kr/view/AKR20261229022400008",
-     "time": "2026-12-29 08:15"
-    },
-    {
-     "source": "SBS",
-     "title": "[글로벌 마켓시황] 미중 반도체 갈등에 기술주 '흔들'…쿠바 공습까지",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913487&plink=RSSLINK&cooper=RSSREADER",
-     "time": "2026-12-29 07:37"
-    },
-    {
-     "source": "뉴시스",
-     "title": "[올댓차이나] 中 증시, 미중 반도체 갈등 우려 속 혼조 마감…창업판 0.23%↑",
-     "link": "https://www.newsis.com/view/NISX20261228_0003926553",
-     "time": "2026-12-28 18:31"
-    }
-   ],
-   "id": "20261231-25"
+   "id": "20270101-20"
   },
   {
    "title": "휠라 본사 인수한 ‘샐러리맨 신화’ 윤윤수 미스토홀딩스 명예회장 별세",
@@ -1047,44 +971,44 @@
      "time": "2026-12-31 04:30"
     }
    ],
-   "id": "20261231-26"
+   "id": "20270101-21"
   },
   {
-   "title": "[2보] 올해 소비자물가 2.7% 상승…고유가에 3년만에 최고",
+   "title": "서초구, 반포현대에 조합원당 2억1850만원 재초환 부담금",
    "media_count": 3,
    "media": [
     "경향신문",
-    "동아일보",
-    "연합뉴스"
+    "뉴시스",
+    "동아일보"
    ],
    "latest": "2026-12-31 10:26",
    "items": [
     {
      "source": "경향신문",
-     "title": "올해 소비자물가 2.7% 상승…고유가에 4년 만에 상승폭 확대",
-     "link": "https://www.khan.co.kr/article/202612310817001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "title": "서초구, 반포현대에 조합원당 2억1850만원 재초환 부담금",
+     "link": "https://www.khan.co.kr/article/202612302102005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
      "time": "2026-12-31 10:26"
     },
     {
+     "source": "경향신문",
+     "title": "[속보]서초구, 반포현대에 재초환 부담금 174억 부과···조합원 1인당 2억1850만원",
+     "link": "https://www.khan.co.kr/article/202612301645011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2026-12-31 10:26"
+    },
+    {
+     "source": "뉴시스",
+     "title": "조합원당 재초환 '2.2억원' 반포현대…서초구, 감액 방안 검토",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930640",
+     "time": "2026-12-31 09:26"
+    },
+    {
      "source": "동아일보",
-     "title": "올해 소비자물가 2.7% 상승 ‘3년만에 최고’…고유가 여파 컸다",
-     "link": "https://www.donga.com/news/Economy/article/all/20261231/135296206/1",
-     "time": "2026-12-31 08:25"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "[2보] 올해 소비자물가 2.7% 상승…고유가에 3년만에 최고",
-     "link": "https://www.yna.co.kr/view/AKR20261231017351002",
-     "time": "2026-12-31 08:00"
-    },
-    {
-     "source": "연합뉴스",
-     "title": "[1보] 올해 소비자물가 2.7% 상승…3년 만에 최고",
-     "link": "https://www.yna.co.kr/view/AKR20261231017300002",
-     "time": "2026-12-31 08:00"
+     "title": "반포현대 재초환 부담금 1인당 2억1850만원",
+     "link": "https://www.donga.com/news/Society/article/all/20261230/135294539/2",
+     "time": "2026-12-31 04:30"
     }
    ],
-   "id": "20261231-27"
+   "id": "20270101-22"
   },
   {
    "title": "‘커피믹스’ 시대 이끈 김재명 동서 명예회장 별세…향년 104세",
@@ -1115,38 +1039,618 @@
      "time": "2026-12-30 18:31"
     }
    ],
-   "id": "20261231-28"
+   "id": "20270101-23"
   },
   {
-   "title": "월가 전망 “연준 금리 인상은 1분기에 끝 … 내년 증시 더 오른다” [2027 대예측]",
+   "title": "휘발유 최고가격제 1월 1일부로 해제…경유·등유는 유지",
    "media_count": 3,
    "media": [
+    "SBS",
     "뉴시스",
-    "매일경제",
-    "한겨레"
+    "연합뉴스"
    ],
-   "latest": "2026-12-31 13:30",
+   "latest": "2026-12-31 18:18",
    "items": [
     {
-     "source": "매일경제",
-     "title": "월가 전망 “연준 금리 인상은 1분기에 끝 … 내년 증시 더 오른다” [2027 대예측]",
-     "link": "https://www.mk.co.kr/news/economy/12245930",
-     "time": "2026-12-31 13:30"
+     "source": "SBS",
+     "title": "휘발유 최고가격제 1월 1일부로 해제…경유·등유는 유지",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918667&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-31 18:18"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "휘발유 최고가격제 1월 1일부로 해제…경유·등유는 유지",
+     "link": "https://www.yna.co.kr/view/AKR20261231135400003",
+     "time": "2026-12-31 18:00"
     },
     {
      "source": "뉴시스",
-     "title": "美 기준금리 더 오르나…내년 1분기 두 차례 인상 전망",
-     "link": "https://www.newsis.com/view/NISX20261230_0003928664",
-     "time": "2026-12-30 09:11"
+     "title": "휘발유 최고가격 내일부터 해제…경유·등유는 유지",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931243",
+     "time": "2026-12-31 18:00"
     },
     {
-     "source": "한겨레",
-     "title": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293668.html",
-     "time": "2026-12-28 09:26"
+     "source": "뉴시스",
+     "title": "[속보]휘발유 최고가격제 내일부터 해제…경유·등유는 동결",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931248",
+     "time": "2026-12-31 18:00"
     }
    ],
-   "id": "20261231-29"
+   "id": "20270101-24"
+  },
+  {
+   "title": "산업장관, 알래스카 주지사 면담…LNG 사업성 제고 방안 논의",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스"
+   ],
+   "latest": "2026-12-31 18:24",
+   "items": [
+    {
+     "source": "SBS",
+     "title": "산업장관, 알래스카 주지사 면담…LNG 사업성 제고 방안 논의",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918674&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-31 18:24"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "산업장관, 알래스카 주지사 면담…LNG 사업성 제고방안 논의",
+     "link": "https://www.yna.co.kr/view/AKR20261231123000003",
+     "time": "2026-12-31 16:17"
+    },
+    {
+     "source": "뉴시스",
+     "title": "김정관 산업장관, 알래스카 주지사에 \"LNG 사업성 높여달라\"",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931457",
+     "time": "2026-12-31 15:14"
+    }
+   ],
+   "id": "20270101-25"
+  },
+  {
+   "title": "[속보]새해 혼인신고 부부에 100만원…지방 국립대 신입생 등록금 무료",
+   "media_count": 3,
+   "media": [
+    "매일경제",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "latest": "2026-12-31 19:04",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "[속보]새해 혼인신고 부부에 100만원…지방 국립대 신입생 등록금 무료",
+     "link": "https://www.mk.co.kr/news/economy/12246724",
+     "time": "2026-12-31 19:04"
+    },
+    {
+     "source": "한국경제",
+     "title": "지방 국립대 신입생 등록금 '0원'",
+     "link": "https://www.hankyung.com/article/2026123140201",
+     "time": "2026-12-31 16:52"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "새해 혼인신고 부부에 100만원…지방 국립대 신입생 등록금 무료",
+     "link": "https://www.yna.co.kr/view/AKR20261230180500002",
+     "time": "2026-12-31 10:00"
+    }
+   ],
+   "id": "20270101-26"
+  },
+  {
+   "title": "“AI 악용한 해킹 대비 보안 역량 강화를”",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "latest": "2027-01-01 00:30",
+   "items": [
+    {
+     "source": "동아일보",
+     "title": "“AI 악용한 해킹 대비 보안 역량 강화를”",
+     "link": "https://www.donga.com/news/Economy/article/all/20261231/135299802/2",
+     "time": "2027-01-01 00:30"
+    },
+    {
+     "source": "SBS",
+     "title": "연말연시 해킹 경계령…금감원, 전 금융권 대비 태세 강화 주문",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918672&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-31 18:24"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "AI 해킹에 뚫린 중국 금융망…결제통제·보안투자 강화",
+     "link": "https://www.yna.co.kr/view/AKR20261229032500009",
+     "time": "2026-12-29 09:06"
+    }
+   ],
+   "id": "20270101-27"
+  },
+  {
+   "title": "[경제계 인사]국세청 外",
+   "media_count": 3,
+   "media": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "latest": "2027-01-01 00:30",
+   "items": [
+    {
+     "source": "동아일보",
+     "title": "[경제계 인사]국세청 外",
+     "link": "https://www.donga.com/news/Economy/article/all/20261231/135300175/2",
+     "time": "2027-01-01 00:30"
+    },
+    {
+     "source": "뉴시스",
+     "title": "[인사]국세청",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931573",
+     "time": "2026-12-31 15:52"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "[인사] 국세청",
+     "link": "https://www.yna.co.kr/view/AKR20261231114200002",
+     "time": "2026-12-31 15:15"
+    },
+    {
+     "source": "동아일보",
+     "title": "[경제계 인사]금융보안원 外",
+     "link": "https://www.donga.com/news/Economy/article/all/20261229/135286709/2",
+     "time": "2026-12-30 00:30"
+    },
+    {
+     "source": "동아일보",
+     "title": "[경제계 인사]동국제강 이치광 대표이사 선임",
+     "link": "https://www.donga.com/news/Economy/article/all/20261229/135286728/2",
+     "time": "2026-12-30 00:30"
+    }
+   ],
+   "id": "20270101-28"
+  },
+  {
+   "title": "김정남 신한은행장 취임…\"고객 신뢰 바탕 AI 은행으로 전환\"",
+   "media_count": 3,
+   "media": [
+    "매일경제",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "latest": "2027-01-01 02:08",
+   "items": [
+    {
+     "source": "매일경제",
+     "title": "김정남 신한은행장 취임 \"AI 네이티브 뱅크 전환\"",
+     "link": "https://www.mk.co.kr/news/economy/12247186",
+     "time": "2027-01-01 02:08"
+    },
+    {
+     "source": "한국경제",
+     "title": "김정남 신임 신한은행장 \"고객은 은행 찾기 전 AI에 먼저 묻는다\"",
+     "link": "https://www.hankyung.com/article/202612313952i",
+     "time": "2026-12-31 17:45"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "김정남 신한은행장 취임…\"고객 신뢰 바탕 AI 은행으로 전환\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231094600002",
+     "time": "2026-12-31 14:02"
+    }
+   ],
+   "id": "20270101-29"
+  },
+  {
+   "title": "작년 수출 1조1931억弗 역대 최대…사상 첫 세계 4위 전망(1보)",
+   "media_count": 3,
+   "media": [
+    "뉴시스",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "latest": "2027-01-01 09:30",
+   "items": [
+    {
+     "source": "연합뉴스",
+     "title": "[2보] 작년 수출, 역대 최대 1조1천931억달러…세계 4위 전망",
+     "link": "https://www.yna.co.kr/view/AKR20270101023951003",
+     "time": "2027-01-01 09:30"
+    },
+    {
+     "source": "뉴시스",
+     "title": "반도체 208% 폭증에 작년 수출 1조1931억弗…세계 4강 눈앞(2보)",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932140",
+     "time": "2027-01-01 09:17"
+    },
+    {
+     "source": "뉴시스",
+     "title": "작년 수출 1조1931억弗 역대 최대…사상 첫 세계 4위 전망(1보)",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932137",
+     "time": "2027-01-01 09:08"
+    },
+    {
+     "source": "한국경제",
+     "title": "[속보] 작년 무역수지 역대 최대…4048억달러 흑자",
+     "link": "https://www.hankyung.com/article/2027010147377",
+     "time": "2027-01-01 09:07"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "[속보] 작년 무역수지 역대 최대 4천48억달러 흑자",
+     "link": "https://www.yna.co.kr/view/AKR20270101025600003",
+     "time": "2027-01-01 09:05"
+    },
+    {
+     "source": "한국경제",
+     "title": "[속보] 작년 반도체 수출 5342억달러로 208%↑…역대 최대",
+     "link": "https://www.hankyung.com/article/2027010147347",
+     "time": "2027-01-01 09:05"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "[속보] 작년 반도체 수출 5천342억달러로 208％↑…역대 최대",
+     "link": "https://www.yna.co.kr/view/AKR20270101025400003",
+     "time": "2027-01-01 09:04"
+    },
+    {
+     "source": "뉴시스",
+     "title": "[속보]반도체 호황에 작년 수출 1조1931억弗…사상 첫 세계 4위 전망",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932122",
+     "time": "2027-01-01 09:03"
+    }
+   ],
+   "id": "20270101-30"
+  },
+  {
+   "title": "올해부터 혼인신고하면 100만원 지원…월세 세액공제 연 1400만원",
+   "media_count": 3,
+   "media": [
+    "동아일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2027-01-01 10:45",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "올해부터 혼인신고하면 100만원 지원…월세 세액공제 연 1400만원",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1294457.html",
+     "time": "2027-01-01 10:45"
+    },
+    {
+     "source": "동아일보",
+     "title": "청년 年 최대 1400만원 월세 세액공제… 우리아이자립펀드 출시",
+     "link": "https://www.donga.com/news/Economy/article/all/20261231/135300082/2",
+     "time": "2027-01-01 00:30"
+    },
+    {
+     "source": "한국경제",
+     "title": "월세 세액공제 1000만→1400만원…혼인신고 부부에 100만원",
+     "link": "https://www.hankyung.com/article/2026123140231",
+     "time": "2026-12-31 16:55"
+    }
+   ],
+   "id": "20270101-31"
+  },
+  {
+   "title": "새해부터 새벽 첫차 타면 교통비 50% 환급···‘모두의카드’ 혜택 확대",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "한겨레"
+   ],
+   "latest": "2027-01-01 10:45",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "모두의카드 ‘출퇴근 할인’ 새해부터 오전 4시로 확대…새벽 첫차 타도 혜택",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1294443.html",
+     "time": "2027-01-01 10:45"
+    },
+    {
+     "source": "경향신문",
+     "title": "새해부터 새벽 첫차 타면 교통비 50% 환급···‘모두의카드’ 혜택 확대",
+     "link": "https://www.khan.co.kr/article/202612311519001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2027-01-01 10:45"
+    },
+    {
+     "source": "뉴시스",
+     "title": "모두의카드, 새벽 첫차·지방 시외버스까지…교통비 지원 확대",
+     "link": "https://www.newsis.com/view/NISX20261230_0003928573",
+     "time": "2026-12-31 06:00"
+    }
+   ],
+   "id": "20270101-32"
+  },
+  {
+   "title": "석유 최고가격제, 새해 첫날 휘발유부터 풀린다…경유·등유는 연장",
+   "media_count": 3,
+   "media": [
+    "동아일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "latest": "2027-01-01 10:45",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "석유 최고가격제, 새해 첫날 휘발유부터 풀린다…경유·등유는 연장",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1294563.html",
+     "time": "2027-01-01 10:45"
+    },
+    {
+     "source": "한국경제",
+     "title": "석유 최고가격제 10개월만에 해제",
+     "link": "https://www.hankyung.com/article/2026123142151",
+     "time": "2026-12-31 18:48"
+    },
+    {
+     "source": "동아일보",
+     "title": "휘발유 최고가격제 내일부터 해제…경유·등유는 동결",
+     "link": "https://www.donga.com/news/Society/article/all/20261231/135300231/2",
+     "time": "2026-12-31 18:36"
+    }
+   ],
+   "id": "20270101-33"
+  },
+  {
+   "title": "산은·기은, 상록수 수익금 118억 내놓는다…취약계층 지원",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "매일경제",
+    "한겨레"
+   ],
+   "latest": "2027-01-01 10:45",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "산은·기은, 상록수 수익금 118억 내놓는다…취약계층 지원",
+     "link": "https://www.hani.co.kr/arti/economy/finance/1294526.html",
+     "time": "2027-01-01 10:45"
+    },
+    {
+     "source": "경향신문",
+     "title": "산은·IBK ‘상록수 추심’ 수익금, 금융 취약계층 지원에 쓴다",
+     "link": "https://www.khan.co.kr/article/202612311919025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2027-01-01 10:45"
+    },
+    {
+     "source": "매일경제",
+     "title": "[포토] 산은·기은, 서금원에 상록수 수익금 기부",
+     "link": "https://www.mk.co.kr/news/economy/12247190",
+     "time": "2027-01-01 02:08"
+    }
+   ],
+   "id": "20270101-34"
+  },
+  {
+   "title": "서울 아파트값 5주째 하락…올해 누계는 8.55% 상승",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2027-01-01 10:45",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "서울 아파트값 5주째 하락…동대문·강북·은평 등 보합권 진입",
+     "link": "https://www.hani.co.kr/arti/economy/property/1294504.html",
+     "time": "2027-01-01 10:45"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "서울 아파트값 5주째 하락…전세, 99주만에 상승행진 종료(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261231082051003",
+     "time": "2026-12-31 19:01"
+    },
+    {
+     "source": "SBS",
+     "title": "서울 아파트값 5주째 하락…올해 누계는 8.55% 상승",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918358&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-31 14:42"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "서울 아파트값 5주째 하락…올해 누계는 8.55% 상승",
+     "link": "https://www.yna.co.kr/view/AKR20261231082000003",
+     "time": "2026-12-31 14:00"
+    }
+   ],
+   "id": "20270101-35"
+  },
+  {
+   "title": "11월 서울 임대차 거래 70%가 월세…전세는 5년 평균보다 31%↓",
+   "media_count": 3,
+   "media": [
+    "SBS",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "latest": "2027-01-01 10:45",
+   "items": [
+    {
+     "source": "한겨레",
+     "title": "11월 서울 임대차 거래 10건 중 7건 ‘월세’…전세 5년 평균보다 30.7%↓",
+     "link": "https://www.hani.co.kr/arti/economy/property/1294480.html",
+     "time": "2027-01-01 10:45"
+    },
+    {
+     "source": "SBS",
+     "title": "11월 서울 임대차 거래 70%가 월세…전세는 5년 평균보다 31%↓",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917645&plink=RSSLINK&cooper=RSSREADER",
+     "time": "2026-12-31 09:19"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "11월 서울 임대차 거래 70%가 월세…전세는 5년 평균보다 31%↓",
+     "link": "https://www.yna.co.kr/view/AKR20261230154800003",
+     "time": "2026-12-31 06:00"
+    }
+   ],
+   "id": "20270101-36"
+  },
+  {
+   "title": "강풍·한파 덮친 정미년 새해 첫날…인천 여객선·해맞이 명소 통제",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "연합뉴스"
+   ],
+   "latest": "2027-01-01 10:45",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "강풍·한파 덮친 정미년 새해 첫날…인천 여객선·해맞이 명소 통제",
+     "link": "https://www.khan.co.kr/article/202701011038001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2027-01-01 10:45"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "새해 첫날 전남광주 폭설·한파…교통 차질·해맞이 행사 취소",
+     "link": "https://www.yna.co.kr/view/AKR20270101025900054",
+     "time": "2027-01-01 09:29"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "새해 첫날 전북 한파에 많은 눈…낮 최고 -7∼-3도",
+     "link": "https://www.yna.co.kr/view/AKR20270101012300055",
+     "time": "2027-01-01 06:23"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "부산·울산·경남 새해 첫날 한파에 강풍…한낮에도 영하권",
+     "link": "https://www.yna.co.kr/view/AKR20270101012100057",
+     "time": "2027-01-01 06:22"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "정미년 새해 첫날 전남광주 한파·대설…해돋이 보기 어려워",
+     "link": "https://www.yna.co.kr/view/AKR20270101008700054",
+     "time": "2027-01-01 05:37"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "제주 새해 첫날 한파에 강풍…산지 30㎝ 이상 폭설",
+     "link": "https://www.yna.co.kr/view/AKR20270101008500056",
+     "time": "2027-01-01 05:35"
+    },
+    {
+     "source": "뉴시스",
+     "title": "국립공원공단, 새해 첫날 해맞이 명소 59곳에 안전인력 배치",
+     "link": "https://www.newsis.com/view/NISX20261230_0003929934",
+     "time": "2026-12-31 06:00"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "성북구, 개운산서 정미년 해맞이 행사",
+     "link": "https://www.yna.co.kr/view/AKR20261229085100004",
+     "time": "2026-12-29 11:28"
+    }
+   ],
+   "id": "20270101-37"
+  },
+  {
+   "title": "[속보] 12월 수출 1413억달러…월 기준 최고 기록",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "latest": "2027-01-01 10:45",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "[속보] 12월 수출 1413억달러…월 기준 최고 기록",
+     "link": "https://www.khan.co.kr/article/202701010904001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2027-01-01 10:45"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "[속보] 12월 수출 1천413억달러로 월 기준 최대…103％↑",
+     "link": "https://www.yna.co.kr/view/AKR20270101024000003",
+     "time": "2027-01-01 09:01"
+    },
+    {
+     "source": "한국경제",
+     "title": "[속보] 12월 수출 1413억달러로 월 기준 최대…103.5%↑",
+     "link": "https://www.hankyung.com/article/2027010147257",
+     "time": "2027-01-01 09:01"
+    }
+   ],
+   "id": "20270101-38"
+  },
+  {
+   "title": "서울서 1만원으로 먹을 수 있는 외식 메뉴는 3개뿐…가격 상승률 1위 김밥",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "latest": "2027-01-01 10:45",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "서울서 1만원으로 먹을 수 있는 외식 메뉴는 3개뿐…가격 상승률 1위 김밥",
+     "link": "https://www.khan.co.kr/article/202701010724001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2027-01-01 10:45"
+    },
+    {
+     "source": "한국경제",
+     "title": "서울서 1만원 외식 메뉴 3개뿐…가격 상승률 1위는 '이것'",
+     "link": "https://www.hankyung.com/article/2027010146077",
+     "time": "2027-01-01 07:20"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "서울서 1만원으로 먹을 외식 메뉴 3개뿐…김밥 5.4% 올라 '최고'",
+     "link": "https://www.yna.co.kr/view/AKR20261230022800030",
+     "time": "2027-01-01 07:00"
+    }
+   ],
+   "id": "20270101-39"
+  },
+  {
+   "title": "아이 낳으면 최대 2000만원, 결혼하면 100만원···새해 충남서 달라지는 것들",
+   "media_count": 3,
+   "media": [
+    "경향신문",
+    "뉴시스",
+    "연합뉴스"
+   ],
+   "latest": "2027-01-01 10:45",
+   "items": [
+    {
+     "source": "경향신문",
+     "title": "아이 낳으면 최대 2000만원, 결혼하면 100만원···새해 충남서 달라지는 것들",
+     "link": "https://www.khan.co.kr/article/202612311311001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "time": "2027-01-01 10:45"
+    },
+    {
+     "source": "연합뉴스",
+     "title": "[새해 달라지는 것] 첫째아이에게 1천만원 '아이맞이지원금'",
+     "link": "https://www.yna.co.kr/view/AKR20261229156400530",
+     "time": "2026-12-31 10:00"
+    },
+    {
+     "source": "뉴시스",
+     "title": "결혼하면 100만원 준다…무료 생리대 전국 확대[새해 달라지는 것]",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930543",
+     "time": "2026-12-31 10:00"
+    }
+   ],
+   "id": "20270101-40"
   }
  ]
 }
